@@ -1,0 +1,57 @@
+{
+ "event_id": "google-to-require-mcp-servers-not-rest-apis-for-workspace-ai-agents-in-2fcf",
+ "issue": "2026-11-28",
+ "section": "ai-news",
+ "published_at": "2026-11-28T19:30:01+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Information",
+   "url": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "Google's own Workspace Updates blog says Workspace MCP servers and a Workspace CLI are now generally available and tells agent builders to move off Workspace REST APIs before February 1, 2027, when \"technical enforcement begins\"; The Information reported that the change drew developer backlash."
+   ],
+   "unconfirmed": [
+    "How broad or severe that backlash is rests on The Information's reporting rather than on any public developer tally, and Google has not spelled out publicly what \"technical enforcement\" means in practice — the Workspace blog's language of enforcement conflicts with secondary write-ups that describe the REST APIs as \"sunset\" or \"discontinued\" on that date, and details such as scaled-tier billing (one blog cites April 2027) come from third-party summaries, not the announcement."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Google Workspace 官方博客宣布 Workspace MCP 服务器与 CLI 于 2026 年 11 月 24 日正式可用，并明确要求构建 AI 智能体的开发者改用 MCP 服务器或 Workspace CLI 访问 Workspace 应用，2027 年 2 月 1 日起开始技术强制执行；官方称免费 Standard 层级覆盖 99% 以上的活跃开发者。"
+   ],
+   "unconfirmed": [
+    "报道所称的“开发者强烈反对”目前仅出自 The Information 一家，未说明反对者的具体诉求与规模；对于 REST API 的最终去向，各报道说法不一——有报道称届时 Workspace REST 访问将被停用，另有报道称 REST 只是被划入标准配额、2027 年 4 月起按层级计费，Google 的公开表述未在可核实范围内澄清；管理员 API 管控时间表等细节也只来自二手技术博客。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Google to require MCP servers, not REST APIs, for Workspace AI agents in February",
+  "zh": "谷歌据报要求 AI 智能体明年 2 月起经 MCP 服务器访问 Workspace"
+ },
+ "permalinks": {
+  "en": "/2026/11/28/google-to-require-mcp-servers-not-rest-apis-for-workspace-ai-agents-in-2fcf/",
+  "zh": "/zh/2026/11/28/google-to-require-mcp-servers-not-rest-apis-for-workspace-ai-agents-in-2fcf/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

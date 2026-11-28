@@ -1,0 +1,49 @@
+{
+ "event_id": "code-driven-ai-illustrations-are-more-useful-for-editable-design-8b6b",
+ "issue": "2026-11-28",
+ "section": "tech-blog",
+ "published_at": "2026-11-28T17:45:40+00:00",
+ "updated": null,
+ "status": "reported",
+ "status_step": 2,
+ "planned": false,
+ "status_label": null,
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 6.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [],
+   "unconfirmed": []
+  },
+  "zh": {
+   "verified": [],
+   "unconfirmed": []
+  }
+ },
+ "has_fact_check": false,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Code-Driven AI Illustrations Are More Useful for Editable Design",
+  "zh": "代码驱动的 AI 插图更实用"
+ },
+ "permalinks": {
+  "en": "/2026/11/28/code-driven-ai-illustrations-are-more-useful-for-editable-design-8b6b/",
+  "zh": "/zh/2026/11/28/code-driven-ai-illustrations-are-more-useful-for-editable-design-8b6b/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

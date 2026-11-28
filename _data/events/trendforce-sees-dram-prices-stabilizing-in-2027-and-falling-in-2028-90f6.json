@@ -1,0 +1,57 @@
+{
+ "event_id": "trendforce-sees-dram-prices-stabilizing-in-2027-and-falling-in-2028-90f6",
+ "issue": "2026-11-28",
+ "section": "chips-compute",
+ "published_at": "2026-11-28T17:20:55+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "TrendForce's November 27 research note, as reported by Tom's Hardware, lays out two scenarios — a base case in which DRAM prices stabilize in mid-to-late 2027 and begin falling in 2028, and a \"bear case\" in which the decline starts in Q4 2027 and is deeper the following year — attributing the shift to falling consumer-electronics demand after steep price increases and to Chinese cloud providers trimming server DRAM orders in the last quarter of 2026."
+   ],
+   "unconfirmed": [
+    "that prices actually follow either path — the forecast is a scenario, not a measured result, and it conflicts with memory makers' warnings of shortages running to 2029–2030; TrendForce's own November 25 research and Micron's comments cited by TrendForce point the other way, expecting supply-demand to tighten further in 2027 and 2028 with meaningful new DRAM supply arriving only in 2028 (tool-2-2, tool-2-3), and the article itself notes that even if the timeline holds, end users would not feel relief for several months."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "TrendForce 在 11 月 27 日的新闻稿中给出两套情景：基准情景下 DRAM 价格在 2027 年中后期企稳、2028 年开始回落；「悲观情景」下价格在 2027 年第四季度就开始收缩，2028 年跌幅更大。据 Tom's Hardware 转述，TrendForce 给出的理由是涨价已压制消费电子需求、中国云厂商在 2026 年第四季度削减服务器 DRAM 采购，以及内存厂为缓解缺货而新建的工厂预计 2028 年投产；报道同时引用了 TeamGroup 首席执行官此前「缺货将持续到 2029–2030 年」的说法作为对照。"
+   ],
+   "unconfirmed": [
+    "2027–2028 年的价格拐点目前仍然只是研究机构的情景推演，不是实测结果或厂商承诺，而且业内对时点的判断并不一致。TrendForce 自己也认为 DRAM 供给的实质增量要到 2028 年才会出现（tool-2-3）；美光的 Mehrotra 则表示 2027、2028 年的供需会比 2026 年更紧（tool-2-2）；GF 证券引述的 TrendForce 11 月 25 日研究只提到，因部分云厂商下调 2027 年订单，NAND Flash 进入降价周期（tool-2-1）。该研究与报道所引的 11 月 27 日新闻稿是否为同一份、具体口径如何，尚不清楚。此外，文中把英伟达的治理调查、出口管制收紧等作为需求放缓的论据，这些说法未在报道内获得独立证实。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "TrendForce sees DRAM prices stabilizing in 2027 and falling in 2028",
+  "zh": "TrendForce：DRAM价格2027年趋稳、2028年回落"
+ },
+ "permalinks": {
+  "en": "/2026/11/28/trendforce-sees-dram-prices-stabilizing-in-2027-and-falling-in-2028-90f6/",
+  "zh": "/zh/2026/11/28/trendforce-sees-dram-prices-stabilizing-in-2027-and-falling-in-2028-90f6/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

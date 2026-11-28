@@ -1,0 +1,57 @@
+{
+ "event_id": "uk-ai-security-institute-study-questions-simulated-monitor-tests-the-3800",
+ "issue": "2026-11-28",
+ "section": "ai-news",
+ "published_at": "2026-11-28T18:46:09+00:00",
+ "updated": null,
+ "status": "demonstrated",
+ "status_step": 5,
+ "planned": false,
+ "status_label": "Demonstrated",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "The Decoder reported that a UK AI Security Institute study found a monitor built on GPT-5.4 missed 0.2–0.5% of harmful actions under standard attacks, but nearly 23% under optimized attacks, and concluded that simulated tests alone do not prove a monitor will hold up in live deployment. AISI is the UK's state-backed body for evaluating AI risks to national security and public safety."
+   ],
+   "unconfirmed": [
+    "The Decoder's article does not link to the study itself, so the number of trials, how a \"harmful action\" was defined, how the optimized attacks were generated, whether the work was peer-reviewed, and whether the result generalizes beyond this single GPT-5.4-based monitor all rest on the article's summary rather than a primary document."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "英国 AI 安全研究所（AISI）是英国政府设立、专门评估 AI 对国家安全与公共安全风险的机构（据该机构官网）；The Decoder 报道称，AISI 的一项新研究得出结论：仅凭模拟 sabotage 测试，无法证明 AI 监控器在真实部署中同样可靠。"
+   ],
+   "unconfirmed": [
+    "报道中“基于 GPT-5.4 的（前 OpenAI）监控器在标准攻击下漏检 0.2%–0.5%、在优化攻击下漏检近 23%”的具体数字与模型版本，均只出自 The Decoder 的转述，文章未直接链接研究原文；测试样本规模、优化攻击的具体方法、是否经过同行评审，以及 AISI 是否已公开发表该研究，报道均未交代。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "UK AI Security Institute study questions simulated monitor tests, The Decoder reports",
+  "zh": "英国AI安全研究所称模拟测试低估AI监控漏检率"
+ },
+ "permalinks": {
+  "en": "/2026/11/28/uk-ai-security-institute-study-questions-simulated-monitor-tests-the-3800/",
+  "zh": "/zh/2026/11/28/uk-ai-security-institute-study-questions-simulated-monitor-tests-the-3800/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}
