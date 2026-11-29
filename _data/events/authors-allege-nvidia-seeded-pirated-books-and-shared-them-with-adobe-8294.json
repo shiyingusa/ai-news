@@ -1,0 +1,62 @@
+{
+ "event_id": "authors-allege-nvidia-seeded-pirated-books-and-shared-them-with-adobe-8294",
+ "issue": "2026-11-29",
+ "section": "ai-news",
+ "published_at": "2026-11-29T16:24:27+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "torrentfreak.com",
+   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/"
+  },
+  {
+   "tier": "community",
+   "name": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50689389"
+  }
+ ],
+ "discovered_via": "Hacker News",
+ "facts": {
+  "en": {
+   "verified": [
+    "The second consolidated amended complaint in Nazemian v. Nvidia (N.D. Cal. No. 4:24-cv-01454-JST) alleges Nvidia downloaded books from Anna's Archive and LibGen, uploaded pieces of the files to third parties and seeded them over BitTorrent, and shared books with Adobe in a 250-million-page \"PDF Extraction Project\" and with Cohere and Imbue; the court allowed the amended pleading, according to reports on the filing."
+   ],
+   "unconfirmed": [
+    "That Nvidia transferred the authors' own works, that Adobe, Cohere or Imbue received or used them, and the 250-million-page figure rest on the complaint's allegations; no court has ruled on the merits, and the reports do not include responses from Nvidia or Adobe."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "作者们在 Nazemian v. NVIDIA 案（美国加州北区联邦法院，案号 4:24-cv-01454-JST）中提交了第二份合并修订起诉书，指控 Nvidia 通过 BitTorrent 从 Anna's Archive、LibGen 等影子图书馆下载盗版书籍并进行做种（seeding）；法院已允许这份修订诉状继续推进——以上据 TorrentFreak 及 MLQ 对起诉书的报道。"
+   ],
+   "unconfirmed": [
+    "Nvidia 是否确实上传或做种、以及是否把盗版书籍交给 Adobe（报道提到的“PDF 提取项目”涉约 2.5 亿页）及 Cohere、Imbue，目前仅是原告的指控，尚无判决或 Nvidia 的回应；Magica 的报道也指出，涉及作者本人作品的传输尚未得到证明。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Authors allege Nvidia seeded pirated books and shared them with Adobe",
+  "zh": "作者指控 Nvidia 下载并传播盗版书籍，还分享给 Adobe"
+ },
+ "permalinks": {
+  "en": "/2026/11/29/authors-allege-nvidia-seeded-pirated-books-and-shared-them-with-adobe-8294/",
+  "zh": "/zh/2026/11/29/authors-allege-nvidia-seeded-pirated-books-and-shared-them-with-adobe-8294/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

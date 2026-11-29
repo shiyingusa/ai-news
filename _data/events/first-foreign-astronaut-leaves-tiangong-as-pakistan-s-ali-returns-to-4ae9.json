@@ -1,0 +1,57 @@
+{
+ "event_id": "first-foreign-astronaut-leaves-tiangong-as-pakistan-s-ali-returns-to-4ae9",
+ "issue": "2026-11-29",
+ "section": "space",
+ "published_at": "2026-11-29T22:40:57+00:00",
+ "updated": null,
+ "status": "reported",
+ "status_step": 2,
+ "planned": false,
+ "status_label": null,
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Space.com",
+   "url": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Space.com reported, citing CCTV footage and CMSA imagery, that Ali launched on Shenzhou-24 on Nov. 24, returned on Shenzhou-23 on Nov. 29 and was the first foreign national to visit Tiangong, under a China-Pakistan agreement signed in February 2025."
+   ],
+   "unconfirmed": [
+    "The four Chinese-Pakistani experiments rest on media reports, with no published list, results or agency confirmation; the report also gives no cost, no details of Ali's training and no independent assessment of what the short visit achieves."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "中国载人航天工程办公室与央视画面显示，阿里11月24日乘神舟二十四号升空、11月29日改乘神舟二十三号返回，返回舱于美国东部时间16时21分在东风着陆场着陆；他是首位进入中国空间站的外国航天员，也是首位进入轨道的巴基斯坦人（此前Namira Salim于2023年10月仅完成维珍银河的亚轨道飞行）。"
+   ],
+   "unconfirmed": [
+    "四项中巴联合实验仅见于媒体转述，中方未公布实验清单、装置与结果；官方也未披露此次飞行的费用、选拔与训练细节；Zhu Yangzhu留轨一年属既定安排，其健康影响要等返回后才有数据。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "First foreign astronaut leaves Tiangong as Pakistan's Ali returns to Earth",
+  "zh": "巴基斯坦航天员结束中国空间站首访返回地球"
+ },
+ "permalinks": {
+  "en": "/2026/11/29/first-foreign-astronaut-leaves-tiangong-as-pakistan-s-ali-returns-to-4ae9/",
+  "zh": "/zh/2026/11/29/first-foreign-astronaut-leaves-tiangong-as-pakistan-s-ali-returns-to-4ae9/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

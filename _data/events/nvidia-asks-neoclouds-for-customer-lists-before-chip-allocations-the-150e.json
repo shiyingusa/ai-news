@@ -1,0 +1,57 @@
+{
+ "event_id": "nvidia-asks-neoclouds-for-customer-lists-before-chip-allocations-the-150e",
+ "issue": "2026-11-29",
+ "section": "chips-compute",
+ "published_at": "2026-11-29T18:10:00+00:00",
+ "updated": null,
+ "status": "rumored",
+ "status_step": 1,
+ "planned": false,
+ "status_label": "Rumored",
+ "confidence": {
+  "level": "low",
+  "reason": "rumor"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Information",
+   "url": "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "The Information reported, citing people it did not name, that Nvidia asks neoclouds — GPU clouds that rent out accelerated computing — for lists of their customers and each customer's capacity needs before it allocates chips, and that it can reclaim chips if a data center project runs late. Techmeme relays that report."
+   ],
+   "unconfirmed": [
+    "Nvidia has not commented and no neocloud is named, so the mechanics are unverified — whether the disclosure is written into contracts or handled informally, how a late data center is defined, and whether Nvidia has actually pulled chips from anyone. Separately, CNBC reported on Nov. 26 that neoclouds were told they would not get Nvidia chips if any capacity was rented to Chinese companies; that is a different condition and does not corroborate this account."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 The Information 报道（Techmeme 转载，记者 Phoebe 与 Qianer），英伟达在分配芯片前要求“新云”（neocloud，即专门出租 GPU 算力的云服务商）提交客户名单以及每位客户的容量需求，并保留在数据中心延期时收回芯片的做法。CNBC 11 月 26 日另有一则相关报道：芯片卖方已告知新云，若其算力将租给中国公司，就不再向其供应英伟达芯片。"
+   ],
+   "unconfirmed": [
+    "英伟达未公开确认上述分配条件；报道全部依赖不具名消息人士，未披露具体合同条款、判定“延期”的标准与宽限期、涉及的新云名称，也没有任何实际收回芯片的案例；Techmeme 只是转载，未做独立核实。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Nvidia asks neoclouds for customer lists before chip allocations, The Information reports",
+  "zh": "英伟达被指要求 neocloud 披露客户名单才分配芯片，《The Information》报道"
+ },
+ "permalinks": {
+  "en": "/2026/11/29/nvidia-asks-neoclouds-for-customer-lists-before-chip-allocations-the-150e/",
+  "zh": "/zh/2026/11/29/nvidia-asks-neoclouds-for-customer-lists-before-chip-allocations-the-150e/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}
