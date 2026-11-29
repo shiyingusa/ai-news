@@ -1,0 +1,62 @@
+{
+ "event_id": "malicious-gguf-models-on-hugging-face-reportedly-reached-2-400-victims-6756",
+ "issue": "2026-11-29",
+ "section": "ai-news",
+ "published_at": "2026-11-28T11:57:04+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Available",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "malspark.com",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+  },
+  {
+   "tier": "community",
+   "name": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50676752"
+  }
+ ],
+ "discovered_via": "Hacker News",
+ "facts": {
+  "en": {
+   "verified": [
+    "Malspark's report states that a 26 November 2026 scan of all 3,273,389 public Hugging Face model repositories found five malicious GGUF models with 2,428 downloads as of 27 November, split between two actors; the larger Mir2k campaign allegedly hid a Windows remote-access trojan named ollie at the end of two model files and rewrote their chat templates to print the command that unpacks it, while a second actor, timdedid, poisoned chat templates aimed at agents."
+   ],
+   "unconfirmed": [
+    "No independent outlet or Hugging Face has confirmed the scan's findings or what, if anything, was removed; the 2,428 downloads do not establish 2,400 actual victims, since a download need not mean execution, and the operators' identities and the trojan's real-world success remain unverified."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 Malspark 的扫描报告（ExplainX、Let's Data Science 等转载），2026 年 11 月 26 日对 Hugging Face 全部 3,273,389 个公开模型仓库的扫描发现 5 个恶意 GGUF 模型，截至 11 月 27 日累计下载 2,428 次，涉及两个不同的发布者。其中规模较大的 Mir2k 将名为 ollie 的 Windows 远程访问木马（RAT，可远程控制受害机器）附加在两个模型文件的末尾，并改写聊天模板，使模型输出解包该木马的命令。"
+   ],
+   "unconfirmed": [
+    "2,428 次下载并不等于 2,400 名受害者，标题中的“受害人数”只是对下载量的推断；目前没有证据说明这些下载中有多少真正被执行、感染发生在哪些机器上。Hugging Face 官方尚未公开确认这批模型、是否已下架，也没有独立第三方复现扫描结果；另一个发布者 timdedid 的聊天模板投毒细节仅有 Malspark 一家之说。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Malicious GGUF Models on Hugging Face Reportedly Reached 2,400 Victims",
+  "zh": "Hugging Face 上的恶意 GGUF 模型据报波及 2400 名用户"
+ },
+ "permalinks": {
+  "en": "/2026/11/29/malicious-gguf-models-on-hugging-face-reportedly-reached-2-400-victims-6756/",
+  "zh": "/zh/2026/11/29/malicious-gguf-models-on-hugging-face-reportedly-reached-2-400-victims-6756/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

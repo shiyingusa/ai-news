@@ -1,0 +1,57 @@
+{
+ "event_id": "iran-used-starlink-in-attacks-on-us-forces-spacex-then-restricted-fe72",
+ "issue": "2026-11-29",
+ "section": "space",
+ "published_at": "2026-11-28T21:20:01+00:00",
+ "updated": null,
+ "status": "rumored",
+ "status_step": 1,
+ "planned": false,
+ "status_label": "Rumored",
+ "confidence": {
+  "level": "low",
+  "reason": "rumor"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Washington Post",
+   "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk1ODQyMDAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk3MjI0Mzk5LCJpYXQiOjE3OTU4NDIwMDAsImp0aSI6ImEyNDExOTRjLWJmZjQtNGZhNC04OWVjLWQyM2FiMmFhNDE5YyIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS9uYXRpb25hbC1zZWN1cml0eS8yMDI2LzExLzI4L2lyYW4tdXNlZC1lbG9uLW11c2tzLXN0YXJsaW5rLWludGVybmV0LXNhdGVsbGl0ZS1zeXN0ZW0tYXR0YWNrLXVzLyJ9.4dpZX_ewdFkRpFQdsgdzjwL9gbC-HWdyR6hJMJBejQg"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "The Washington Post reported on Saturday, citing sources, that Iran used SpaceX's Starlink satellite internet service to help wage attacks on US forces after the US and Israel launched strikes on Iran, and that Musk was angry to learn of unauthorized use of the service by both Tehran and the Pentagon; Reuters and CNBC both relayed the Post's account, attributing it to the newspaper."
+   ],
+   "unconfirmed": [
+    "How Iran obtained and operated Starlink terminals, the scale and timing of that use, the nature of the Pentagon's unauthorized use, and the reported subsequent SpaceX restrictions and pause of its Indirect Reselling Program all rest on the Post's unnamed sources; the excerpts contain no on-the-record comment from SpaceX, the Pentagon or Iran, and no independent confirmation."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "《华盛顿邮报》11月28日报道，据其消息人士称，在美以对伊朗开战后初期，伊朗曾使用SpaceX的Starlink卫星互联网协助对美军发动攻击；马斯克得知德黑兰与五角大楼双方均违规使用该服务后十分愤怒，SpaceX随后施加了新的限制，并暂停了其“间接转售计划”（Indirect Reselling Program）。路透社与CNBC当天均转述了《华盛顿邮报》的这一报道。"
+   ],
+   "unconfirmed": [
+    "上述核心事实全部来自《华盛顿邮报》引述的匿名消息人士，SpaceX、五角大楼均未公开确认，路透社和CNBC只是转引，并无独立核实；报道摘要也未说明伊朗具体如何借助Starlink实施攻击、新限制的具体内容与生效时间，以及被暂停的间接转售计划涉及哪些合作方和地区。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Iran used Starlink in attacks on US forces; SpaceX then restricted access, WaPo reports",
+  "zh": "伊朗据报借星链袭击美军，SpaceX 暂停间接转售"
+ },
+ "permalinks": {
+  "en": "/2026/11/29/iran-used-starlink-in-attacks-on-us-forces-spacex-then-restricted-fe72/",
+  "zh": "/zh/2026/11/29/iran-used-starlink-in-attacks-on-us-forces-spacex-then-restricted-fe72/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

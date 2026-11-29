@@ -1,0 +1,57 @@
+{
+ "event_id": "uk-reportedly-plans-bbc-licence-fee-for-streaming-subscribers-the-times-1e20",
+ "issue": "2026-11-29",
+ "section": "tech-industry",
+ "published_at": "2026-11-29T06:10:17+00:00",
+ "updated": null,
+ "status": "rumored",
+ "status_step": 1,
+ "planned": false,
+ "status_label": "Rumored",
+ "confidence": {
+  "level": "low",
+  "reason": "rumor"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Times",
+   "url": "https://www.thetimes.com/uk/media/article/netflix-viewers-pay-bbc-licence-fee-8jzj0ql68"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "The Times reported, citing unnamed sources, that Culture Secretary Lisa Nandy plans to announce before Christmas that people who subscribe to streaming services would have to pay the BBC licence fee even if they never watch BBC programmes. The Times' article page frames the plan as streaming giants helping to fund the corporation; The Telegraph and GB News repeated the report the same day, attributing it to The Times/Sunday Times rather than to any government statement."
+   ],
+   "unconfirmed": [
+    "No government department or minister has confirmed the plan, and no announcement date, draft legislation or consultation has been published. The reports give no confirmed fee level, no final list of covered platforms (Netflix, Amazon Prime Video, Disney+ and others are named only as expectations), and no mechanism for collection; the £180 annual figure cited by GB News and The Telegraph does not appear in the Times excerpt and should be treated as unconfirmed. The outlets also differ slightly on which paper broke the story (The Times versus The Sunday Times)."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "《泰晤士报》援引消息人士报道，英国文化大臣计划在圣诞节前宣布，流媒体订阅用户即使不看 BBC 节目，也须在订阅费之外缴纳 BBC 电视牌照费；《每日电讯报》与 GB News 均跟进报道，并称该计划由文化大臣 Lisa Nandy 推动。"
+   ],
+   "unconfirmed": [
+    "英国政府尚未正式确认这一计划，宣布的具体日期、牌照费金额（跟进报道提到的每年 180 英镑出自二手转述而非《泰晤士报》原文摘录）、适用平台清单（Netflix、Amazon Prime Video、Disney+ 等）以及如何向境外或共享账号用户征收，均无官方说明或独立核实。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "UK reportedly plans BBC licence fee for streaming subscribers, The Times reports",
+  "zh": "英国文化大臣拟让流媒体订阅者缴BBC牌照费，《泰晤士报》报道"
+ },
+ "permalinks": {
+  "en": "/2026/11/29/uk-reportedly-plans-bbc-licence-fee-for-streaming-subscribers-the-times-1e20/",
+  "zh": "/zh/2026/11/29/uk-reportedly-plans-bbc-licence-fee-for-streaming-subscribers-the-times-1e20/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

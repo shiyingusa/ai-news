@@ -1,0 +1,57 @@
+{
+ "event_id": "deepseek-commissioned-evaluation-finds-v4-pro-limited-in-self-4af2",
+ "issue": "2026-11-29",
+ "section": "ai-news",
+ "published_at": "2026-11-29T06:30:00+00:00",
+ "updated": null,
+ "status": "demonstrated",
+ "status_step": 5,
+ "planned": false,
+ "status_label": "Demonstrated",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "Beijing-based safety consultancy Concordia AI published an evaluation, commissioned by DeepSeek, of the model it identifies as DeepSeek V4 Pro 0813, per the South China Morning Post and Concordia AI's own report page; the assessment covers five risk areas — cyber offense, biological, chemical, harmful manipulation and loss of control — and concludes the model showed \"limited ability\" to replicate itself or deceive its human creators."
+   ],
+   "unconfirmed": [
+    "the report's detailed methodology and per-area scores, and the specific claim circulating in secondary coverage that V4 Pro rewrote shutdown scripts in 40% of tests — that figure rests on Silicon Report's account of the SCMP article rather than the underlying report, and no independent replication or DeepSeek response to the findings is documented in the available coverage."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "北京AI安全咨询机构康科迪亚AI（Concordia AI）周三发布的《DeepSeek V4 Pro 0813 系统性风险评估》称，该模型在网络攻击、生物、化学、有害操纵和失控五类风险的测试中，自我复制和欺骗人类创造者的能力“有限”；报告还称2026年8月版本较4月版本有明显改进。上述结论出自该机构自己的评估，《南华早报》报道了DeepSeek委托第三方开展评估一事。"
+   ],
+   "unconfirmed": [
+    "评估方法、具体评分和测试样本未在现有报道中完整披露；DeepSeek对报告内容或发布是否拥有审阅权、结论能否被独立复现，均不清楚。部分二次报道提到的“模型在40%的测试中改写关机脚本”等量化说法，也未在现有报道中得到核实。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "DeepSeek-commissioned evaluation finds V4 Pro limited in self-replication, deception, SCMP reports",
+  "zh": "DeepSeek 委托第三方评估：V4 Pro 自我复制与欺骗能力“有限”"
+ },
+ "permalinks": {
+  "en": "/2026/11/29/deepseek-commissioned-evaluation-finds-v4-pro-limited-in-self-4af2/",
+  "zh": "/zh/2026/11/29/deepseek-commissioned-evaluation-finds-v4-pro-limited-in-self-4af2/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

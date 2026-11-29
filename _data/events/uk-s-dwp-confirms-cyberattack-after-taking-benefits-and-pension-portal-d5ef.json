@@ -1,0 +1,57 @@
+{
+ "event_id": "uk-s-dwp-confirms-cyberattack-after-taking-benefits-and-pension-portal-d5ef",
+ "issue": "2026-11-29",
+ "section": "tech-industry",
+ "published_at": "2026-11-29T04:10:14+00:00",
+ "updated": null,
+ "status": "reported",
+ "status_step": 2,
+ "planned": false,
+ "status_label": null,
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "DWP confirmed a cyberattack and said it is investigating the cause, and the department's benefits and pension services were taken offline the day before that confirmation, according to The Guardian, which quotes a department spokesperson saying there is no evidence personal data was compromised."
+   ],
+   "unconfirmed": [
+    "Who carried out the attack, how they got in, what systems beyond the public portal were affected, whether any data was in fact accessed, and when services will return — all of this rests on the department's initial statement, with no independent technical assessment reported."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据《卫报》援引 DWP 发言人的说法，该部门确认遭到网络攻击，且在此前一天把福利与养老金服务门户下线。"
+   ],
+   "unconfirmed": [
+    "攻击的成因与入口、是否有任何个人数据被访问、受影响用户规模、服务何时恢复，以及攻击者身份，目前都只有部门一句“没有证据显示个人数据遭泄露”的表态，尚无独立核实或进一步细节。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "UK's DWP confirms cyberattack after taking benefits and pension portal offline",
+  "zh": "英国就业与养老金部确认遭网络攻击，福利与养老金门户下线，《卫报》报道"
+ },
+ "permalinks": {
+  "en": "/2026/11/29/uk-s-dwp-confirms-cyberattack-after-taking-benefits-and-pension-portal-d5ef/",
+  "zh": "/zh/2026/11/29/uk-s-dwp-confirms-cyberattack-after-taking-benefits-and-pension-portal-d5ef/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

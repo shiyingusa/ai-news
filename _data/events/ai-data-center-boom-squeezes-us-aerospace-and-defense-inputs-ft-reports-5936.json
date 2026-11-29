@@ -1,0 +1,57 @@
+{
+ "event_id": "ai-data-center-boom-squeezes-us-aerospace-and-defense-inputs-ft-reports-5936",
+ "issue": "2026-11-29",
+ "section": "chips-compute",
+ "published_at": "2026-11-28T16:15:03+00:00",
+ "updated": null,
+ "status": "reported",
+ "status_step": 2,
+ "planned": false,
+ "status_label": null,
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Financial Times",
+   "url": "https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467?accessToken=zwAAAaIgiLyjkc92FDWSschC0tO_TBeqhyVUZw.MEQCIBmgVqJJzHOv1Qe-PIiWUFFtTF5ylTNetqBdlwsyHc7_AiAChLJ-vCeIaMVO5WUFLlz5TOaszBKx430YqEkEKnp9BA&amp;sharetype=gift&amp;token=838699d9-46f1-4d5e-8012-243438eac6c0"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "the Financial Times published a report by Christian Davies stating that US aerospace and defense companies are struggling to secure memory chips, labor, land, power and factory infrastructure amid the AI data-center boom, with Boeing and leading defense contractors facing ballooning backlogs from air travel and military spending."
+   ],
+   "unconfirmed": [
+    "how large the shortages are, which chip or component suppliers are involved, which defense programs or delivery schedules have been affected, and whether any contractor has confirmed the constraint on the record — the FT account is not backed in the available reporting by figures, filings or company statements."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "《金融时报》的这篇报道称，美国航空航天与国防产业在内存芯片、劳动力、土地、电力和工厂基础设施方面获取困难，并且这一状况与 AI 数据中心热潮同时发生；报道还称，波音和主要国防承包商正背负不断膨胀的订单积压。"
+   ],
+   "unconfirmed": [
+    "哪些具体企业、哪类内存产品、短缺规模有多大、价格与交付周期受到多大影响，以及这些约束是否已经导致具体项目延期——这些内容在可见的报道标题与摘要中均未给出，报道的原始数据来源也没有公开。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "AI data center boom squeezes US aerospace and defense inputs, FT reports",
+  "zh": "AI 数据中心热潮挤压美国航空航天与国防供应链，《金融时报》报道"
+ },
+ "permalinks": {
+  "en": "/2026/11/29/ai-data-center-boom-squeezes-us-aerospace-and-defense-inputs-ft-reports-5936/",
+  "zh": "/zh/2026/11/29/ai-data-center-boom-squeezes-us-aerospace-and-defense-inputs-ft-reports-5936/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

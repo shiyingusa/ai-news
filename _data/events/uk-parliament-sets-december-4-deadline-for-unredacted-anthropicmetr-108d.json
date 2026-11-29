@@ -1,0 +1,57 @@
+{
+ "event_id": "uk-parliament-sets-december-4-deadline-for-unredacted-anthropicmetr-108d",
+ "issue": "2026-11-29",
+ "section": "ai-news",
+ "published_at": "2026-11-28T13:42:00+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "The Decoder reports that committee chair Liam Byrne demanded the unredacted METR report by December 4, and that METR publicly criticized Anthropic for removing its \"most informative\" evidence before publication."
+   ],
+   "unconfirmed": [
+    "Anthropic's response, its reasons for the redactions, and whether it will meet the deadline are not reported; the account rests on a single outlet and quotes neither Byrne's letter nor the report itself."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 The Decoder 报道，英国议会委员会主席 Liam Byrne 正式要求 Anthropic 在 12 月 4 日前提供未删节的 METR 安全报告；METR 公开批评 Anthropic 在发布前删去了“最具信息量”的证据。"
+   ],
+   "unconfirmed": [
+    "具体删掉了哪些章节、依据什么理由删节，以及 Anthropic 是否作出回应或配合，报道均未交代；报告本身未公开，外界无法独立核实删节程度。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "UK Parliament sets December 4 deadline for unredacted Anthropic–METR safety report",
+  "zh": "英国议会要求 Anthropic 交出未删节的 METR 安全报告"
+ },
+ "permalinks": {
+  "en": "/2026/11/29/uk-parliament-sets-december-4-deadline-for-unredacted-anthropicmetr-108d/",
+  "zh": "/zh/2026/11/29/uk-parliament-sets-december-4-deadline-for-unredacted-anthropicmetr-108d/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

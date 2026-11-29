@@ -1,0 +1,57 @@
+{
+ "event_id": "fcc-authorizes-spacex-s-1-million-satellite-starmind-orbital-data-22d1",
+ "issue": "2026-11-29",
+ "section": "chips-compute",
+ "published_at": "2026-11-28T13:00:00+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": true,
+ "status_label": "Planned",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "The FCC authorized SpaceX on Nov. 25 to deploy up to 1 million Starmind orbital data-center satellites, with the first operational satellite required by November 2033 and the full constellation by November 2040, according to Satellite Today and the approval as reported by Tom's Hardware."
+   ],
+   "unconfirmed": [
+    "No Starmind spacecraft has launched or produced independently measured compute; the 120kW AI1 design is SpaceX's own specification, and intermediate milestones of 100,000 satellites by 2035 and half the constellation by 2038 appear in only one secondary report. Amazon and Viasat objected that SpaceX had not provided deployment or satellite-design details."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "美国联邦通信委员会（FCC）于 2026 年 11 月 25 日批准 SpaceX 部署最多 100 万颗卫星的\"Starmind\"轨道数据中心星座，FCC 主席 Brendan Carr 在声明中称这是该机构首次授权在轨部署计算模块（SatelliteToday、Interesting Engineering 报道）。据 Gate.com 一篇梳理文章列出的条件，SpaceX 须在 2033 年 11 月前发射首颗卫星、2035 年 11 月前部署 10 万颗、2038 年 11 月前达到半数、2040 年 11 月前完成全部 100 万颗部署；Tom's Hardware 的报道只提到 2033 年与 2040 年两个节点。"
+   ],
+   "unconfirmed": [
+    "首颗计算卫星 AI1 的 120kW 算力载荷、尺寸超过波音 747 等参数均来自 SpaceX 自己公布的设计，尚无在轨实测或独立测量；该星座能否真正提供可用且低成本的 AI 算力，同样没有第三方验证，且其发射依赖仍在研发中的 Starship。亚马逊、Viasat 与美国天文学会此前提出的反对意见（部署方案与卫星设计信息不足、干扰地面天文观测）以及凯斯勒综合征风险，报道中均未说明 FCC 如何回应或附加了哪些缓解条件。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "FCC authorizes SpaceX's 1-million-satellite Starmind orbital data centers",
+  "zh": "FCC 批准 SpaceX 百万颗卫星轨道数据中心计划"
+ },
+ "permalinks": {
+  "en": "/2026/11/29/fcc-authorizes-spacex-s-1-million-satellite-starmind-orbital-data-22d1/",
+  "zh": "/zh/2026/11/29/fcc-authorizes-spacex-s-1-million-satellite-starmind-orbital-data-22d1/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,57 @@
+{
+ "event_id": "digit-e-government-platform-has-critical-sql-injection-bug-over-1-000-94eb",
+ "issue": "2026-11-29",
+ "section": "tech-industry",
+ "published_at": "2026-11-29T04:35:00+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Available",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Register",
+   "url": "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "The Register's Simon Sharwood reported that DIGIT — India's free Digital Infrastructure for Governance Impact and Transformation platform, described as serving up to 2 billion people across 10 countries — contains a critical SQL injection flaw, and that more than 1,000 live deployments need to patch. The report states the bug can leak data."
+   ],
+   "unconfirmed": [
+    "The report as summarized gives no CVE identifier, no CVSS score, no affected version numbers or patch release, and no statement from the DIGIT maintainers or the Indian government. There is no indication that the flaw has been exploited in the wild, and the figures of 1,000+ deployments, 10 countries and 2 billion people are the report's characterization rather than an independently audited count; readers should treat exploitation status and fix availability as open questions."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据《The Register》记者 Simon Sharwood 报道，印度免费电子政务平台 DIGIT（Digital Infrastructure for Governance Impact and Transformation）存在一个被评定为严重的 SQL 注入漏洞，该平台据称部署在 10 个国家、覆盖多达 20 亿人，超过 1000 个在线实例需要打补丁。"
+   ],
+   "unconfirmed": [
+    "报道未给出该漏洞的 CVE 编号、修复版本或补丁发布方，也未说明漏洞是否已被利用；“20 亿人”“10 个国家”“1000 多个部署”均为报道自身引用的数字，尚无平台维护方声明或独立安全研究予以确认。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "DIGIT e-government platform has critical SQL injection bug, over 1,000 deployments affected",
+  "zh": "印度电子政务平台 DIGIT 曝严重 SQL 注入漏洞"
+ },
+ "permalinks": {
+  "en": "/2026/11/29/digit-e-government-platform-has-critical-sql-injection-bug-over-1-000-94eb/",
+  "zh": "/zh/2026/11/29/digit-e-government-platform-has-critical-sql-injection-bug-over-1-000-94eb/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,57 @@
+{
+ "event_id": "360-and-peking-university-s-scf-rkl-merges-models-by-swapping-5-43-of-38e3",
+ "issue": "2026-11-29",
+ "section": "ai-news",
+ "published_at": "2026-11-28T12:40:00+00:00",
+ "updated": null,
+ "status": "demonstrated",
+ "status_step": 5,
+ "planned": false,
+ "status_label": "Demonstrated",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "QbitAI (量子位)",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247949614&idx=3&sn=ae83524ba1b3e762e320080938cd7e81"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "QbitAI published an article bylined as a team submission from the PKU-360 LLM Joint Lab (360's Sun Lin group and Peking University's Yang Tong group) describing SCF-RKL, a merging method that keeps most of an anchor model's weights and replaces only a small selected subset with parameters from a complementary model, with no training data, model sampling or gradient updates in the fusion step. The article states the paper was accepted at NeurIPS 2026 and reports that on GSM8K some merging baselines hit length-type generation degeneration rates above 97% at 14B and 32B, while SCF-RKL stayed below 1% across four model pairs."
+   ],
+   "unconfirmed": [
+    "the 5.43% parameter figure, the full benchmark tables and any comparison against multi-teacher distillation rest on the authors' own account, with no independent reproduction, released code or conference program entry cited in the available reporting; the report also leaves out which specific model pair the 5.43% applies to and how the complementary parameters are selected."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据量子位报道，360智脑孙林团队与北京大学杨仝团队（北大-360大模型联合实验室）提出稀疏互补融合方法 SCF-RKL，做法是保留锚点模型的绝大部分权重、只从互补模型中挑少量参数替换，融合阶段不需要训练数据、模型采样或梯度更新；文章称在 GSM8K 测试中，部分合并基线在 14B、32B 设置下的“长度型生成失调率”超过 97%，而 SCF-RKL 在四组模型对中均低于 1%，论文已被 NeurIPS 2026 接收。"
+   ],
+   "unconfirmed": [
+    "标题所称“只改 5.43% 参数”未见正文给出对应的模型规模、统计口径或对照基线，正文仅写“少量参数”；融合后各专家能力的具体提升幅度、生成稳定性在 GSM8K 之外任务上的表现、代码与权重是否开源，以及上述数字能否被第三方复现，均只有论文作者一方说法，尚无独立评测。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "360 and Peking University's SCF-RKL merges models by swapping 5.43% of weights",
+  "zh": "360与北大提出SCF-RKL，仅替换5.43%参数融合模型能力"
+ },
+ "permalinks": {
+  "en": "/2026/11/29/360-and-peking-university-s-scf-rkl-merges-models-by-swapping-5-43-of-38e3/",
+  "zh": "/zh/2026/11/29/360-and-peking-university-s-scf-rkl-merges-models-by-swapping-5-43-of-38e3/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

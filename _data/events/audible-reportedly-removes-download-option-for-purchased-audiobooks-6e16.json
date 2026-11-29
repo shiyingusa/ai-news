@@ -1,0 +1,62 @@
+{
+ "event_id": "audible-reportedly-removes-download-option-for-purchased-audiobooks-6e16",
+ "issue": "2026-11-29",
+ "section": "tech-industry",
+ "published_at": "2026-11-28T11:51:27+00:00",
+ "updated": null,
+ "status": "rumored",
+ "status_step": 1,
+ "planned": false,
+ "status_label": "Rumored",
+ "confidence": {
+  "level": "low",
+  "reason": "rumor"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "consumerrights.wiki",
+   "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
+  },
+  {
+   "tier": "community",
+   "name": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50676723"
+  }
+ ],
+ "discovered_via": "Hacker News",
+ "facts": {
+  "en": {
+   "verified": [
+    "Audible's own help documentation now states that titles can only be downloaded to a computer using AudibleSync, a Windows 10 and 11 app whose downloads \"can only be played by transferring them\" to a compatible MP3 player or accessibility device, according to the help text quoted in user reports. Users also report the download button is gone from the Audible website."
+   ],
+   "unconfirmed": [
+    "No statement from Audible itself explains the change, so its date, scope and motivation rest on secondary accounts — a consumer-rights wiki entry, forum posts and social media — rather than a primary announcement. It is also unclear whether the restriction applies to all purchased titles, all regions and existing libraries, or whether any download route remains for ordinary listening on a computer."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "consumerrights.wiki 记录并经由 Hacker News 讨论（tool-1-1）扩散的说法是，Audible 已在其网站上移除已购有声书的下载按钮；Audible 帮助文档目前称，用户只能通过 Windows 10/11 版 AudibleSync 应用把已购书目下载到电脑，且下载文件只能传输到兼容的 MP3 播放器或无障碍设备播放（tool-1-2 引述该帮助页面）。"
+   ],
+   "unconfirmed": [
+    "Audible 未就此发布公开声明，也没有官方给出的变更日期、适用地区或受影响书目范围；已下载文件的后续可用性、是否保留任何网页端导出途径，以及该政策是否适用于所有已购内容，目前仅有用户报告与论坛转述（tool-1-2、tool-1-3），缺少 Audible 的一手确认或独立测试。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Audible reportedly removes download option for purchased audiobooks",
+  "zh": "Audible 移除已购有声书下载选项"
+ },
+ "permalinks": {
+  "en": "/2026/11/29/audible-reportedly-removes-download-option-for-purchased-audiobooks-6e16/",
+  "zh": "/zh/2026/11/29/audible-reportedly-removes-download-option-for-purchased-audiobooks-6e16/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}
