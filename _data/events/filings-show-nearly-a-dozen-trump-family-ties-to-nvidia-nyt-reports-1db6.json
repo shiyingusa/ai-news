@@ -1,0 +1,57 @@
+{
+ "event_id": "filings-show-nearly-a-dozen-trump-family-ties-to-nvidia-nyt-reports-1db6",
+ "issue": "2026-11-30",
+ "section": "tech-industry",
+ "published_at": "2026-11-30T22:30:00+00:00",
+ "updated": null,
+ "status": "reported",
+ "status_step": 2,
+ "planned": false,
+ "status_label": null,
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "New York Times",
+   "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "The New York Times, citing filings, reports nearly a dozen financial ties between the Trump family and Nvidia, including Trump's own Nvidia shares and family investments in AI and data-center companies with Nvidia partnerships."
+   ],
+   "unconfirmed": [
+    "The dollar value, timing and exact structure of each holding, whether any family investment vehicle overlaps with specific Nvidia partnership agreements, and any response from Nvidia, the Trump Organization or the White House — the account as summarized gives no figures and no independent verification of the filings' implications."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "《纽约时报》查阅的申报文件记录了特朗普家族与英伟达之间近十项财务关联，既包括直接持有的英伟达股票，也包括对与英伟达合作的数据中心和 AI 公司的投资——这一点由该报依据文件本身报道。"
+   ],
+   "unconfirmed": [
+    "具体持股规模、投资金额与交易时点未在现有报道中给出；家族成员或英伟达对这些投资是否影响了任何与英伟达相关的政策决定，报道未提供证据；英伟达与特朗普家族均未就此作出回应，上述关联目前只出自《纽约时报》一篇基于文件的报道。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Filings show nearly a dozen Trump family ties to Nvidia, NYT reports",
+  "zh": "申报文件显示特朗普家族与英伟达有近十项财务关联，《纽约时报》报道"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/filings-show-nearly-a-dozen-trump-family-ties-to-nvidia-nyt-reports-1db6/",
+  "zh": "/zh/2026/11/30/filings-show-nearly-a-dozen-trump-family-ties-to-nvidia-nyt-reports-1db6/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

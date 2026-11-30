@@ -1,0 +1,57 @@
+{
+ "event_id": "byd-reportedly-cut-european-car-prices-by-up-to-50-in-november-0034",
+ "issue": "2026-11-30",
+ "section": "ev-energy",
+ "published_at": "2026-11-30T21:34:07+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "InsideEVs",
+   "url": "https://insideevs.com/news/817276/byd-price-war-europe-50/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "BYD ran a Black Friday discount campaign on its cars in Germany in November, with Electrek and CarNewsChina reporting markdowns on 10 electric and plug-in hybrid models (CarNewsChina counts 25 trim versions), ranging from €3,500 to €21,100, and a maximum saving of nearly 49% on the Seal 6 DM-i Touring for buyers who qualified for Germany's federal grant."
+   ],
+   "unconfirmed": [
+    "the widely repeated \"up to 50%\" figure is a pre-subsidy sticker discount on select models only — Bloomberg reported markdowns of almost 40% before subsidies, so the outlets disagree on the headline number, and they also differ on whether 10 or 11 models were discounted; none of the reports say how long the campaign runs or whether it extends beyond Germany to the rest of Europe, despite the item describing it as a Europe-wide move."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "InsideEVs 报道称，比亚迪在 11 月对欧洲销售的车型给出最高 50% 的折扣；Electrek 和 CarNewsChina 进一步指出，这轮优惠集中在德国市场，涉及 10 款纯电和插混车型，折扣幅度从 3,500 欧元到 21,100 欧元不等；其中，符合德国联邦补贴条件的买家购买 Seal 6 DM-i Touring 可省近 49%。彭博社则报道称，部分车型在补贴前降价近 40%。"
+   ],
+   "unconfirmed": [
+    "折扣是否真正覆盖德国以外的欧洲市场，目前只有 InsideEVs 笼统表述为“欧洲”；50% 的最大降幅是否必须叠加政府补贴才能达到；各来源在细节上并不一致——彭博社称补贴前约 40%，Electrek 称接近 50%，CarNewsChina 称涉及 25 个版本、10 款车型，Electrek 则称有 11 款车型；此外，比亚迪官方价目表、促销截止时间以及这轮降价对销量的实际影响，均无独立数据支持。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "BYD Reportedly Cut European Car Prices by Up to 50% in November",
+  "zh": "比亚迪欧洲最高降价50%，价格战前兆显现"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/byd-reportedly-cut-european-car-prices-by-up-to-50-in-november-0034/",
+  "zh": "/zh/2026/11/30/byd-reportedly-cut-european-car-prices-by-up-to-50-in-november-0034/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,57 @@
+{
+ "event_id": "google-and-molecule-one-claim-ai-found-a-commercially-relevant-reaction-f9da",
+ "issue": "2026-11-30",
+ "section": "ai-news",
+ "published_at": "2026-11-30T17:00:00+00:00",
+ "updated": null,
+ "status": "demonstrated",
+ "status_step": 5,
+ "planned": false,
+ "status_label": "Demonstrated",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "TechCrunch reported on November 30 that Google and Molecule.one used AI to discover a chemical reaction the companies characterize as commercially relevant, and framed the work as evidence for the potential of automated laboratories."
+   ],
+   "unconfirmed": [
+    "The identity of the reaction, the AI methods and lab automation used, the evidence behind the \"commercially relevant\" description, and any independent replication — the report cites no paper, benchmark, or measured performance figure."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "TechCrunch 报道称，Google 与 Molecule.one 使用 AI 发现了一个被描述为具商业相关性的化学反应，并将其与自动化实验室的前景联系起来。"
+   ],
+   "unconfirmed": [
+    "反应的具体内容、AI 在其中的具体作用（是提出候选、规划路线，还是由自动化平台执行验证）、是否已有经同行评议的论文、是否有第三方复现，以及两家机构各自的分工；报道均未说明。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Google and Molecule.one claim AI found a commercially relevant reaction",
+  "zh": "Google 与 Molecule.one 称用 AI 发现具商业价值的化学反应"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/google-and-molecule-one-claim-ai-found-a-commercially-relevant-reaction-f9da/",
+  "zh": "/zh/2026/11/30/google-and-molecule-one-claim-ai-found-a-commercially-relevant-reaction-f9da/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

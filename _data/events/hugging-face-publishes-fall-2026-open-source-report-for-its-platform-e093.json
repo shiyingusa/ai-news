@@ -1,0 +1,57 @@
+{
+ "event_id": "hugging-face-publishes-fall-2026-open-source-report-for-its-platform-e093",
+ "issue": "2026-11-30",
+ "section": "ai-news",
+ "published_at": "2026-11-30T22:15:02+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Available",
+ "confidence": {
+  "level": "medium",
+  "reason": "primary + 0 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "primary",
+   "name": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Hugging Face published a post on its own blog titled \"State of Open Source on Hugging Face: Fall 2026,\" dated November 30, 2026, according to the outlet's feed."
+   ],
+   "unconfirmed": [
+    "everything the report itself claims — the specific trends, model or dataset counts, growth figures, and how they were measured — since the post's contents were not available; it is also unconfirmed whether external data or independent verification backs any of its numbers."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Hugging Face 官方博客于 11 月 30 日发布了标题为《State of Open Source on Hugging Face: Fall 2026》的文章，署名 Hugging Face Blog。"
+   ],
+   "unconfirmed": [
+    "文中提出的任何具体数据、增长幅度、排名或趋势判断，均未在可获取的文本中给出；发布方也未在可见范围内说明统计方法、样本范围或是否包含第三方数据核验。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Hugging Face publishes fall 2026 open-source report for its platform",
+  "zh": "Hugging Face 发布 2026 年秋季开源生态盘点"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/hugging-face-publishes-fall-2026-open-source-report-for-its-platform-e093/",
+  "zh": "/zh/2026/11/30/hugging-face-publishes-fall-2026-open-source-report-for-its-platform-e093/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

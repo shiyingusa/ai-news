@@ -1,0 +1,57 @@
+{
+ "event_id": "researchers-ultramob-spyware-by-italy-s-robco-sat-on-apple-s-app-store-0fac",
+ "issue": "2026-11-30",
+ "section": "tech-industry",
+ "published_at": "2026-11-30T18:05:03+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "404 Media",
+   "url": "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "404 Media reported that researchers discovered UltraMob — a commercial surveillance product from the Sicilian firm Robco — live on Apple's App Store for six months under the name \"MySupport,\" published by a developer account called \"Mkv Srls\"; per the researchers, it could activate the phone's microphone, track location, and in some cases access WhatsApp chats, and Apple removed the listing only after the researchers flagged it."
+   ],
+   "unconfirmed": [
+    "the download figure of fewer than 5,000 users comes from a third-party Sensor Tower estimate rather than Apple or the researchers; neither the identity or number of any targeted victims, the specific governments or customers involved, nor any statement from Apple, Robco, or Mkv Srls is established by the available reporting, and the characterization of UltraMob as \"government malware\" rests on the researchers' assessment."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 404 Media 报道，研究人员发现一款名为“MySupport”、由开发者“Mkv Srls”上架的应用实为意大利公司 Robco 开发的政府监控软件 UltraMob；它在苹果 App Store 上架约六个月，直至外部研究人员向苹果举报后才被下架。报道称该应用可开启手机麦克风、追踪位置，并在部分情况下读取 WhatsApp 聊天记录。"
+   ],
+   "unconfirmed": [
+    "下载量“不足 5000 次”来自 Sensor Tower 的第三方估算，并非苹果或开发方公布的数据；报道未说明具体受害目标与感染规模，也未包含苹果或 Robco 的公开回应，因此苹果审核为何放行该应用、UltraMob 是否已实际用于监控特定对象，目前只有研究人员的说法。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Researchers: UltraMob spyware by Italy's Robco sat on Apple's App Store for six months",
+  "zh": "研究人员：意大利 Robco 的政府间谍软件 UltraMob 在苹果 App Store 上架六个月"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/researchers-ultramob-spyware-by-italy-s-robco-sat-on-apple-s-app-store-0fac/",
+  "zh": "/zh/2026/11/30/researchers-ultramob-spyware-by-italy-s-robco-sat-on-apple-s-app-store-0fac/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

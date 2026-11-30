@@ -1,0 +1,62 @@
+{
+ "event_id": "anthropic-reportedly-plans-to-claim-a-break-of-post-quantum-ml-kem-9849",
+ "issue": "2026-11-30",
+ "section": "ai-news",
+ "published_at": "2026-11-30T21:15:00+00:00",
+ "updated": null,
+ "status": "rumored",
+ "status_step": 1,
+ "planned": false,
+ "status_label": "Rumored",
+ "confidence": {
+  "level": "low",
+  "reason": "rumor"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+  },
+  {
+   "tier": "independent",
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "The Guardian reported on Monday, as relayed by Techmeme and CryptoBriefing, that Anthropic plans to announce it has found a way to break ML-KEM, the NIST post-quantum key-encapsulation standard finalized in August 2024. Cryptography researcher Nadim Kobeissi is cited as saying Anthropic's Claude found a vulnerability in lattice-based post-quantum schemes that affects ML-KEM as well as Falcon and ML-DSA, and that the result for now concerns only quantum computers — meaning exploiting it is described as requiring a quantum machine, not a classical one."
+   ],
+   "unconfirmed": [
+    "Anthropic has not published the algorithm, a paper, or any technical detail, and no independent cryptographer has reproduced or reviewed the claimed break; it is unclear whether this is a theoretical weakness, a full break, or a claim about attack cost. The reported delay of Anthropic's next model on safety grounds, the scope of the affected standards, and any disclosure timeline rest on the Guardian's reporting and the researcher's account rather than a primary Anthropic statement."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据《卫报》周一报道，Anthropic 准备公开宣布其找到了一种攻破 ML-KEM 的方法；ML-KEM 是美国国家标准与技术研究院（NIST）推广的抗量子加密标准之一，于 2024 年 8 月定稿（Cryptobriefing 亦转述该报道）。同篇报道称，Anthropic 因安全顾虑推迟发布下一代模型。密码学研究者 Nadim Kobeissi 的说法是，这一发现由 Claude 得出，且影响 ML-KEM、Falcon 和 ML-DSA，目前只对量子计算机成立。"
+   ],
+   "unconfirmed": [
+    "Anthropic 与 NIST 均未公开确认这一结果，也未见论文、算法细节或独立复现，因此它是“真正攻破”还是仅在特定模型下的理论性攻击、需要多大规模的量子计算机、以及是否波及 Falcon 与 ML-DSA，目前都只有单一报道或研究者转述作为依据。报道标题所称的“量子算法”与“目前仅涉及量子计算机”的限定之间存在落差，源报道未作解释；宣布的具体时间与内容亦未确定。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Anthropic reportedly plans to claim a break of post-quantum ML-KEM",
+  "zh": "Anthropic 据报将宣布量子算法破解 ML-KEM，并推迟新模型"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/anthropic-reportedly-plans-to-claim-a-break-of-post-quantum-ml-kem-9849/",
+  "zh": "/zh/2026/11/30/anthropic-reportedly-plans-to-claim-a-break-of-post-quantum-ml-kem-9849/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

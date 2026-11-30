@@ -1,0 +1,57 @@
+{
+ "event_id": "electrify-america-plans-800-kw-ev-charging-pilot-for-2027-f193",
+ "issue": "2026-11-30",
+ "section": "ev-energy",
+ "published_at": "2026-11-30T17:56:45+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": true,
+ "status_label": "Planned",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Electrek",
+   "url": "https://electrek.co/2026/11/30/electrify-america-is-gearing-up-for-800-kw-ev-charging/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Electrify America publicly announced the 800 kW pilot for 2027, larger station formats, and further NACS plug additions, as reported by Electrek from the company's announcement."
+   ],
+   "unconfirmed": [
+    "the number and location of 800 kW chargers, which vehicles can actually accept that power level, station-level grid or cooling requirements, and any independent measurement of delivered output — all of that rests on the company's stated plans."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Electrify America 公开宣布了 2027 年试点 800 kW 直流快充、建设更大充电站、继续增加 NACS 接口这三项计划，Electrek 报道了这一声明。"
+   ],
+   "unconfirmed": [
+    "800 kW 充电桩的具体数量与选址、试点的确切上线时间、车辆端能否真正接受 800 kW 功率，以及新增 NACS 接口的改造范围和完成时间，均只有公司表态，没有独立测试或部署证据。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Electrify America plans 800 kW EV charging pilot for 2027",
+  "zh": "Electrify America 计划 2027 年试点 800 kW 快充并增设 NACS 接口"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/electrify-america-plans-800-kw-ev-charging-pilot-for-2027-f193/",
+  "zh": "/zh/2026/11/30/electrify-america-plans-800-kw-ev-charging-pilot-for-2027-f193/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

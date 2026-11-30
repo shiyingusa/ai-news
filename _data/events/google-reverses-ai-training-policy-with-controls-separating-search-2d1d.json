@@ -1,0 +1,57 @@
+{
+ "event_id": "google-reverses-ai-training-policy-with-controls-separating-search-2d1d",
+ "issue": "2026-11-30",
+ "section": "ai-news",
+ "published_at": "2026-11-30T17:50:03+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "TechCrunch reported that Google reversed the earlier policy change and is adding controls that separate search history from AI training data, after criticism from consumer advocates and a law firm's investigation."
+   ],
+   "unconfirmed": [
+    "the mechanics of the controls, their default state, the rollout date and scope, and whether data already collected under the earlier policy is excluded from training; none of this appears in the report, and Google's own statement is not quoted in detail."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "TechCrunch 报道称 Google 放弃今年早些时候宣布的、允许其用搜索历史训练 AI 模型的政策调整，并改为提供可将搜索历史与 AI 训练数据分开的控制项；报道同时提到消费者权益组织的批评与一家律所的调查是转向的背景。"
+   ],
+   "unconfirmed": [
+    "Google 是否公开确认这一政策回退及其官方表述；新控制项是否已经对用户可见、默认设置如何、适用于哪些模型与地区；以及律所调查的具体内容与结论——这些均仅有 TechCrunch 单一报道支撑，且报道未提供可核对的设置路径或生效日期。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Google reverses AI training policy with controls separating search history from model training",
+  "zh": "Google 撤回 AI 训练政策，用户可将搜索记录与训练数据分开，TechCrunch 报道"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/google-reverses-ai-training-policy-with-controls-separating-search-2d1d/",
+  "zh": "/zh/2026/11/30/google-reverses-ai-training-policy-with-controls-separating-search-2d1d/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

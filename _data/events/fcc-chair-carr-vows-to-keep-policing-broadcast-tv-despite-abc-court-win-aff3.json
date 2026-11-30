@@ -1,0 +1,57 @@
+{
+ "event_id": "fcc-chair-carr-vows-to-keep-policing-broadcast-tv-despite-abc-court-win-aff3",
+ "issue": "2026-11-30",
+ "section": "tech-industry",
+ "published_at": "2026-11-30T19:38:05+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": true,
+ "status_label": "Planned",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Ars Technica reports that FCC Chairman Brendan Carr, in a Friday CNBC interview, said broadcasters are “supposed to operate in the public interest” and that the commission is “going to continue holding broadcasters accountable,” and that ABC won a preliminary injunction ordering a halt to the FCC's early license review of its eight owned stations. The Guardian and CNN report that Judge Loren L. AliKhan of the US District Court for the District of Columbia granted that injunction on Wednesday, November 25, and rejected the FCC's argument that the court lacked jurisdiction."
+   ],
+   "unconfirmed": [
+    "Carr's claim that the judge got the “facts and law wrong” is his own characterization, offered in the interview. No specific new proceeding, rule, or target has been announced, and the article does not say whether the FCC will appeal or how far the injunction restricts future scrutiny of broadcasters. Carr also did not confirm the suggestion that the FCC's actions against ABC were primarily about late-night host Jimmy Kimmel. His stated intentions rest on a single interview rather than a formal FCC document."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据《卫报》和 CNN 报道，美国哥伦比亚特区联邦地区法院法官 Loren L. AliKhan 于 11 月 25 日批准 ABC（迪士尼）申请的初步禁令，叫停 FCC 对 ABC 旗下八家电视台执照的提前审查；Carr 于 11 月 27 日接受 CNBC 采访时称法官“搞错了事实和法律”，并表示会继续以“公共利益”标准问责广播机构。"
+   ],
+   "unconfirmed": [
+    "FCC 下一步的具体动作——是否会启动新的正式调查、听证或执照程序——目前只有 Carr 的电视表态，没有公开文件、法律依据说明或时间表；FCC 的行动是否针对吉米·坎摩尔（Jimmy Kimmel）或特定节目内容，仍是 ABC 在诉讼中的主张，FCC 未予承认，法官的裁决也只针对这项提前审查程序，并同时写明“无人怀疑委员会可以按自己认为合适的方式执法”。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "FCC Chair Carr vows to keep policing broadcast TV despite ABC court win",
+  "zh": "FCC主席Carr称ABC禁令不阻其继续审查电视台"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/fcc-chair-carr-vows-to-keep-policing-broadcast-tv-despite-abc-court-win-aff3/",
+  "zh": "/zh/2026/11/30/fcc-chair-carr-vows-to-keep-policing-broadcast-tv-despite-abc-court-win-aff3/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,62 @@
+{
+ "event_id": "openai-proposes-capability-caps-and-safety-standards-for-eb0f",
+ "issue": "2026-11-30",
+ "section": "ai-news",
+ "published_at": "2026-11-30T19:38:08+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "high",
+  "reason": "primary + 1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/"
+  },
+  {
+   "tier": "primary",
+   "name": "OpenAI",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "OpenAI published a post proposing principles for human control of superintelligence, including evolving limits on capability relative to people and shared safety standards; the proposal is attributed to Sam Altman, Greg Brockman and OpenAI, according to OpenAI's own post as reported by The Decoder."
+   ],
+   "unconfirmed": [
+    "how capability caps would be defined, measured or enforced, who would verify that safety thresholds have been met, whether other frontier labs or governments would adopt the standards, and whether OpenAI has committed to any binding internal limit."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "OpenAI 公开发布原则，呼吁为超级智能建立共同安全标准、设置可调整的能力上限，并在跨越特定门槛前提供安全证明；Altman、Brockman 和 OpenAI 均表示不愿以失去人类控制为代价构建超级智能。"
+   ],
+   "unconfirmed": [
+    "具体门槛如何定义、由谁验证“安全证明”、能力上限如何执行，以及是否有其他实验室或监管机构跟进；The Decoder 的报道未给出这些细节，OpenAI 也未公布时间表。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "OpenAI proposes capability caps and safety standards for superintelligence",
+  "zh": "OpenAI 提议为超级智能设可调能力上限与安全门槛"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/openai-proposes-capability-caps-and-safety-standards-for-eb0f/",
+  "zh": "/zh/2026/11/30/openai-proposes-capability-caps-and-safety-standards-for-eb0f/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,57 @@
+{
+ "event_id": "anthropic-delays-next-model-pretraining-six-weeks-over-safety-concerns-f051",
+ "issue": "2026-11-30",
+ "section": "ai-news",
+ "published_at": "2026-11-30T17:22:08+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Anthropic's own announcement, as described by Amodei's blog post, sets the pretraining start at January instead of November and confirms the internal staff reassignments."
+   ],
+   "unconfirmed": [
+    "that safety and security concerns are the complete reason for the delay, since no outside party has seen the internal security findings; which third-party dependencies are being replaced; which model is affected or when it will be released. The underlying details come from Anthropic's post rather than independent reporting."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Amodei 的博客文章宣布将下一代模型预训练从11月推迟到1月、约六周，并称没有具体安全事件触发这一决定；文章还说明了人员向安全和对齐项目转移的安排。"
+   ],
+   "unconfirmed": [
+    "推迟能否实际提升安全性、被推迟模型的身份，以及修订后的发布或可用日期，均未披露，也没有独立评估支持。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Anthropic delays next model pretraining six weeks over safety concerns",
+  "zh": "Anthropic下一代模型预训练推迟六周，称出于安全考虑"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/anthropic-delays-next-model-pretraining-six-weeks-over-safety-concerns-f051/",
+  "zh": "/zh/2026/11/30/anthropic-delays-next-model-pretraining-six-weeks-over-safety-concerns-f051/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

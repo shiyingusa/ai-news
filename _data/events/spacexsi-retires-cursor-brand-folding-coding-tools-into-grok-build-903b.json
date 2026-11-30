@@ -1,0 +1,62 @@
+{
+ "event_id": "spacexsi-retires-cursor-brand-folding-coding-tools-into-grok-build-903b",
+ "issue": "2026-11-30",
+ "section": "ai-news",
+ "published_at": "2026-11-30T20:00:35+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Available",
+ "confidence": {
+  "level": "high",
+  "reason": "2 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/"
+  },
+  {
+   "tier": "independent",
+   "name": "Grok",
+   "url": "https://grok.com/news/cursor-is-now-grok-build"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "SpaceXSI's own announcement on November 30, 2026 states that Cursor becomes the Grok Build desktop app, that the existing Grok Build TUI becomes its companion terminal product carrying Cursor's agent harness and third-party models, and that the core app experience including the IDE is otherwise unchanged; Cursor's community forum carries the same text."
+   ],
+   "unconfirmed": [
+    "the claim that the rewritten Agents Window is three times more responsive, along with the multiplayer projects and computer-use features, rests only on the company's description with no independent test published; the $60 billion August purchase price for Cursor appears in The Decoder's headline rather than in the announcement text supplied here, and the 10 GW-plus compute expansion and 2027 Starmind satellite launch are stated plans with no dates beyond the year or cost figures attached."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "SpaceXSI 在 grok.com 的官方公告称，公司的 AI 编程产品统一并入 Grok Build 品牌，Cursor 成为 Grok Build 桌面应用，原有 Grok Build TUI 则作为其终端伴生产品，内置 Cursor 的 agent harness 与第三方模型；公告强调核心应用体验不变。Cursor 官方社区论坛同步贴出同一份公告，Unite.AI 亦引述 SpaceXSI 于 2026 年 11 月 30 日发布的说法。"
+   ],
+   "unconfirmed": [
+    "被反复引用的 60 亿美元收购价（2026 年 8 月完成）只见于 The Decoder 的报道，SpaceXSI 公告中并未提及；同样，将算力扩至 10 GW 以上、2027 年发射首颗 Starmind 卫星等计划也只有该篇简短报道作为出处，缺少一手细节。至于重写后的 Agents Window“响应速度提升三倍”、多人协作项目和 computer use 功能，目前均为厂商自述，尚无独立测试或用户实测数据。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "SpaceXSI retires Cursor brand, folding coding tools into Grok Build",
+  "zh": "SpaceXSI 将 Cursor 并入 Grok Build，停用 Cursor 品牌"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/spacexsi-retires-cursor-brand-folding-coding-tools-into-grok-build-903b/",
+  "zh": "/zh/2026/11/30/spacexsi-retires-cursor-brand-folding-coding-tools-into-grok-build-903b/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,57 @@
+{
+ "event_id": "claude-reportedly-helped-crack-the-riemann-hypothesis-mit-technology-dc90",
+ "issue": "2026-11-30",
+ "section": "ai-news",
+ "published_at": "2026-11-30T18:19:07+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Anthropic mathematician Levent Alpöge publicly released a write-up of a proof of the Riemann hypothesis, written in the Lean proof assistant, and Fields Medalist Timothy Gowers said at a conference in the UK's Houses of Parliament that \"it is an amazing moment in the history of mathematics,\" as MIT Technology Review's newsletter reported; Scientific American describes the result as Alpöge's claim and reports that he says it establishes the Generalized Riemann Hypothesis."
+   ],
+   "unconfirmed": [
+    "that the proof is correct or accepted by the mathematical community — no independent verification or peer review is reported, and Alpöge released it only as Lean code with no accompanying paper; how much of the work Claude actually did versus Alpöge himself; and the separate rumors, reported by Nature and flagged in the newsletter as a \"big if,\" that AI labs hold new results that could break encryption."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "《麻省理工科技评论》的通讯报道称，Anthropic 数学家 Levent Alpöge 借助 Claude 破解了黎曼猜想；菲尔兹奖得主 Timothy Gowers 在英国议会的一场会议上称这是“数学史上的惊人时刻”，并称该问题被视为“头号问题”。《科学美国人》也报道了 Alpöge 的证明声明。"
+   ],
+   "unconfirmed": [
+    "该证明是否经过独立验证、是否确实成立仍未确认——Alpöge 只发布了 Lean 代码而没有论文；《科学美国人》称他证明的是“广义黎曼猜想”，与通讯标题所称的黎曼猜想范围不一致，Claude 的具体贡献程度也不清楚。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Claude reportedly helped crack the Riemann hypothesis, MIT Technology Review reports",
+  "zh": "Anthropic 数学家称 Claude 协助攻克黎曼猜想，Gowers 称之为惊人时刻"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/claude-reportedly-helped-crack-the-riemann-hypothesis-mit-technology-dc90/",
+  "zh": "/zh/2026/11/30/claude-reportedly-helped-crack-the-riemann-hypothesis-mit-technology-dc90/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

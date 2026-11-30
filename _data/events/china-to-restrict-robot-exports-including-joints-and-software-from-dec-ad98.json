@@ -1,0 +1,62 @@
+{
+ "event_id": "china-to-restrict-robot-exports-including-joints-and-software-from-dec-ad98",
+ "issue": "2026-11-30",
+ "section": "robotics-autonomy",
+ "published_at": "2026-11-30T22:07:30+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "high",
+  "reason": "2 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Ars Technica",
+   "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+  },
+  {
+   "tier": "independent",
+   "name": "The Robot Report",
+   "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "China’s Ministry of Commerce and General Administration of Customs issued a November 30 notice extending export controls to certain legged and wheeled-legged robots, integrated joints, dexterous robot hands, and related software and technology, citing national security and dual-use applications such as reconnaissance and bomb disposal; exporters will need ministry licenses from December 29, The Robot Report reported."
+   ],
+   "unconfirmed": [
+    "how strictly licenses will be granted — the ministry says applications meeting requirements will be approved — and whether the rules will actually prevent US buyers, including Tesla for its Optimus program, from obtaining Chinese components; the two accounts also differ slightly on timing, with Ars Technica saying “by year’s end” and The Robot Report giving December 29, and neither lists the full performance thresholds."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "中国商务部和海关总署于 11 月 30 日联合发布公告，以国家安全和“军民两用”为由（商务部另称涉及侦察、排爆等用途），对部分高性能机器人及相关的硬件、软件和技术实施出口管制；据《机器人报告》报道，新规自 12 月 29 日生效，届时中国出口商须向商务部申请许可。管制范围包括带腿机器人、轮腿机器人、一体化关节和灵巧手；据 Ars Technica 报道，判定标准涉及不含电池重量超过 65 公斤、具备无线电或卫星通信能力、可在极端高低温环境下运行，以及速度、行程、跳跃和攀爬性能。软件管制范围更广，涵盖为带腿机器人专门设计的操作系统、仿真环境、数据采集与模型训练系统，以及多模态感知、运动控制、导航、人机交互和多机协同等技术；部分双足机器人被豁免于硬件限制。"
+   ],
+   "unconfirmed": [
+    "这些管制是否会实际阻止美国企业获得中国零部件。《机器人报告》提及的受影响方 Tesla Optimus 等美国公司，只是 Ars Technica 的推测性关联，两家公司均未回应；报道也未说明许可审批的实际尺度、被拒概率，以及是否有具体美国客户已被断供。生效时间表述存在差异：Ars Technica 称“年底前”生效，《机器人报告》给出 12 月 29 日这一具体日期，应以商务部公告原文为准，而公告细节未在现有报道中全文呈现。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "China to restrict robot exports, including joints and software, from Dec. 29",
+  "zh": "中国新规管制机器人硬件与软件出口，12月29日生效"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/china-to-restrict-robot-exports-including-joints-and-software-from-dec-ad98/",
+  "zh": "/zh/2026/11/30/china-to-restrict-robot-exports-including-joints-and-software-from-dec-ad98/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}
