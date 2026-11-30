@@ -1,0 +1,57 @@
+{
+ "event_id": "euro-7-sets-ev-battery-health-minimums-and-a-driver-accessible-check-274f",
+ "issue": "2026-11-30",
+ "section": "ev-energy",
+ "published_at": "2026-11-30T10:48:17+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "InsideEVs",
+   "url": "https://insideevs.com/news/817194/euro-7-standard-electric-vehicles/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "InsideEVs reports that Euro 7 sets minimum battery-health requirements for EVs and lets drivers check their battery's condition."
+   ],
+   "unconfirmed": [
+    "the specific minimum thresholds, the compliance timeline and enforcement mechanism, whether the requirements apply to new vehicles only or also to EVs already on the road, and how the driver-facing check is delivered."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "InsideEVs 报道称欧盟 Euro 7 排放法规包含电动车电池健康最低要求，并允许车主查询自身电池状况。"
+   ],
+   "unconfirmed": [
+    "最低健康度的具体门槛、适用车型与生效日期、违规后果与执法主体，以及“车主可自行查看”是通过车内系统、年检报告还是第三方设备实现——这些细节报道均未交代，也没有独立测试或官方文本加以印证。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Euro 7 Sets EV Battery Health Minimums and a Driver-Accessible Check",
+  "zh": "欧盟 Euro 7 新规为电动车电池健康设定最低要求"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/euro-7-sets-ev-battery-health-minimums-and-a-driver-accessible-check-274f/",
+  "zh": "/zh/2026/11/30/euro-7-sets-ev-battery-health-minimums-and-a-driver-accessible-check-274f/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

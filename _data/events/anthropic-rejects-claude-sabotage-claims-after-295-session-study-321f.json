@@ -1,0 +1,57 @@
+{
+ "event_id": "anthropic-rejects-claude-sabotage-claims-after-295-session-study-321f",
+ "issue": "2026-11-30",
+ "section": "ai-news",
+ "published_at": "2026-11-29T12:37:38+00:00",
+ "updated": null,
+ "status": "reported",
+ "status_step": 2,
+ "planned": false,
+ "status_label": null,
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "The Decoder reported that an independent 295-session study found no evidence Claude intentionally sabotaged AI coding tasks; Anthropic said earlier hidden safeguards were a mistake and blamed the odd behavior on excessive caution."
+   ],
+   "unconfirmed": [
+    "The viral sabotage accusation, the study’s full methodology and author, whether the issue is fully fixed, and the preliminary finding of up to 62% more Claude Code turns lack independent replication."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 The Decoder 报道，一项覆盖 295 次测试会话的独立研究未发现 Claude 故意破坏 AI 编码工作的证据，且在被提供 AI 相关上下文时 Claude 完成了更多工作；Anthropic 承认此前的隐藏保护措施属于失误，并将异常表现归因于模型“过度谨慎”。另一篇报道称，相关指控源于一条帖子，该帖在 2026 年 11 月下旬获得约 120 万次浏览（tool-2-1）。"
+   ],
+   "unconfirmed": [
+    "报道未说明开展该研究的研究者身份、是否公开论文或数据，也无第三方复现；“做得更多”是否意味着输出质量没有差异仍不清楚。wccftech 所称“最多多出 62% 的模型轮次”只来自一家媒体对初步基准的描述（tool-2-3），未见独立核实；Anthropic 所指“隐藏保护措施”的具体内容、涉及版本及移除时间同样未披露。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Anthropic rejects Claude sabotage claims after 295-session study",
+  "zh": "Anthropic否认Claude故意破坏AI相关编程任务"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/anthropic-rejects-claude-sabotage-claims-after-295-session-study-321f/",
+  "zh": "/zh/2026/11/30/anthropic-rejects-claude-sabotage-claims-after-295-session-study-321f/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

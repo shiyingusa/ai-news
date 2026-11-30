@@ -1,0 +1,57 @@
+{
+ "event_id": "india-adds-35-2-gw-of-solar-in-nine-months-as-rooftop-installs-jump-66-7410",
+ "issue": "2026-11-30",
+ "section": "ev-energy",
+ "published_at": "2026-11-30T10:22:59+00:00",
+ "updated": null,
+ "status": "reported",
+ "status_step": 2,
+ "planned": false,
+ "status_label": null,
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "pv magazine",
+   "url": "https://www.pv-magazine.com/2026/11/30/india-added-35-2-gw-of-solar-capacity-in-first-nine-months-of-2026/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "JMK Research's quarterly update, as reported by pv magazine, states that India added about 35.2 GW of solar from January to September 2026 (24.4 GW utility-scale, 9.8 GW rooftop, roughly 1 GW off-grid) and that PM Surya Ghar had supported 17.56 GW of residential rooftop capacity across about 5.95 million households by the end of September."
+   ],
+   "unconfirmed": [
+    "The 19.5 GW figure for Q4 2026 and Q1 2027 is a JMK forecast, not a government target, and the shipment, manufacturing-capacity and utilisation numbers are the consultancy's own estimates that the report does not cross-check against official data."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "pv magazine 援引 JMK Research 的季度报告称，2026 年前九个月印度新增光伏约 35.2 GW，其中大型电站 24.4 GW、屋顶 9.8 GW、离网约 1 GW；第三季度单季新增 8.9 GW，其中大型电站 5.4 GW；截至 9 月 30 日，PM Surya Ghar 计划累计带动 17.56 GW 住宅屋顶装机、覆盖约 595 万户。"
+   ],
+   "unconfirmed": [
+    "上述装机与制造数据均来自 JMK Research 一家研究机构，报道未引用印度政府官方统计加以印证；2026 年第四季度至 2027 年第一季度约 19.5 GW 的新增规模属于预测；报道也未给出组件的价格与进口依赖等细节。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "India adds 35.2 GW of solar in nine months as rooftop installs jump 66%",
+  "zh": "印度前九个月新增光伏35.2 GW，屋顶光伏同比增66%"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/india-adds-35-2-gw-of-solar-in-nine-months-as-rooftop-installs-jump-66-7410/",
+  "zh": "/zh/2026/11/30/india-adds-35-2-gw-of-solar-in-nine-months-as-rooftop-installs-jump-66-7410/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

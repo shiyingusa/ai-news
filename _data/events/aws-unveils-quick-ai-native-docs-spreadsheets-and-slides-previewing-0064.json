@@ -1,0 +1,57 @@
+{
+ "event_id": "aws-unveils-quick-ai-native-docs-spreadsheets-and-slides-previewing-0064",
+ "issue": "2026-11-30",
+ "section": "ai-news",
+ "published_at": "2026-11-30T10:45:01+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "GeekWire",
+   "url": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "AWS announced AI-native document, spreadsheet and presentation apps under the name AWS Quick, with previews starting in December and January, per GeekWire's reporting from the Las Vegas event."
+   ],
+   "unconfirmed": [
+    "pricing, the full feature set, general availability, and whether Quick opens or edits existing Microsoft and Google file formats — the report does not say, and no independent hands-on testing exists yet."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "AWS 在拉斯维加斯的一场活动中发布了 AWS Quick 旗下 AI 原生文档、表格与演示应用，GeekWire 现场报道了此事，并给出 12 月和 1 月两个预览时间点。"
+   ],
+   "unconfirmed": [
+    "具体功能清单、定价、是否兼容 Microsoft 和 Google 的文件格式、预览覆盖哪些客户与区域，以及实际使用效果，均无公开信息或独立测试支撑。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "AWS unveils Quick: AI-native docs, spreadsheets and slides, previewing December–January",
+  "zh": "AWS 推出 AI 原生办公套件 AWS Quick，12 月起预览"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/aws-unveils-quick-ai-native-docs-spreadsheets-and-slides-previewing-0064/",
+  "zh": "/zh/2026/11/30/aws-unveils-quick-ai-native-docs-spreadsheets-and-slides-previewing-0064/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

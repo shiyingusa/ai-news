@@ -1,0 +1,62 @@
+{
+ "event_id": "preprint-claims-one-shot-vlm-backdoors-by-editing-weights-directly-abb9",
+ "issue": "2026-11-30",
+ "section": "ai-news",
+ "published_at": "2026-11-29T17:12:02+00:00",
+ "updated": null,
+ "status": "demonstrated",
+ "status_step": 5,
+ "planned": false,
+ "status_label": "Demonstrated",
+ "confidence": {
+  "level": "medium",
+  "reason": "primary + 0 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "primary",
+   "name": "arXiv",
+   "url": "https://arxiv.org/abs/2611.27425"
+  },
+  {
+   "tier": "community",
+   "name": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50689903"
+  }
+ ],
+ "discovered_via": "Hacker News",
+ "facts": {
+  "en": {
+   "verified": [
+    "The paper, posted to arXiv, presents TrojanMaxxing as a gradient-free, training-free method that reframes implanting visually triggered backdoors in vision-language models as a weight-space programming (WSP) task; it credits Takehi et al. with introducing WSP, which the abstract says has previously been used to improve performance on math reasoning, medical QA and other benchmarks."
+   ],
+   "unconfirmed": [
+    "The attack's success rate, transferability across VLMs and robustness rest on the authors' own experiments with no independent replication reported; whether direct weight editing of this kind qualifies as a \"backdoor\" in the traditional sense is disputed by commenters, and the paper as described leaves open which deployed models are affected and what mitigation, if any, works."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "arXiv 预印本《TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming》提出一种名为 TrojanMaxxing 的方法，据其摘要与正文，该方法无需梯度下降、也无需再训练，借助“权重空间编程”（WSP，即让前沿大模型直接查看并改写另一模型的权重以达成某个高层目标）向视觉语言模型植入由图像触发的后门；WSP 此前由 Takeiki 等人的工作提出，已被用于提升数学推理、医学问答等基准表现（来源：arXiv 摘要页与 HTML 全文）。"
+   ],
+   "unconfirmed": [
+    "论文自述的攻击成功率、对真实部署模型和更大模型的可迁移性，均无独立复现或第三方评测支持；该预印本未经同行评审，也未见代码或模型公开。此外，Hacker News 评论者 jameshart 等质疑这算不算传统意义上的“后门”，认为它更像是对本就不可信的模型输入处理能力的操纵——这一分歧尚未有定论。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Preprint claims one-shot VLM backdoors by editing weights directly",
+  "zh": "TrojanMaxxing 论文称无需梯度下降即可一次性植入 VLM 后门"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/preprint-claims-one-shot-vlm-backdoors-by-editing-weights-directly-abb9/",
+  "zh": "/zh/2026/11/30/preprint-claims-one-shot-vlm-backdoors-by-editing-weights-directly-abb9/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

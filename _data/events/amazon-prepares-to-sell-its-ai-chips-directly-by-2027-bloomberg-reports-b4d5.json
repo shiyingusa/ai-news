@@ -1,0 +1,57 @@
+{
+ "event_id": "amazon-prepares-to-sell-its-ai-chips-directly-by-2027-bloomberg-reports-b4d5",
+ "issue": "2026-11-30",
+ "section": "chips-compute",
+ "published_at": "2026-11-30T09:45:01+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": true,
+ "status_label": "Planned",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "Bloomberg's Matt Day reported that Amazon is gearing up to sell its AI chips directly to other companies by 2027, building on a decade of designing silicon and renting it out through its cloud business; the report says Amazon must still persuade prospective buyers that its chips are good enough."
+   ],
+   "unconfirmed": [
+    "The $100 billion potential-business figure is a projection, not a booked revenue number; the 2027 direct-sales timing is an intended plan rather than a shipped offering, and no named customers, prices, chip specifications or independent performance benchmarks were disclosed. The account rests on a single Bloomberg feature, with no independent confirmation of the sales plan."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "彭博社记者 Matt Day 的特稿报道称，亚马逊过去十年一直在自研 AI 芯片，并主要在自家云业务中出租这些芯片；目前公司正准备最早于 2027 年直接向其他企业出售芯片。报道同时指出，亚马逊需要说服外部客户相信其芯片性能够用。"
+   ],
+   "unconfirmed": [
+    "报道提到的“该业务规模可能达 1000 亿美元”是前瞻性估算而非已实现收入；2027 年的直销时间表属于计划，报道未给出已签约客户、订单量、芯片型号、售价或产能数字，亚马逊也未公布直销的具体条款与条件。这些均有待亚马逊官方确认或独立验证。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Amazon prepares to sell its AI chips directly by 2027, Bloomberg reports",
+  "zh": "亚马逊据报筹备2027年前直接对外销售自研AI芯片"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/amazon-prepares-to-sell-its-ai-chips-directly-by-2027-bloomberg-reports-b4d5/",
+  "zh": "/zh/2026/11/30/amazon-prepares-to-sell-its-ai-chips-directly-by-2027-bloomberg-reports-b4d5/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

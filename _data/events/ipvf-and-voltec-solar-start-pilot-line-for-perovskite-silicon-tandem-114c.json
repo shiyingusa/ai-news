@@ -1,0 +1,57 @@
+{
+ "event_id": "ipvf-and-voltec-solar-start-pilot-line-for-perovskite-silicon-tandem-114c",
+ "issue": "2026-11-30",
+ "section": "ev-energy",
+ "published_at": "2026-11-30T07:45:48+00:00",
+ "updated": null,
+ "status": "demonstrated",
+ "status_step": 5,
+ "planned": false,
+ "status_label": "Demonstrated",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "pv magazine",
+   "url": "https://www.pv-magazine.com/2026/11/30/ipvf-voltec-solar-commission-pilot-production-line-for-perovskite-silicon-tandem-modules/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "IPVF and Voltec Solar inaugurated the pilot line and entered a pre-industrial phase on Nov. 26, with perovskite deposition on substrates up to 30 cm × 60 cm at IPVF's Palaiseau site, according to the partners and pv magazine."
+   ],
+   "unconfirmed": [
+    "the 26% efficiency target for end-2027 and the 30% aspiration are goals, not measured module results, and no tandem module efficiency, yield or stability data has been published; the 5 GW factory the two announced in November 2022 has not materialized and neither partner has publicly reaffirmed it, and no commercial product, price or availability has been disclosed."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 pv magazine 报道，IPVF 与 Voltec Solar 于 11 月 26 日为这条中试线举行启用仪式，产线可处理最大 30 cm × 60 cm 衬底；STaFF 项目 2022 年启动，总预算 3000 万欧元，中试线及设备占 750 万欧元，并获法国 2030 计划 860 万欧元资助。"
+   ],
+   "unconfirmed": [
+    "2027 年底效率 26% 且符合 IEC 标准的“稳定原型”、以及研究团队此后要用现有中试线冲击 30% 效率，目前都是计划目标，报道未给出任何中试组件的实测效率、稳定性数据或产线产能；2022 年提出的 5 GW 叠层组件工厂至今未落地，双方也未公开重申这一规模。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "IPVF and Voltec Solar Start Pilot Line for Perovskite-Silicon Tandem Modules",
+  "zh": "IPVF与Voltec Solar启用钙钛矿硅叠层组件中试线"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/ipvf-and-voltec-solar-start-pilot-line-for-perovskite-silicon-tandem-114c/",
+  "zh": "/zh/2026/11/30/ipvf-and-voltec-solar-start-pilot-line-for-perovskite-silicon-tandem-114c/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

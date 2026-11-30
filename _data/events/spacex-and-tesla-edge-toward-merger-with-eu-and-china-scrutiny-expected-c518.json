@@ -1,0 +1,57 @@
+{
+ "event_id": "spacex-and-tesla-edge-toward-merger-with-eu-and-china-scrutiny-expected-c518",
+ "issue": "2026-11-30",
+ "section": "tech-industry",
+ "published_at": "2026-11-30T05:55:00+00:00",
+ "updated": null,
+ "status": "rumored",
+ "status_step": 1,
+ "planned": false,
+ "status_label": "Rumored",
+ "confidence": {
+  "level": "low",
+  "reason": "rumor"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Wall Street Journal",
+   "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?st=YjRsD4"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "The Wall Street Journal reported that SpaceX and Tesla are moving closer to a potential merger, that the deal would be the largest ever, and that it would likely face regulatory scrutiny in the EU and China, where SpaceX's status as a military contractor may raise concerns; TipRanks, citing the Journal, put the combined value at $3.4 trillion and said an agreement could come by year-end."
+   ],
+   "unconfirmed": [
+    "Neither company has confirmed the talks, and no terms, filing, exchange ratio or date have been disclosed. The $3.4 trillion figure and the suggestion that a premium of 20% or more may be needed to win shareholder support rest on advisers and investors speaking to the Journal, not on a filing; the year-end timetable is reported, not announced, and the Journal's own framing is that the merger is \"potential.\""
+   ]
+  },
+  "zh": {
+   "verified": [
+    "《华尔街日报》报道，SpaceX 与特斯拉正逐步接近合并，若成交将是史上规模最大的交易，并可能在今年年底前推进；报道同时指出，该交易预计会在欧盟和中国面临监管审查，而 SpaceX 的军方承包商身份在特斯拉的重要市场中国可能引发顾虑。另外，《卫报》2026 年 10 月 21 日报道，马斯克在特斯拉财报发布之际公开提出了与 SpaceX 合并的设想。"
+   ],
+   "unconfirmed": [
+    "交易的具体条款、估值和时间表都没有官方文件支持。TipRanks 援引《华尔街日报》称合并后估值约 3.4 万亿美元，顾问认为可能需要 20% 以上溢价才能获得足够支持，但 SpaceX 与特斯拉均未确认，也没有申报文件或正式公告；交易能否如报道所说在年底前达成，同样无法确认。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "SpaceX and Tesla edge toward merger, with EU and China scrutiny expected, WSJ reports",
+  "zh": "SpaceX 与特斯拉接近合并，欧盟与中国审查或成关键，《华尔街日报》报道"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/spacex-and-tesla-edge-toward-merger-with-eu-and-china-scrutiny-expected-c518/",
+  "zh": "/zh/2026/11/30/spacex-and-tesla-edge-toward-merger-with-eu-and-china-scrutiny-expected-c518/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

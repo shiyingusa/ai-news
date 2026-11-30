@@ -1,0 +1,57 @@
+{
+ "event_id": "south-korea-s-lee-defends-chip-support-as-us-warns-tariffs-could-rise-5559",
+ "issue": "2026-11-30",
+ "section": "chips-compute",
+ "published_at": "2026-11-30T04:15:00+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": true,
+ "status_label": "Planned",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/amp/southkorea/politics/20261129/president-defends-state-backing-for-chip-industry-against-us-tariff-scheme"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "The Korea Times reported that President Lee Jae Myung defended expanded state support for the chip industry on Sunday, and that Washington cited Korean oversupply risks while warning tariffs could climb from 15% to 25%."
+   ],
+   "unconfirmed": [
+    "Whether the US will actually raise the rate, on what timeline, and which Korean programs or products it would cover; the report quotes no formal US notice, and Seoul's response beyond Lee's defense is not detailed."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据《韩国时报》报道，李在明周日公开为政府在产业发展中承担更大角色辩护；同一报道称，美方提及韩国相关计划带来芯片产能过剩风险，并警告关税可能由 15% 升至 25%。"
+   ],
+   "unconfirmed": [
+    "美方是否已作出正式关税决定或发出正式通知、上调的时间表、以及是否只针对芯片产品，报道均未交代；韩国新增支持的具体规模与形式同样缺席。25% 目前仅是警告中的数字，尚无独立来源证实会实施。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "South Korea's Lee defends chip support as US warns tariffs could rise to 25%",
+  "zh": "韩国总统李在明为芯片产业国家支持辩护，美国警告关税或升至25%"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/south-korea-s-lee-defends-chip-support-as-us-warns-tariffs-could-rise-5559/",
+  "zh": "/zh/2026/11/30/south-korea-s-lee-defends-chip-support-as-us-warns-tariffs-could-rise-5559/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

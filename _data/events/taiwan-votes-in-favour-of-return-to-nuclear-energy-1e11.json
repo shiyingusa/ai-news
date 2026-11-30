@@ -1,0 +1,57 @@
+{
+ "event_id": "taiwan-votes-in-favour-of-return-to-nuclear-energy-1e11",
+ "issue": "2026-11-30",
+ "section": "ev-energy",
+ "published_at": "2026-11-30T10:27:06+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/taiwan-votes-in-favour-of-return-to-nuclear-energy"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "World Nuclear News reported that preliminary referendum results show Taiwanese voters backing nuclear power and an end to the phase-out policy."
+   ],
+   "unconfirmed": [
+    "The final certified result, turnout, the size of the majority and whether the referendum is binding are all unstated; the report also leaves out the government's implementation plans, any restart timetable and which reactors would be affected."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据《世界核新闻》报道，台湾全国性公投的初步计票显示，选民支持使用核能，并要求结束政府的核电退场政策。"
+   ],
+   "unconfirmed": [
+    "报道没有提供具体票数、投票率，也没有说明公投是否具有法律约束力、最终计票结果如何、政府作何回应，以及任何机组重启或政策修订的时间表。由于目前只有初步结果，最终数字仍可能变动。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Taiwan votes in favour of return to nuclear energy",
+  "zh": "台湾公投初步结果显示支持核电、反对退场政策"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/taiwan-votes-in-favour-of-return-to-nuclear-energy-1e11/",
+  "zh": "/zh/2026/11/30/taiwan-votes-in-favour-of-return-to-nuclear-energy-1e11/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

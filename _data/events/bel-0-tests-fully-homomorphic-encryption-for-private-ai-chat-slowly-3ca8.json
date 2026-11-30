@@ -1,0 +1,57 @@
+{
+ "event_id": "bel-0-tests-fully-homomorphic-encryption-for-private-ai-chat-slowly-3ca8",
+ "issue": "2026-11-30",
+ "section": "ai-news",
+ "published_at": "2026-11-30T08:00:00+00:00",
+ "updated": null,
+ "status": "demonstrated",
+ "status_step": 5,
+ "planned": false,
+ "status_label": "Demonstrated",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Wired AI",
+   "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Wired reports that Bel-0 is a research preview of a large language model that performs its computations under fully homomorphic encryption, a technique that lets a model process data while it remains encrypted (as described in the FHE explainer at tool-2-2); the same report states that the system is very slow and has limited capabilities today."
+   ],
+   "unconfirmed": [
+    "The report gives no latency, throughput, model-size or cost figures, no public availability date, and no independent benchmark; the claim that Bel-0 is the first LLM of its kind rests on its developers' description, and it is not established that this setup delivers the same guarantees as the “end-to-end encrypted” messaging apps the phrase usually evokes."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 WIRED 报道，Bel-0 是采用全同态加密（FHE）进行私密 AI 对话的大语言模型研究预览；该报道称其速度极慢、能力有限。"
+   ],
+   "unconfirmed": [
+    "Bel-0 是否确为“首个”此类模型、其端到端加密能否提供所称的隐私保证，以及实际可用时间与范围，均无独立测试或第三方验证。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Bel-0 Tests Fully Homomorphic Encryption for Private AI Chat, Slowly",
+  "zh": "Bel-0：全同态加密 LLM 研究预览，私密但极慢"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/bel-0-tests-fully-homomorphic-encryption-for-private-ai-chat-slowly-3ca8/",
+  "zh": "/zh/2026/11/30/bel-0-tests-fully-homomorphic-encryption-for-private-ai-chat-slowly-3ca8/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

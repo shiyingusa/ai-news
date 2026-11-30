@@ -1,0 +1,57 @@
+{
+ "event_id": "japan-overtakes-us-in-cyberattacks-per-capita-as-ai-assisted-attacks-4bd2",
+ "issue": "2026-11-30",
+ "section": "tech-industry",
+ "published_at": "2026-11-30T08:47:52+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Financial Times",
+   "url": "https://www.ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "The Financial Times analysis, as relayed by Techmeme, reports that Japan's per-capita cyberattack rate has overtaken the US and that hundreds of AI-enhanced breaches disrupted popular apps and websites during the year."
+   ],
+   "unconfirmed": [
+    "The \"600M+\" personal-records figure is described as potentially breached, not confirmed as stolen; the analysis' per-capita methodology, its definition of an AI-assisted attack, the identity or affiliation of the attackers, and any government or incident-response confirmation are not provided in the available account."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据《金融时报》报道（Techmeme 转述），日本的人均网络攻击数量已超过美国，且数百起经 AI 增强的数据泄露事件使热门应用和网站下线。"
+   ],
+   "unconfirmed": [
+    "逾 6 亿条个人信息泄露只是“可能”的上限估计，未经独立核实；报道未点名具体受害企业，也未说明统计方法、时间跨度、数据来源，以及 AI 在攻击中所起作用的独立测量结果。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Japan overtakes US in cyberattacks per capita as AI-assisted attacks surge, FT analysis finds",
+  "zh": "日本人均遭网络攻击数超美国，AI 辅助攻击今年或致 6 亿条个人信息泄露"
+ },
+ "permalinks": {
+  "en": "/2026/11/30/japan-overtakes-us-in-cyberattacks-per-capita-as-ai-assisted-attacks-4bd2/",
+  "zh": "/zh/2026/11/30/japan-overtakes-us-in-cyberattacks-per-capita-as-ai-assisted-attacks-4bd2/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}
