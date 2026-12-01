@@ -1,0 +1,57 @@
+{
+ "event_id": "google-reportedly-plans-agentic-search-by-2027-that-emails-shops-and-829f",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-12-01T18:19:21+00:00",
+ "updated": null,
+ "status": "rumored",
+ "status_step": 1,
+ "planned": false,
+ "status_label": "Rumored",
+ "confidence": {
+  "level": "low",
+  "reason": "rumor"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "The Decoder reports that an internal Google strategy paper describes turning Search into a personal AI agent from 2027 that would also send emails, shop and call businesses."
+   ],
+   "unconfirmed": [
+    "That Google has adopted or will ship this strategy — the company has made no public statement — and the specific capabilities, product boundaries, any 2027 dates, and how privacy safeguards or advertising would be handled."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "The Decoder 报道称，其看到的一份谷歌内部战略文件描述了从 2027 年起让搜索充当个人 AI 代理、承担发邮件、购物和致电商家等任务的设想。"
+   ],
+   "unconfirmed": [
+    "谷歌是否已正式采纳并承诺推进该路线——公司未公开回应，也没有产品公告、时间表、定价或独立测试；报道本身承认，隐私保护和广告业务如何处理仍无答案。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Google reportedly plans agentic Search by 2027 that emails, shops and calls",
+  "zh": "谷歌据报计划2027年将搜索变为能发邮件、购物、打电话的AI代理"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/google-reportedly-plans-agentic-search-by-2027-that-emails-shops-and-829f/",
+  "zh": "/zh/2026/12/01/google-reportedly-plans-agentic-search-by-2027-that-emails-shops-and-829f/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

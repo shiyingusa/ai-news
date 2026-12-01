@@ -1,0 +1,57 @@
+{
+ "event_id": "kernel-raises-60m-series-b-at-600m-valuation-for-ai-agent-browsers-6b89",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-12-01T20:55:01+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Semafor",
+   "url": "https://www.semafor.com/article/11/30/2026/ai-browser-startup-kernel-raises-60m"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "Semafor's J.D. Capelouto reported that Kernel, a startup making cloud-based browsers that let AI agents navigate websites and complete tasks such as maintaining logins, raised a $60 million Series B at a $600 million valuation."
+   ],
+   "unconfirmed": [
+    "The report as summarized does not name the investors or lead investor, say whether the $600 million figure is pre- or post-money, give Kernel's total funding to date, or specify how the proceeds will be used; no independent benchmark or customer numbers for the browser infrastructure appear, and the funding amount and valuation rest on Semafor's reporting alone."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 Semafor 记者 J.D. Capelouto 报道，为 AI 代理提供云端浏览器的初创公司 Kernel 完成了 6000 万美元的 B 轮融资，估值 6 亿美元；该公司的云端浏览器可以让 AI 代理浏览网站、保持登录状态并完成其他任务。"
+   ],
+   "unconfirmed": [
+    "报道没有提到领投方及其他投资方、本轮资金的具体用途、公司累计融资额和客户数量；也没有说明估值是投前还是投后、融资是否已经交割。上述信息目前仅出自 Semafor 一家媒体的报道，尚未见到 Kernel 官方声明的独立确认。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Kernel raises $60M Series B at $600M valuation for AI agent browsers",
+  "zh": "Kernel 以 6 亿美元估值完成 6000 万美元 B 轮融资"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/kernel-raises-60m-series-b-at-600m-valuation-for-ai-agent-browsers-6b89/",
+  "zh": "/zh/2026/12/01/kernel-raises-60m-series-b-at-600m-valuation-for-ai-agent-browsers-6b89/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,57 @@
+{
+ "event_id": "microwave-route-melts-cement-ingredients-in-seconds-nature-paper-reports-a8dc",
+ "issue": "2026-12-01",
+ "section": "science-bio",
+ "published_at": "2026-12-01T21:01:18+00:00",
+ "updated": null,
+ "status": "demonstrated",
+ "status_step": 5,
+ "planned": false,
+ "status_label": "Demonstrated",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Ars Technica",
+   "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Ars Technica reports that a Nature paper led by Paulo Monteiro, an environmental engineer at UC Berkeley, proposes melting cement raw materials with microwaves in seconds rather than baking them in a rotary kiln for hours. The article's figures for the incumbent process — kiln temperatures around 1,450° C, cement at roughly 7.5 percent of human CO2 emissions, with about 40 percent of that from fuel combustion and the remainder released by limestone itself — are consistent with well-established industry accounting."
+   ],
+   "unconfirmed": [
+    "The report gives no experimental scale, energy consumption, product quality or cost data from the paper, so the claim that microwave clinker can replace kiln clinker at industrial volume rests on the authors' work alone, without independent replication or a demonstrated pilot plant. The article also does not state how much energy the microwave route consumes per ton, whether the resulting clinker meets cement standards, or when the approach could be commercialized."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 Ars Technica 报道，《自然》杂志刊出的一篇论文提出，由加州大学伯克利分校环境工程师 Paulo Monteiro 领衔的团队采用微波在数秒内熔化水泥原料，而非常规回转窑在约 1,450°C 下烘烧数小时；报道同时给出水泥约占人类二氧化碳排放 7.5%、其中仅约四成来自燃料燃烧、其余来自石灰石受热分解的行业数据。"
+   ],
+   "unconfirmed": [
+    "该工艺的实际处理规模、能耗与能效、产出熟料的质量与强度是否达到水泥标准、微波电力来源是否真正低碳，以及成本与商业化时间表；这些在报道中均未给出，且报道属于对论文的二手转述，上述技术细节目前只依赖 Ars Technica 一家媒体的描述，而非独立复现或第三方测试。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Microwave route melts cement ingredients in seconds, Nature paper reports",
+  "zh": "微波数秒熔化水泥原料，Nature论文提出新路线"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/microwave-route-melts-cement-ingredients-in-seconds-nature-paper-reports-a8dc/",
+  "zh": "/zh/2026/12/01/microwave-route-melts-cement-ingredients-in-seconds-nature-paper-reports-a8dc/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

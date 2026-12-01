@@ -1,0 +1,57 @@
+{
+ "event_id": "terrafirma-raises-290m-series-b-at-2-9b-valuation-to-retrofit-8fb7",
+ "issue": "2026-12-01",
+ "section": "robotics-autonomy",
+ "published_at": "2026-12-01T19:55:01+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Forbes",
+   "url": "https://www.forbes.com/sites/annatong/2026/12/01/this-startup-turning-gamers-into-bulldozer-operators-raised-290-million/"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "Forbes' Anna Tong reported on December 1, 2026 that TerraFirma raised a $290M Series B at a $2.9B valuation, months after a $100M Series A; the company retrofits construction machines for semi-autonomous operation, was founded by two former SpaceX engineers, and recruits champion gamers to run its robotic earthmovers."
+   ],
+   "unconfirmed": [
+    "The lead investor (Felicis) and the Austin headquarters appear only in secondary coverage (unite.ai, RobotsBeat, Austin Business Journal), not in the Forbes summary itself, and no company announcement or filing was supplied. Also unconfirmed: fleet size or number of machines in commercial use, safety or productivity data, revenue, and the specific terms attached to the valuation."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据《福布斯》记者 Anna Tong 12 月 1 日报道，TerraFirma 完成 2.9 亿美元 B 轮融资，估值 29 亿美元，距其 1 亿美元 A 轮仅数月；该公司由两名前 SpaceX 工程师创立，通过改装挖掘机等土方机械实现半自主作业，并雇佣远程操作员。奥斯汀商业期刊、RobotsBeat 与 Unite.AI 同日报道了相同的融资额与估值。"
+   ],
+   "unconfirmed": [
+    "领投方为 Felicis 仅见于 Unite.AI 一家报道；融资具体用途、已改装或在役设备数量、作业安全记录与营收数据均未披露；“招募电竞高手担任操作员”属公司说法，无独立验证；此外也没有公司新闻稿或监管文件等一手材料，估值与实际交付规模之间的关系无法核实。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "TerraFirma raises $290M Series B at $2.9B valuation to retrofit construction machines",
+  "zh": "TerraFirma 完成 2.9 亿美元 B 轮，估值 29 亿美元"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/terrafirma-raises-290m-series-b-at-2-9b-valuation-to-retrofit-8fb7/",
+  "zh": "/zh/2026/12/01/terrafirma-raises-290m-series-b-at-2-9b-valuation-to-retrofit-8fb7/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,57 @@
+{
+ "event_id": "nvidia-vera-rubin-reaches-general-availability-on-aws-ec2-p7-2e82",
+ "issue": "2026-12-01",
+ "section": "chips-compute",
+ "published_at": "2026-12-01T18:00:22+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Available",
+ "confidence": {
+  "level": "medium",
+  "reason": "primary + 0 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "primary",
+   "name": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "NVIDIA's own announcement states that Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available, and that NVIDIA's comparison puts them at 2.3x and 2.6x the GPU compute of the previous P6e-GB300 UltraServers and P6-B300 instances respectively; secondary coverage repeats these figures without adding independent testing (tool-2-1, tool-2-2)."
+   ],
+   "unconfirmed": [
+    "pricing, which AWS regions and how much capacity are actually available, and any independent benchmark — the \"10x performance increase with high interactivity on Vera Rubin compared with GB300\" for Amazon Ergo is described as initial benchmarks run by NVIDIA, and the 2 million additional GPUs are a 2027–2028 deployment plan, not delivered capacity."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "NVIDIA 在 AWS re:Invent 上宣布，基于 Vera Rubin 平台的 Amazon EC2 P7-VeraRubin UltraServers 与 P7-Rubin 实例已正式可用；NVIDIA 称 P7-VeraRubin UltraServer 的 GPU 算力是上一代 P6e-GB300 UltraServer 的 2.3 倍，P7-Rubin 是 P6-B300 的 2.6 倍，P7-Rubin 可支持约 1 万亿参数规模的模型训练与推理。这些数据均出自 NVIDIA 自己的对比，另有俄语和土耳其语媒体报道复述了同一批数字与实例名称。"
+   ],
+   "unconfirmed": [
+    "新实例的价格、开放区域、可售容量与配额均未披露；2.3 倍、2.6 倍以及 Nemotron/Ergo 在 Vera Rubin 上“10 倍性能”的说法都是厂商自测，没有第三方基准验证；Vera CPU 基础设施只是“正在推进”接入 AWS，尚无时间表；此前公布的 2027-2028 年在 AWS 部署 200 万块 GPU 仍是计划而非已交付。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "NVIDIA Vera Rubin reaches general availability on AWS EC2 P7 UltraServers",
+  "zh": "NVIDIA Vera Rubin 登陆 AWS，EC2 P7 实例正式可用"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/nvidia-vera-rubin-reaches-general-availability-on-aws-ec2-p7-2e82/",
+  "zh": "/zh/2026/12/01/nvidia-vera-rubin-reaches-general-availability-on-aws-ec2-p7-2e82/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

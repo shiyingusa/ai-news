@@ -1,0 +1,57 @@
+{
+ "event_id": "uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-40d4",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-12-01T19:57:20+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "The Decoder reported on 1 December 2026 that the UK AI Security Institute warns AI is increasingly being used to build new AI systems, and that Prime Minister Burnham called for an international \"line in the sand\" on human control, which he wants to pursue through the UK's G20 presidency."
+   ],
+   "unconfirmed": [
+    "The article does not link to or quote the AISI warning itself, so its scope, evidence and publication date are unverified, and the claim that spending on research agents at OpenAI already exceeds staff costs is given without a figure, time period, definition or OpenAI statement. Details of the proposed international agreement — what it would cover, who would sign it and on what timetable — are also left out."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "The Decoder 报道称，英国 AI 安全研究所警告，AI 正越来越多地被用于开发新的 AI 系统；报道还称，英国首相 Burnham 呼吁划出国际“底线”，并希望借英国担任 G20 轮值主席国之机，推动就人类控制达成协议。"
+   ],
+   "unconfirmed": [
+    "报道没有点名或链接 AISI 的具体报告，也未提供证据；“OpenAI 研究代理支出已超过员工成本”这一说法没有数字、时间或统计口径，检索到的 OpenAI“Research acceleration”页面也未给出该数字；关于借 G20 推动协议的描述同样缺少官方文件或时间表。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+  "zh": "英国AI安全研究所警告：AI 驱动的模型研发正超出防护措施"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-40d4/",
+  "zh": "/zh/2026/12/01/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-40d4/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

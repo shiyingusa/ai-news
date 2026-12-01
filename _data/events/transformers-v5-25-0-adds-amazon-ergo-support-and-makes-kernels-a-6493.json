@@ -1,0 +1,57 @@
+{
+ "event_id": "transformers-v5-25-0-adds-amazon-ergo-support-and-makes-kernels-a-6493",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-12-01T18:05:19+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "primary + 0 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "primary",
+   "name": "GitHub",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Hugging Face's v5.25.0 release notes add Transformers implementations for Amazon Ergo, Aleph Alpha's Kolibri 1.1, MiniCPM5-15B-A2.5B, Physical Intelligence's PI0.5, BharatGen's Param2Moe, LLaVA-OneVision-1.5 and Ovis2.5, and state that `kernels` is now a base dependency enabled by default in `from_pretrained` (opt out with `use_kernels=False`, which also enables a Flash Attention 2 fallback). Amazon's own announcement and its Bedrock model card (Ergo-1.0) confirm the model is open-weights with 1.1 trillion total and 55 billion active parameters."
+   ],
+   "unconfirmed": [
+    "the release notes carry no benchmark scores or independent evaluation of Ergo; the \"one of the fastest and lowest-cost\" framing and the benchmark names cited (DeepSWE, AutomationBench-AA, Terminal-Bench Science 0.1) trace back to Amazon and to TechPowerUp's write-up of its announcement, not to third-party testing. The supplied changelog is truncated, so the complete list of breaking changes and fixes is not visible here, and the licensing terms, hardware requirements and actual inference cost of running a 1.1T-parameter model remain unstated."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Hugging Face Transformers v5.25.0 的发布说明列出了本版新增的模型支持，包括 Amazon Ergo（1.1 万亿总参数、每 token 激活 550 亿参数、100 万 token 上下文）、Aleph Alpha 的 Kolibri 1.1、MiniCPM5-15B-A2.5B、Physical Intelligence 的 PI0.5、BharatGen 的 Param2Moe、LLaVA-OneVision-1.5 与 Ovis2.5；同时 `kernels` 成为基础依赖并在 `from_pretrained` 中默认启用，可用 `use_kernels=False` 恢复旧行为，Molmo2 的视频采样与池化索引改动被列为破坏性变更。Amazon 官方博客与 Bedrock 模型卡也确认了 Ergo 的总参数、激活参数和开放权重属性。"
+   ],
+   "unconfirmed": [
+    "Ergo 在 DeepSWE、AutomationBench-AA、Terminal-Bench Science 0.1 等基准上的表现，以及“最快、成本最低”的说法，目前仅来自 Amazon 自身的发布材料（TechPowerUp 等媒体为转述），尚无独立评测；Transformers 发布说明正文在破坏性变更一节处被截断，完整的不兼容改动清单与实测的 kernels 加速幅度均未给出。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Transformers v5.25.0 adds Amazon Ergo support and makes kernels a default dependency",
+  "zh": "Transformers v5.25.0 接入 1.1T 参数 Amazon Ergo，kernels 转为默认依赖"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/transformers-v5-25-0-adds-amazon-ergo-support-and-makes-kernels-a-6493/",
+  "zh": "/zh/2026/12/01/transformers-v5-25-0-adds-amazon-ergo-support-and-makes-kernels-a-6493/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

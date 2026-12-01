@@ -1,0 +1,57 @@
+{
+ "event_id": "42-state-ags-move-to-block-character-ai-s-10m-user-data-sale-techcrunch-a5f5",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-12-01T21:21:29+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": true,
+ "status_label": "Planned",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "42 state attorneys general have filed to block the data sale, according to TechCrunch, on the grounds that the buyer would not be obligated to honor Character.AI's privacy policy."
+   ],
+   "unconfirmed": [
+    "The $10 million price and the identity of the bidder rest on TechCrunch's reporting, not on a public court document cited in the account; the report also leaves out the volume and categories of user data involved, whether a sale hearing date is set, and whether Character.AI's bankruptcy filing itself has been independently detailed."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "TechCrunch 报道，42 个州的总检察长正试图阻止 Character.AI 的数据出售交易，理由是买家将不受该聊天机器人隐私政策的约束。"
+   ],
+   "unconfirmed": [
+    "1000 万美元的售价和匿名买家身份来自 TechCrunch 的报道，交易最终能否完成仍不确定；报道没有说明用户数据具体包含哪些内容。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "42 state AGs move to block Character.AI's $10M user-data sale, TechCrunch reports",
+  "zh": "Character.AI 拟千万美元售用户数据，42 州总检察长反对，TechCrunch 报道"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/42-state-ags-move-to-block-character-ai-s-10m-user-data-sale-techcrunch-a5f5/",
+  "zh": "/zh/2026/12/01/42-state-ags-move-to-block-character-ai-s-10m-user-data-sale-techcrunch-a5f5/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

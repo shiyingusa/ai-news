@@ -1,0 +1,57 @@
+{
+ "event_id": "openai-projected-to-burn-45b-in-2026-up-80-the-information-reports-6ccf",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-12-01T18:55:02+00:00",
+ "updated": null,
+ "status": "rumored",
+ "status_step": 1,
+ "planned": false,
+ "status_label": "Rumored",
+ "confidence": {
+  "level": "low",
+  "reason": "rumor"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Information",
+   "url": "https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "The Information reported, citing unnamed people familiar with OpenAI's financials, that the company is on track to burn $45 billion in cash in 2026 and another $40 billion in 2027, with spending accelerating sharply in the second half of 2026. Reuters and Bloomberg both relayed the same cash-burn figures on December 1, attributing them to The Information."
+   ],
+   "unconfirmed": [
+    "The $35 billion revenue expectation for 2026, and the comparisons to earlier internal projections (about 80% higher cash burn for 2026, about 16% higher revenue), appear only in The Information's paywalled account as summarized by Techmeme; OpenAI has not published or confirmed any of these numbers, and no figures beyond the headlines — such as quarterly breakdowns or the basis for the revised projections — are available."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "The Information 于 12 月 1 日报道，援引“了解 OpenAI 财务状况的人士”称，OpenAI 在 2026 年将消耗现金约 450 亿美元，2027 年再消耗约 400 亿美元，同时预计 2026 年营收为 350 亿美元；路透社和彭博社同日转述了这组数字，并均注明来源为 The Information。"
+   ],
+   "unconfirmed": [
+    "这些数字是未经审计的内部预测，OpenAI 未予确认，也无监管文件或官方财报佐证；路透社、彭博社并非独立信源，均引述同一篇 The Information 报道，因此多家媒体的转载不等于多方证实。“450 亿美元比原预测高出约 80%”“350 亿美元营收比原预测高 16%”所对比的原始预测值未披露，报道也未说明现金主要用于哪些支出（例如算力采购、数据中心承诺）以及何时可能扭亏。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "OpenAI projected to burn $45B in 2026, up 80%, The Information reports",
+  "zh": "消息：OpenAI 今年现金消耗或达450亿美元，较预期高约80%"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/openai-projected-to-burn-45b-in-2026-up-80-the-information-reports-6ccf/",
+  "zh": "/zh/2026/12/01/openai-projected-to-burn-45b-in-2026-up-80-the-information-reports-6ccf/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

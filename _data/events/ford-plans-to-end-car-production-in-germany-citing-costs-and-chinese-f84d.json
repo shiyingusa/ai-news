@@ -1,0 +1,57 @@
+{
+ "event_id": "ford-plans-to-end-car-production-in-germany-citing-costs-and-chinese-f84d",
+ "issue": "2026-12-01",
+ "section": "ev-energy",
+ "published_at": "2026-12-01T18:33:14+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "InsideEVs",
+   "url": "https://insideevs.com/news/817416/ford-capri-explorer-discontinued-germany/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Ford publicly announced on Tuesday a plan to stop producing cars in Germany, attributing the decision to high manufacturing costs and Chinese competition, as reported by InsideEVs."
+   ],
+   "unconfirmed": [
+    "which plant and which model names Ford itself named, the end-of-production date, the number of jobs affected, and whether the facility will close, be sold, or be repurposed — the available announcement gives none of these details, and no independent confirmation of the plan's scope is available."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "福特周二公开表示计划停止在德国生产汽车，并将高制造成本与中国竞争列为原因，这是 InsideEVs 根据福特声明作出的报道。"
+   ],
+   "unconfirmed": [
+    "报道点名的 Capri 与 Explorer 是否为全部受影响车型、停产将从何时开始、是否伴随工厂关闭或裁员，以及德国以外市场是否同步调整，这些在现有报道中均无具体说明。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Ford plans to end car production in Germany, citing costs and Chinese competition",
+  "zh": "福特计划停止在德国生产汽车，Capri 与 Explorer 受影响"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/ford-plans-to-end-car-production-in-germany-citing-costs-and-chinese-f84d/",
+  "zh": "/zh/2026/12/01/ford-plans-to-end-car-production-in-germany-citing-costs-and-chinese-f84d/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,57 @@
+{
+ "event_id": "bmw-begins-delivering-new-i3-with-neue-klasse-ev-tech-64c6",
+ "issue": "2026-12-01",
+ "section": "ev-energy",
+ "published_at": "2026-12-01T18:20:44+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Electrek",
+   "url": "https://electrek.co/2026/12/01/bmw-begins-delivering-new-i3-ultra-long-range-next-gen-ev-tech/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Electrek reported on December 1, 2026 that BMW has started customer deliveries of the new i3, the electric sedan built on its Neue Klasse platform; independent reviews describe the car as the first Neue Klasse sedan and a sibling to the 3 Series, with an 800-volt architecture and a pillar-to-pillar head-up display."
+   ],
+   "unconfirmed": [
+    "the report gives no range figure, charge time, price, delivery volume or which markets the first cars went to — the roughly 440-mile range and 463-horsepower dual-motor output circulating in coverage are third-party estimates from outlets such as Carscoops and U.S. News, not figures BMW has confirmed here, and no independent range or charging test is cited."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 Electrec 报道，宝马已开始交付新一代 i3 车型；该车采用 Neue Klasse 平台技术，主打长续航、超快充以及配置丰富的智能座舱。"
+   ],
+   "unconfirmed": [
+    "报道正文未给出具体续航里程、充电功率、售价、交付市场与交付数量；US News 与 Carscoops 的预览报道提到的约 440 英里（约 708 公里）续航、463 马力、800 伏电气架构均为“预计”或评测性数据，并非宝马在交付时的官方确认。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "BMW begins delivering new i3 with Neue Klasse EV tech",
+  "zh": "宝马新 i3 启动交付，搭载 Neue Klasse 技术主打长续航"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/bmw-begins-delivering-new-i3-with-neue-klasse-ev-tech-64c6/",
+  "zh": "/zh/2026/12/01/bmw-begins-delivering-new-i3-with-neue-klasse-ev-tech-64c6/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

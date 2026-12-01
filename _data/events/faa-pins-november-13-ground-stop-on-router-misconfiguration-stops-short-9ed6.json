@@ -1,0 +1,57 @@
+{
+ "event_id": "faa-pins-november-13-ground-stop-on-router-misconfiguration-stops-short-9ed6",
+ "issue": "2026-12-01",
+ "section": "tech-industry",
+ "published_at": "2026-12-01T22:51:08+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Ars Technica",
+   "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "FAA Administrator Bryan Bedford told the December 1 congressional hearing that a router’s “bad installation” and “bad configuration,” rather than a faulty device, flooded the FAA Telecommunications Infrastructure network and caused the November 13 ground stop; he said this came from a preliminary root cause analysis."
+   ],
+   "unconfirmed": [
+    "The underlying technical evidence has not been published or independently tested, and the FAA has not committed to changing contractor risk assessments or oversight; Bedford only suggested “do better surveillance,” without specifics or a timeline for the fix."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "在12月1日的国会听证会上，FAA 局长 Bryan Bedford 称初步根因分析认定，11月13日全国性地面停飞源于一台路由器的错误安装与错误配置，而非设备故障，并承诺修复和加强对承包商工作的监督。"
+   ],
+   "unconfirmed": [
+    "最终根因分析是否维持这一结论、FAA 是否会调整对承包商的风险评估或监管、修复措施的具体范围与时间表，以及“更好地监督”将如何落实。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "FAA pins November 13 ground stop on router misconfiguration, stops short of oversight changes",
+  "zh": "FAA 称路由器配置错误致全国停飞，未承诺加强承包监管"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/faa-pins-november-13-ground-stop-on-router-misconfiguration-stops-short-9ed6/",
+  "zh": "/zh/2026/12/01/faa-pins-november-13-ground-stop-on-router-misconfiguration-stops-short-9ed6/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

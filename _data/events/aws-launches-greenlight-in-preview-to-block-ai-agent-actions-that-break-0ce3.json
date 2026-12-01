@@ -1,0 +1,57 @@
+{
+ "event_id": "aws-launches-greenlight-in-preview-to-block-ai-agent-actions-that-break-0ce3",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-12-01T21:10:00+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Fast Company",
+   "url": "https://www.fastcompany.com/91649738/amazon-thinks-math-can-solve-ai-agents-biggest-problem"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "Fast Company reported that AWS launched Greenlight in preview as an automated reasoning service that turns business rules into formal logic and blocks AI agent actions that break them."
+   ],
+   "unconfirmed": [
+    "pricing, general-availability timing, which AWS regions or customers can access the preview, how rules are authored or imported, and whether any independent test shows how often Greenlight wrongly blocks legitimate agent actions."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 Fast Company 报道（经 Techmeme 摘要转述），AWS 以预览形式推出 Greenlight，其功能是将业务规则转为形式化逻辑，并拦截违反规则的 AI 代理动作。"
+   ],
+   "unconfirmed": [
+    "Greenlight 的具体规则语言、支持的 AWS 服务与区域、定价、正式可用时间，以及拦截效果是否经过独立测试；现有信息仅来自一篇媒体报道的简短摘要。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "AWS launches Greenlight in preview to block AI agent actions that break formalized rules",
+  "zh": "AWS 预览推出 Greenlight，以形式化逻辑拦截违规 AI 代理，《Fast Company》报道"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/aws-launches-greenlight-in-preview-to-block-ai-agent-actions-that-break-0ce3/",
+  "zh": "/zh/2026/12/01/aws-launches-greenlight-in-preview-to-block-ai-agent-actions-that-break-0ce3/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

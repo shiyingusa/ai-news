@@ -1,0 +1,57 @@
+{
+ "event_id": "tank-rast-files-constitutional-complaint-over-german-motorway-charging-7126",
+ "issue": "2026-12-01",
+ "section": "ev-energy",
+ "published_at": "2026-12-01T16:30:00+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Electrive",
+   "url": "https://www.electrive.com/2026/12/01/tank-rast-files-constitutional-complaint-as-charging-network-plans-stall/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Tank & Rast lost its legal case against Fastned over rest-stop charging infrastructure in March, and has now filed a constitutional complaint, according to electrive's report."
+   ],
+   "unconfirmed": [
+    "the complaint's legal grounds, its docket number, whether the court has accepted it, and the report's projection that it could disrupt the car and truck charging network or the second truck-charging tender round — that impact is an assessment, not a demonstrated outcome."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "electrive 报道称，Tank & Rast 在 3 月输掉了与 Fastned 关于高速公路服务区充电设施的诉讼，并已就此向联邦宪法法院提交申诉。"
+   ],
+   "unconfirmed": [
+    "申诉的具体法律依据、宪法法院是否受理以及裁决时间均未披露；第二轮卡车充电招标会受多大影响、是否真的延期，目前只是报道的判断，没有法院或招标方的确认，也没有独立验证。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Tank & Rast files constitutional complaint over German motorway charging sites",
+  "zh": "Tank & Rast 就高速服务区充电纠纷向德国联邦宪法法院提起申诉"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/tank-rast-files-constitutional-complaint-over-german-motorway-charging-7126/",
+  "zh": "/zh/2026/12/01/tank-rast-files-constitutional-complaint-over-german-motorway-charging-7126/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

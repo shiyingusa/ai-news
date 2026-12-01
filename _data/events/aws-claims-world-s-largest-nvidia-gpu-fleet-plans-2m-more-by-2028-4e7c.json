@@ -1,0 +1,57 @@
+{
+ "event_id": "aws-claims-world-s-largest-nvidia-gpu-fleet-plans-2m-more-by-2028-4e7c",
+ "issue": "2026-12-01",
+ "section": "chips-compute",
+ "published_at": "2026-12-01T19:35:03+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": true,
+ "status_label": "Planned",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "DatacenterDynamics",
+   "url": "https://www.datacenterdynamics.com/en/news/aws-to-deploy-two-million-additional-nvidia-gpus-in-next-two-years/"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "AWS CEO Matt Garman said AWS is installing an AI chip every 14 seconds and plans to add two million Nvidia GPUs by the end of 2028, DatacenterDynamics reported; an AWS/Nvidia announcement described the additional units as Blackwell Ultra, Rubin and Rubin Ultra GPUs for 2027–2028."
+   ],
+   "unconfirmed": [
+    "AWS's claim to operate the “world's largest fleet of Nvidia GPUs” is unaudited, and the report gives no current GPU count; the two million figure is a forward-looking deployment plan, not installed capacity; and reports differ on whether the 14-second rate refers to “AI chips” generally or Nvidia GPUs specifically."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 Data Center Dynamics 报道，AWS 首席执行官 Matt Garman 表示，公司计划再部署 200 万颗 Nvidia GPU，并称 AWS 目前平均每 14 秒安装一颗 AI 芯片，且预计未来几年仍将面临算力供应不足。AWS 与 Nvidia 的联合公告（8 月 26 日）进一步说明，这批 GPU 包括 Blackwell Ultra、Rubin 和 Rubin Ultra，将在 2027–2028 年铺开。"
+   ],
+   "unconfirmed": [
+    "“全球最大的 Nvidia GPU 集群”是 AWS 单方面说法，没有第三方数据佐证；“每 14 秒一颗”的安装速率和到 2028 年底完成 200 万颗的时间表均属公司口径，缺少实际交付进度、投入金额或独立核验，报道也未披露这 200 万颗中各类芯片的占比以及 AWS 现有 Nvidia GPU 的确切数量。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "AWS claims world's largest Nvidia GPU fleet, plans 2M more by 2028",
+  "zh": "AWS 称拥有全球最大英伟达 GPU 集群，计划到 2028 年底再增 200 万块"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/aws-claims-world-s-largest-nvidia-gpu-fleet-plans-2m-more-by-2028-4e7c/",
+  "zh": "/zh/2026/12/01/aws-claims-world-s-largest-nvidia-gpu-fleet-plans-2m-more-by-2028-4e7c/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

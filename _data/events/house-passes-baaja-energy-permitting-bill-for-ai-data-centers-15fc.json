@@ -1,0 +1,57 @@
+{
+ "event_id": "house-passes-baaja-energy-permitting-bill-for-ai-data-centers-15fc",
+ "issue": "2026-12-01",
+ "section": "ev-energy",
+ "published_at": "2026-12-01T22:59:01+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Verge",
+   "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "The Verge reported that the House cleared the Bipartisan American Affordability and Jobs Act and that Trump is expected to sign it; the bill is designed to speed power projects, including for AI data centers, by weakening longstanding environmental review rules."
+   ],
+   "unconfirmed": [
+    "Whether Trump has signed the bill, when the new permitting rules would take effect, and whether the measure will lower utility bills or accelerate specific data-center projects; the report does not provide those details."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "The Verge 报道称，众议院已通过 BAAJA（H.R. 2347），法案文本可在 congress.gov 查询；该法案以加快电力项目审批和压低电费为目标，做法是放松长期存在的环境审查要求。"
+   ],
+   "unconfirmed": [
+    "特朗普将签署该法案目前只是预期，依据是一条被引用的社交媒体帖文；法案对电费和数据中心项目审批速度的实际效果、是否附加具体时限，以及签署和生效日期，报道均未给出，也未经独立验证。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "House passes BAAJA energy permitting bill for AI data centers",
+  "zh": "美国众议院通过能源审批改革法案，为AI数据中心供电提速"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/house-passes-baaja-energy-permitting-bill-for-ai-data-centers-15fc/",
+  "zh": "/zh/2026/12/01/house-passes-baaja-energy-permitting-bill-for-ai-data-centers-15fc/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,57 @@
+{
+ "event_id": "aws-plans-to-move-its-analytics-stack-to-duckdb-starting-with-athena-a2ef",
+ "issue": "2026-12-01",
+ "section": "tech-industry",
+ "published_at": "2026-12-01T22:20:00+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The New Stack",
+   "url": "https://thenewstack.io/aws-duckdb-athena-redshift-emr/"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "The New Stack's Paul Sawers reported that AWS announced a major overhaul of its analytics portfolio that will move it onto the open-source DuckDB database, beginning with Amazon Athena. AWS' own weekly roundup confirmed that the DuckLabs team, the company behind DuckDB, had joined AWS following the acquisition announced in late August 2026."
+   ],
+   "unconfirmed": [
+    "The available reporting is an aggregator summary linking to The New Stack rather than an AWS primary announcement, so there is no confirmed timeline, no list of services affected beyond Athena, and no detail on whether DuckDB becomes a default engine or an optional one, nor on pricing or performance impact. Earlier commentary that DuckLabs technology would reach S3 or Glue was explicitly speculative."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 The New Stack 记者 Paul Sawers 的报道，AWS 宣布对其分析产品组合进行大规模改造，计划把分析负载迁移到开源数据库 DuckDB 上，并首先从 Amazon Athena 开始；AWS 在 8 月底的官方周报中已确认 DuckLabs 团队加入（tool-2-1），这与“收购三个月后”的时间点吻合。"
+   ],
+   "unconfirmed": [
+    "AWS 未就本条报道发布可查的一手公告，因此具体涉及哪些服务（Athena 之外的 Redshift、EMR 是否在内）、迁移时间表、迁移方式与兼容性，以及定价是否变化，目前都没有说明；至于 DuckLabs 的技术最终会以何种形式接入 S3、Athena 或 Glue，目前仍属于外界推测（tool-2-3），并非已交付的能力。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "AWS plans to move its analytics stack to DuckDB, starting with Athena",
+  "zh": "AWS 计划将分析产品线迁至开源数据库 DuckDB，先从 Athena 开始"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/aws-plans-to-move-its-analytics-stack-to-duckdb-starting-with-athena-a2ef/",
+  "zh": "/zh/2026/12/01/aws-plans-to-move-its-analytics-stack-to-duckdb-starting-with-athena-a2ef/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

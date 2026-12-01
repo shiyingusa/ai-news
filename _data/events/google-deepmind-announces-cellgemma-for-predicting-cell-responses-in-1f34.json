@@ -1,0 +1,67 @@
+{
+ "event_id": "google-deepmind-announces-cellgemma-for-predicting-cell-responses-in-1f34",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-12-01T17:06:27+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "primary + 0 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "primary",
+   "name": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+  },
+  {
+   "tier": "primary",
+   "name": "Google DeepMind",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+  },
+  {
+   "tier": "community",
+   "name": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50717614"
+  }
+ ],
+ "discovered_via": "Hacker News",
+ "facts": {
+  "en": {
+   "verified": [
+    "Google DeepMind's own announcement says it introduced CellGemma on December 1, 2026 as an \"open foundation model\" for predicting how human cells respond to candidate treatments, so researchers can screen drugs and gene targets virtually and prioritize which to pursue."
+   ],
+   "unconfirmed": [
+    "The accuracy claims rest on DeepMind's account of its own laboratory validation — no independent benchmark or replication is cited, and the reports leave out the license terms, model size and whether the weights are publicly downloadable. Figures such as the 564 million cell states used and the finding that CellGemma flagged drugs that could make resistant cancer cells vulnerable to CAR T immunotherapy come from press coverage (Interesting Engineering, Unite.AI) rather than the announcement itself, and commenters on the thread question how much the model improves on simple baselines or on conventional gene-expression pathway analysis."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Google DeepMind 的公告称，CellGemma 是其新一代开放基础模型，用于预测人类细胞对候选疗法的反应，帮助研究者在虚拟环境中筛选数千种药物和基因靶点。"
+   ],
+   "unconfirmed": [
+    "现有来源未提供独立的基准测试或复现结果；实验室中找出能让耐药癌细胞对 CAR T 疗法更敏感的药物这一结论，目前仅来自公司公告及单篇报道；具体许可条款、权重获取方式和通用可用时间也未说明。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Google DeepMind announces CellGemma for predicting cell responses in cancer research",
+  "zh": "Google DeepMind 发布 CellGemma，预测细胞反应以加速癌症研究"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/google-deepmind-announces-cellgemma-for-predicting-cell-responses-in-1f34/",
+  "zh": "/zh/2026/12/01/google-deepmind-announces-cellgemma-for-predicting-cell-responses-in-1f34/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}
