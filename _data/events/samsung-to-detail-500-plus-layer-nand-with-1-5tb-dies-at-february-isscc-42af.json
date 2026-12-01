@@ -1,0 +1,57 @@
+{
+ "event_id": "samsung-to-detail-500-plus-layer-nand-with-1-5tb-dies-at-february-isscc-42af",
+ "issue": "2026-12-01",
+ "section": "chips-compute",
+ "published_at": "2026-11-30T12:30:00+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": true,
+ "status_label": "Planned",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/pc-components/ssds/samsung-to-reveal-500-plus-layer-nand-with-1-5tb-per-die-in-february-50-percent-more-capacity-per-chip-and-21-percent-faster-i-o-than-its-400-plus-layer-design"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "The ISSCC 2027 program lists a Samsung paper in Session 30 covering 500-plus-layer, 1.5Tb TLC NAND at 42 Gb/mm² and 6.8 Gb/s per pin, alongside papers from SK hynix (375 layers, 1Tb TLC, 4.8 Gb/s), Kioxia (128Gb SLC) and Solidigm (240 layers, 2.5Tb PLC); Tom's Hardware read the figures from the program and paper title, and Seoul Economic Daily first reported the development."
+   ],
+   "unconfirmed": [
+    "Whether this flash reaches volume production or matches its paper numbers — Samsung's own later V10 write-up quoted \"I/O speeds of more than 4.8Gbps\" against the paper's 5.6 Gb/s, and no independent measurement, pricing or product launch date exists; the roughly 30% trial-production yield and the possible V11 timing rest on reporting rather than a Samsung statement."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据Tom's Hardware援引的ISSCC 2027议程，第30场会议列出三星论文，标题含500层以上、1.5Tb TLC die、42 Gb/mm²与6.8 Gb/s每引脚；同场还有SK海力士375层1Tb、Kioxia 128Gb SLC与Solidigm 240层2.5Tb PLC。"
+   ],
+   "unconfirmed": [
+    "实际性能、功耗与良率均无独立测量，论文要到2月才发表；报道提到三星今年已试产包括576层在内的多款芯片、良率约30%，这一数字并非出自三星公开确认；量产时间和最终产品形态同样未定。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Samsung to detail 500-plus-layer NAND with 1.5Tb dies at February ISSCC",
+  "zh": "三星将于2月ISSCC公布500层以上NAND：单die 1.5Tb"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/samsung-to-detail-500-plus-layer-nand-with-1-5tb-dies-at-february-isscc-42af/",
+  "zh": "/zh/2026/12/01/samsung-to-detail-500-plus-layer-nand-with-1-5tb-dies-at-february-isscc-42af/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

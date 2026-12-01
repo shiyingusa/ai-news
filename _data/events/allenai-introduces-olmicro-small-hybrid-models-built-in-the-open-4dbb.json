@@ -1,0 +1,57 @@
+{
+ "event_id": "allenai-introduces-olmicro-small-hybrid-models-built-in-the-open-4dbb",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-11-30T16:17:39+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "primary + 0 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "primary",
+   "name": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/allenai/olmicro"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "AllenAI published a Hugging Face blog post titled \"Introducing Olmicro\" presenting Olmicro as a family of small, efficient hybrid models built in the open, according to the post's title and framing."
+   ],
+   "unconfirmed": [
+    "Model sizes, architecture details, benchmark scores, license, and whether weights or an inference endpoint are publicly available — none of these details were included in the announcement text available for review."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "AllenAI 通过 Hugging Face 博客发布题为《Introducing Olmicro: Small, efficient hybrid models built in the open》的文章，宣布推出 Olmicro 系列，并将其描述为小型、高效、公开构建的混合模型。"
+   ],
+   "unconfirmed": [
+    "模型的参数规模、基准成绩、“公开构建”具体公开到什么程度（数据、代码还是训练日志）、许可证条款以及权重是否已可下载，这篇公告均未说明；目前也没有可核查的第三方评测结果。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "AllenAI introduces Olmicro, small hybrid models built in the open",
+  "zh": "AllenAI 发布 Olmicro：公开构建的小型高效混合模型"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/allenai-introduces-olmicro-small-hybrid-models-built-in-the-open-4dbb/",
+  "zh": "/zh/2026/12/01/allenai-introduces-olmicro-small-hybrid-models-built-in-the-open-4dbb/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

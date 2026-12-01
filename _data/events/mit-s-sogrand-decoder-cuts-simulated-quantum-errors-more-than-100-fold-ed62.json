@@ -1,0 +1,57 @@
+{
+ "event_id": "mit-s-sogrand-decoder-cuts-simulated-quantum-errors-more-than-100-fold-ed62",
+ "issue": "2026-12-01",
+ "section": "chips-compute",
+ "published_at": "2026-12-01T05:00:00+00:00",
+ "updated": null,
+ "status": "demonstrated",
+ "status_step": 5,
+ "planned": false,
+ "status_label": "Demonstrated",
+ "confidence": {
+  "level": "medium",
+  "reason": "primary + 0 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "primary",
+   "name": "MIT News",
+   "url": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "MIT News reports that a paper by Muriel Médard, lead author Lukas Rapp (MIT EECS), Eugene Tang and Ken R. Duffy (Northeastern) appeared in Physical Review A, describing a decoder adapted from their SOGRAND algorithm for quantum Tanner codes; in the researchers' simulations it reduced unfixable (logical) errors by more than two orders of magnitude versus standard baselines, and adding ordered statistics decoding cut the error rate by a further order of magnitude."
+   ],
+   "unconfirmed": [
+    "All performance figures come from the team's own simulations rather than an independent benchmark or a hardware demonstration — the release describes the benefits as something that \"could someday\" improve quantum computers, and says a SOGRAND chip is a future goal. The release gives no qubit counts, code sizes, noise-model parameters or measured speed-up numbers, and does not state whether the ordered statistics decoding it says is no longer needed was still used to obtain the headline two-orders-of-magnitude result."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据麻省理工学院新闻（MIT News）报道，麻省理工学院与东北大学的研究人员在《物理评论 A》（Physical Review A）上发表论文，将原本用于无线通信的 SOGRAND 解码算法改造用于量子 Tanner 码，可一次解码更大的分量码块，并以“软输出”概率信息代替硬判决。该报道称，在模拟中该方法把无法纠正的错误数比标准基线降低了两个数量级以上，若再叠加有序统计解码（ordered statistics decoding），错误率还能再降一个数量级。"
+   ],
+   "unconfirmed": [
+    "上述降幅全部来自模拟结果而非量子硬件演示，且由研究团队自己给出，未见独立复现或第三方测评；报道未给出绝对错误率、具体比特/码块规模、与哪些解码器对比等细节；研究者的说法是这项技术“有朝一日”可能提升量子计算的精度与可扩展性，SOGRAND 纠错芯片目前只是未来计划，没有时间表。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "MIT's SOGRAND decoder cuts simulated quantum errors more than 100-fold",
+  "zh": "MIT与东北大学新解码器让量子纠错错误率降约两个数量级"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/mit-s-sogrand-decoder-cuts-simulated-quantum-errors-more-than-100-fold-ed62/",
+  "zh": "/zh/2026/12/01/mit-s-sogrand-decoder-cuts-simulated-quantum-errors-more-than-100-fold-ed62/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

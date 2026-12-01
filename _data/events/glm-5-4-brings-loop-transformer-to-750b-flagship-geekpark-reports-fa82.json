@@ -1,0 +1,57 @@
+{
+ "event_id": "glm-5-4-brings-loop-transformer-to-750b-flagship-geekpark-reports-fa82",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-11-30T14:10:44+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "GeekPark (极客公园)",
+   "url": "http://www.geekpark.net/news/374703"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Zhipu announced GLM-5.4 as its new flagship model and its first built on a Loop Transformer, with the architecture applied to a 750B-parameter base in which 28 layers are run through two passes (Zhipu announcement, dated Nov 23 by the AIHOT aggregator). GeekPark's own hands-on test found the model handled a multi-hour game prototype and a 3D pagoda reconstruction with finer task decomposition than GLM-5.3 on identical prompts, but showed prolonged looping and visible jitter in short interactive tasks."
+   ],
+   "unconfirmed": [
+    "The claim that GLM-5.4 reaches \"2T–3T-class\" capability at 750B parameters, and the report's parameter-efficiency and cost-per-token advantages, rest on the vendor and a single hands-on test rather than independent benchmarks. GeekPark does not give pricing, context-window limits or general availability, and it says openly that whether Loop still works at larger base sizes, and whether more than two loops helps or degrades output, is unresolved."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "极客公园的实测文章与智谱公众号的发布信息（经 AIHOT 收录，标注为 11 月 23 日发布）相互印证，GLM-5.4 是智谱新发布的旗舰模型，也是首个在 750B 级基座上实际应用 Loop Transformer 的模型：它并非从头训练，而是在已完成预训练的基座上，让其中 28 层网络对信息做两轮循环推演，在不增加参数的前提下加深等效计算深度；智谱称其为当前基座的收官之作、下一代更大基座的技术前哨。"
+   ],
+   "unconfirmed": [
+    "所谓“750B 参数达到 2T–3T 级能力”的说法来自厂商介绍和第三方博客（DataCamp、YouTube 评测），目前没有可核验的独立基准结果；实测中出现的“长任务拆解更细、但交互抖动和部署反复失败”只是极客公园一次复刻测试中的观察，智谱未对此回应；报道也没有给出价格、开放方式与可用范围，并明确表示增加循环次数是否持续收益、这套方法能否平移到更大基座，目前均无结论。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "GLM-5.4 brings Loop Transformer to 750B flagship, GeekPark reports",
+  "zh": "智谱 GLM-5.4 实测：750B 基座首用 Loop Transformer"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/glm-5-4-brings-loop-transformer-to-750b-flagship-geekpark-reports-fa82/",
+  "zh": "/zh/2026/12/01/glm-5-4-brings-loop-transformer-to-750b-flagship-geekpark-reports-fa82/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

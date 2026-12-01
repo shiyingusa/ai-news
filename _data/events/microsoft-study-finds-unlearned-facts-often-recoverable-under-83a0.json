@@ -1,0 +1,57 @@
+{
+ "event_id": "microsoft-study-finds-unlearned-facts-often-recoverable-under-83a0",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-11-30T17:00:54+00:00",
+ "updated": null,
+ "status": "demonstrated",
+ "status_step": 5,
+ "planned": false,
+ "status_label": "Demonstrated",
+ "confidence": {
+  "level": "medium",
+  "reason": "primary + 0 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "primary",
+   "name": "Microsoft Research",
+   "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Microsoft Research, with the University of Massachusetts Amherst, reports in the paper \"Can LLMs Truly Forget? Revealing Unlearning Gaps Through Adversarial Evaluation\" that it trained Llama-3.2-3B-Instruct on 200 fictitious authors from the TOFU benchmark, then ran six unlearning methods (SPUL, ICUL, NPO, SimNPO, RMU, AltPO) under one shared evaluation harness. Under adversarial prompting, the strongest forgetters still leaked the targeted facts in 72.8%–84.3% of attempts, versus 87.5% for a model that never unlearned; prompt-based methods' Forget Quality collapsed as the forget set grew (SPUL 0.266 to ~0.001), and asking in seven other languages leaked only about 3% of the time."
+   ],
+   "unconfirmed": [
+    "These figures come from the authors' own harness and a judge model that scores leaks, and the report reports no independent replication, no released code or tool, and no test on models other than the 3B Llama variant with synthetic TOFU biographies — so the claim that standard forgetting benchmarks give a false sense of security, and any implication about satisfying legal or regulatory erasure requirements, remains the authors' argument rather than a demonstrated real-world result."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "微软研究院与马萨诸塞大学阿默斯特分校合作的论文《Can LLMs Truly Forget? Revealing Unlearning Gaps Through Adversarial Evaluation》给出的受控实验显示，研究团队先把 Llama-3.2-3B-Instruct 训练于 TOFU 基准的 200 位虚构作者传记上，再用同一套评测框架横向比较 SPUL、ICUL、NPO、SimNPO、RMU、AltPO 六种遗忘方法；在“遗忘”2、10、20 位作者的三档设置下，NPO、SimNPO、AltPO 的 Forget Quality 保持在 0.919–0.999，而提示类方法 SPUL 从 0.266 掉到约 0.001、ICUL 从 0.405 掉到 0.006。研究团队称，表现最好的微调类方法在对抗性提示下仍有 72.8%–84.3% 的概率吐出本应遗忘的事实，接近从未做过遗忘训练的模型的 87.5%。以上均为微软研究院自述。"
+   ],
+   "unconfirmed": [
+    "该博客未说明论文是否经过同行评审、发表于何处，也未交代攻击模型与评判模型（judge model）的具体型号、评判标准与逐方法的分项成功率，所给原文在举例处即中断，因此“用其他七种语言提问仅约 3% 泄露”等数字无法核对；对抗提示更易得手这一结论尚无第三方复现，研究也未提及是否公开代码或评测框架，因此不能据此推断商业模型或真实隐私合规场景下的遗忘效果。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Microsoft study finds 'unlearned' facts often recoverable under adversarial prompts",
+  "zh": "微软研究：高分“遗忘”不等于真忘记，对抗提示仍可恢复七成以上"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/microsoft-study-finds-unlearned-facts-often-recoverable-under-83a0/",
+  "zh": "/zh/2026/12/01/microsoft-study-finds-unlearned-facts-often-recoverable-under-83a0/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

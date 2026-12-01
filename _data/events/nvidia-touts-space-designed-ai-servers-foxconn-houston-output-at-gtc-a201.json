@@ -1,0 +1,57 @@
+{
+ "event_id": "nvidia-touts-space-designed-ai-servers-foxconn-houston-output-at-gtc-a201",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-12-01T10:10:02+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-to-tout-space-computers-us-production-at-washington-expo"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "Bloomberg reported that Nvidia used its GTC event in Washington, DC to announce space-designed data center computers, an agreement for Foxconn to make some systems in Houston, and new AI safety software."
+   ],
+   "unconfirmed": [
+    "technical specifications, pricing, availability, and customers for any of these; how many systems Foxconn will build in Houston or on what schedule; and whether the space-oriented servers have been tested outside Nvidia's own demonstrations. The report also does not say which of the announced items are shipping versus planned."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "彭博报道称，英伟达在华盛顿特区 GTC 上发布一批 AI 进展，包括面向外太空的数据中心计算机、由富士康在休斯敦生产部分系统的协议，以及新的 AI 安全软件。"
+   ],
+   "unconfirmed": [
+    "太空服务器的具体型号、算力与抗辐射等设计细节、客户和部署时间；富士康休斯敦产线将生产哪些系统、产能与投产日期；AI 安全软件的功能、收费方式和可用时间；以及报道中“更多”发布的具体内容。这些目前都只有彭博一家报道且无技术细节。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Nvidia touts space-designed AI servers, Foxconn Houston output at GTC, Bloomberg reports",
+  "zh": "英伟达在华盛顿 GTC 发布太空级 AI 服务器，并与富士康达成休斯敦代工协议"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/nvidia-touts-space-designed-ai-servers-foxconn-houston-output-at-gtc-a201/",
+  "zh": "/zh/2026/12/01/nvidia-touts-space-designed-ai-servers-foxconn-houston-output-at-gtc-a201/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

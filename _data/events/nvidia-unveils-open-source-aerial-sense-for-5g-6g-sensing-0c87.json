@@ -1,0 +1,57 @@
+{
+ "event_id": "nvidia-unveils-open-source-aerial-sense-for-5g-6g-sensing-0c87",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-12-01T10:00:52+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "primary + 0 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "primary",
+   "name": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "NVIDIA's blog announced Aerial Sense as open-source software, tools, datasets and sample applications for sensing from 5G and future 6G signals, and said developers can start building today."
+   ],
+   "unconfirmed": [
+    "The up-to-1.4x detection-accuracy gain is NVIDIA's estimate, not an independent test; the post gives no version number, license terms, supported hardware configurations or independent performance results."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "NVIDIA 官方博客宣布开源 Aerial Sense，包含软件、开发者工具、数据集和示例应用，用于从 5G/未来 6G 信号中检测、跟踪和定位目标，并称开发者即日起可以开始构建；Booz Allen、DeepSig、Unikie、WNC、VIAVI 及 T-Mobile/诺基亚/Vaidio、Serve Robotics、Highway 9 Networks、东北大学等合作方与试点场景均由 NVIDIA 自行公布。"
+   ],
+   "unconfirmed": [
+    "1.4 倍检测精度提升仅为 NVIDIA 的估计，缺少测试环境、对比基线与第三方复现；开源许可证、代码托管位置、硬件与频段门槛、是否已在真实商用网络中验证，博客均未说明；各试点（10 个政府现场、球场停车、汽车工厂机器人）尚无独立的效果数据。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "NVIDIA unveils open-source Aerial Sense for 5G/6G sensing",
+  "zh": "NVIDIA 开源 Aerial Sense：用 5G/6G 信号感知物体"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/nvidia-unveils-open-source-aerial-sense-for-5g-6g-sensing-0c87/",
+  "zh": "/zh/2026/12/01/nvidia-unveils-open-source-aerial-sense-for-5g-6g-sensing-0c87/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

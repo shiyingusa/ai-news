@@ -1,0 +1,57 @@
+{
+ "event_id": "soket-ai-releases-26-3b-open-model-eka-1-for-22-indian-languages-raises-fcda",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-12-01T11:05:43+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "TechCrunch reported that Soket AI, based in Bengaluru, released the 26.3B-parameter open model Eka-1, described as optimized for 22 Indian languages, and raised a $27 million seed round led by the Indian government."
+   ],
+   "unconfirmed": [
+    "Eka-1's actual performance on Indian-language tasks, its license and whether the weights are publicly downloadable, which government entity led the investment and on what terms, the company's valuation, and any independent evaluation of the model."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "TechCrunch 报道称，Soket AI 发布了 263 亿参数的 Eka-1 模型，其优化覆盖 22 种印度语言；同时，该公司完成了由印度政府领投的 2700 万美元种子轮融资。"
+   ],
+   "unconfirmed": [
+    "Eka-1 的实际语言覆盖质量、基准表现、许可证与权重开放程度以及部署条件，目前仅依据公司释出的信息，尚无独立评测；本轮融资的估值、具体出资的政府机构，以及资金到账与使用计划，报道也未交代。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Soket AI releases 26.3B open model Eka-1 for 22 Indian languages, raises $27M government-led seed",
+  "zh": "印度政府领投 Soket AI 2700 万美元种子轮，公司发布 22 种印度语言开源模型 Eka-1"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/soket-ai-releases-26-3b-open-model-eka-1-for-22-indian-languages-raises-fcda/",
+  "zh": "/zh/2026/12/01/soket-ai-releases-26-3b-open-model-eka-1-for-22-indian-languages-raises-fcda/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

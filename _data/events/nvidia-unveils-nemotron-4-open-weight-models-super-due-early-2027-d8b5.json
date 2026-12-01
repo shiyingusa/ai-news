@@ -1,0 +1,57 @@
+{
+ "event_id": "nvidia-unveils-nemotron-4-open-weight-models-super-due-early-2027-d8b5",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-12-01T11:01:20+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "CNBC's Kif Leswing reported that Nvidia announced on Tuesday new open-weight AI models, including Nemotron 4, described as its latest frontier model for coding and agents, plus a decision model; the report states that Nemotron 4 Super is slated for early 2027, with Ultra and Lightning to follow."
+   ],
+   "unconfirmed": [
+    "no parameter counts, benchmarks, license terms, pricing, or specific launch dates within 2027 appear in the report, and nothing indicates any Nemotron 4 weights are downloadable now — the announced models are dated plans, not shipped capability. The decision model's function is also left undescribed. Third-party pages list a Nano/Super/Ultra family structure, and Nvidia's build.nvidia.com catalog currently shows an early-access Nemotron 3.5 Super, but neither establishes the specifications of the Nemotron 4 generation."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 CNBC 记者 Kif Leswing 报道，英伟达于 12 月 1 日（周二）发布公告，称其正在推出新的开放权重模型，其中包括面向编程与智能体（agent）的前沿模型 Nemotron 4，以及一款“决策模型”；报道称 Nemotron 4 Super 计划于 2027 年初推出，Ultra 与 Lightning 随后跟进。"
+   ],
+   "unconfirmed": [
+    "上述内容目前仅见于 CNBC 一家媒体的报道，参数量、基准测试成绩、许可证条款、2027 年的具体上市日期与定价均未披露，Nemotron 4 现阶段也无法使用。英伟达自家的 build.nvidia.com 模型页目前列出的是 Nemotron 3.5 Super 早期访问版和 nemotron-3.5-lightning-30b-a3b，并未给出 Nemotron 4 的规格，两个代际之间的关系也尚无说明。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Nvidia unveils Nemotron 4 open-weight models, Super due early 2027",
+  "zh": "英伟达发布 Nemotron 4 开放权重模型，Super 版定于 2027 年初"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/nvidia-unveils-nemotron-4-open-weight-models-super-due-early-2027-d8b5/",
+  "zh": "/zh/2026/12/01/nvidia-unveils-nemotron-4-open-weight-models-super-due-early-2027-d8b5/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

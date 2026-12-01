@@ -1,0 +1,62 @@
+{
+ "event_id": "homomorphic-encryption-demo-runs-llama-3-1-8b-at-1-7-tokens-sec-7b01",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-11-30T22:27:19+00:00",
+ "updated": null,
+ "status": "demonstrated",
+ "status_step": 5,
+ "planned": false,
+ "status_label": "Demonstrated",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "bel.belfortlabs.com",
+   "url": "https://bel.belfortlabs.com/"
+  },
+  {
+   "tier": "community",
+   "name": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50707490"
+  }
+ ],
+ "discovered_via": "Hacker News",
+ "facts": {
+  "en": {
+   "verified": [
+    "The project's own site describes Bel-0 as \"a research preview of a chat assistant that computes on encrypted data,\" and the submission presents it as homomorphic-encrypted inference of Llama 3.1 8B — a research preview, not a generally available service."
+   ],
+   "unconfirmed": [
+    "The 1.7 tokens-per-second figure rests on the project's own presentation; no independent benchmark, hardware disclosure, cost, accuracy comparison against unencrypted Llama 3.1 8B, or release date is provided, and commenters note that the model provider still learns each message's length."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "项目官网将 Bel-0 描述为一个“在加密数据上进行计算的聊天助手”研究预览版（research preview），本次展示的是在密文状态下运行 Llama 3.1 8B 推理；Llama 3.1 8B 是 Meta 发布的模型（据项目官网与 Hugging Face 模型页）。"
+   ],
+   "unconfirmed": [
+    "每秒 1.7 个 token 的速度目前仅来自项目方自己的演示页面，尚无第三方独立复测；也没有公开说明延迟、加密覆盖了哪些计算环节、是否为端到端全程不解密，以及服务是否向公众开放、是否收费。社区评论还指出，服务方仍能获知每条消息的长度，而这一点在项目方的材料中没有得到回应。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Homomorphic encryption demo runs Llama 3.1 8B at 1.7 tokens/sec",
+  "zh": "同态加密运行 Llama 3.1 8B，推理速度 1.7 tokens/s"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/homomorphic-encryption-demo-runs-llama-3-1-8b-at-1-7-tokens-sec-7b01/",
+  "zh": "/zh/2026/12/01/homomorphic-encryption-demo-runs-llama-3-1-8b-at-1-7-tokens-sec-7b01/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

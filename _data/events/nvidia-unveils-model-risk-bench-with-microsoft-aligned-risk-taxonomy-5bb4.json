@@ -1,0 +1,57 @@
+{
+ "event_id": "nvidia-unveils-model-risk-bench-with-microsoft-aligned-risk-taxonomy-5bb4",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-12-01T10:00:04+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "primary + 0 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "primary",
+   "name": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "NVIDIA announced Model Risk Bench and says it developed the common risk taxonomy with Microsoft across cybersecurity, data protection, content, human-AI interaction and bias; Artificial Analysis published a Safety Index that it says independently applies elements of that approach."
+   ],
+   "unconfirmed": [
+    "How well the contributed evaluations and post-training mitigations work outside the partners' own tests, whether every listed contribution is publicly available, and the project's licensing, maintenance and release terms; the announcement gives no launch date, pricing or independent audit."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "英伟达称 Model Risk Bench 建立在与微软的联合风险管理和评估工作上，采用覆盖网络安全、数据保护、内容、人机交互和偏见的共同分类；ALICE、Scale AI、Cisco 等伙伴提供了评测、后训练或检测组件。"
+   ],
+   "unconfirmed": [
+    "该套件是否已向公众普遍开放、采用何种许可证，以及伙伴报告的后训练缓解效果是否经过独立复现；英伟达博文未给出价格或正式上线日期。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "NVIDIA unveils Model Risk Bench with Microsoft-aligned risk taxonomy",
+  "zh": "英伟达推出 Model Risk Bench 模型风险评估套件"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/nvidia-unveils-model-risk-bench-with-microsoft-aligned-risk-taxonomy-5bb4/",
+  "zh": "/zh/2026/12/01/nvidia-unveils-model-risk-bench-with-microsoft-aligned-risk-taxonomy-5bb4/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

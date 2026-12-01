@@ -1,0 +1,57 @@
+{
+ "event_id": "malaysia-asks-us-for-list-of-nvidia-ai-chip-importers-to-aid-enforcement-05a5",
+ "issue": "2026-12-01",
+ "section": "chips-compute",
+ "published_at": "2026-12-01T10:45:02+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "Bloomberg's Kok Leong Chan reported that Malaysia asked the US to list companies importing Nvidia's AI chips, and that Malaysia said it lacked the basic information needed to enforce tighter US restrictions."
+   ],
+   "unconfirmed": [
+    "whether Washington will share any importer list, which agency received the request, and how Malaysia would use the data. No US or Malaysian government statement, and no detail on timing, is in the report."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "《彭博社》报道称，马来西亚政府已就英伟达AI芯片的进口商名单向美方提出请求，并公开表示缺乏执行美国收紧后出口限制所需的基础信息。"
+   ],
+   "unconfirmed": [
+    "美国是否、以及以何种形式提供该名单；由哪个美方机构对接；马方将据此采取何种核查或执法措施。上述内容均未见美马两国政府的公开确认，《彭博社》报道亦未给出请求提出的具体日期。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Malaysia asks US for list of Nvidia AI chip importers to aid enforcement",
+  "zh": "马来西亚请求美国提供英伟达AI芯片进口商名单，《彭博社》报道"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/malaysia-asks-us-for-list-of-nvidia-ai-chip-importers-to-aid-enforcement-05a5/",
+  "zh": "/zh/2026/12/01/malaysia-asks-us-for-list-of-nvidia-ai-chip-importers-to-aid-enforcement-05a5/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,57 @@
+{
+ "event_id": "aries-global-secures-500m-non-dilutive-funding-from-general-catalyst-10b1",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-12-01T08:00:00+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "TechCrunch reported that Aries Global raised $500 million from General Catalyst on non-dilutive terms and that the company acquires established software companies and overhauls them with AI."
+   ],
+   "unconfirmed": [
+    "the instrument and structure behind the non-dilutive funding, the valuation or any repayment terms, which companies Aries has already bought, and whether its AI-driven overhauls have produced measurable financial or product results — all of that rests on the company's account alone."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 TechCrunch 报道，Aries Global 的业务是收购成熟软件公司并用 AI 对其进行改造；该公司已从 General Catalyst 获得 5 亿美元非稀释性资金，并计划将这笔资金用于更大规模的收购交易。"
+   ],
+   "unconfirmed": [
+    "该资金的具体形式（债务、结构化融资或其他安排）、是否已实际到账、相关条款与估值均未披露；公司现有组合公司的数量、AI 改造后的可量化业绩，以及这轮融资的独立确认，目前都只有公司与投资方一方的说法。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Aries Global secures $500M non-dilutive funding from General Catalyst",
+  "zh": "AI 整合收购公司 Aries Global 获 General Catalyst 5 亿美元非稀释性资金"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/aries-global-secures-500m-non-dilutive-funding-from-general-catalyst-10b1/",
+  "zh": "/zh/2026/12/01/aries-global-secures-500m-non-dilutive-funding-from-general-catalyst-10b1/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

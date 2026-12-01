@@ -1,0 +1,57 @@
+{
+ "event_id": "bytedance-s-xiaodou-personal-agent-reviewed-strong-feishu-memory-b581",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-11-30T14:05:53+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "GeekPark (极客公园)",
+   "url": "http://www.geekpark.net/news/374701"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "GeekPark reported that Xiaodou began an invite-only public beta on Nov. 24 with free quota, and that its test account drew on Doubao history and Feishu data to produce reminders and summaries."
+   ],
+   "unconfirmed": [
+    "the \"best domestic PA\" framing is the reviewer's judgment, not an independent ranking; long-term retention, general availability, broader app permissions and reliability outside the tested Feishu workflow are not established, and post-beta pricing and a general-release date are not given."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "极客公园以邀请码实际使用后确认，小豆于 11 月 24 日开启邀请制公测并发放免费额度；飞书授权最完整，发消息、定日程、生成文档都能跑通；代打电话目前只覆盖餐厅、酒店、门店类生活服务，不支持境外电话和私人号码，也不能直接输入号码拨打。"
+   ],
+   "unconfirmed": [
+    "免费额度的具体大小、公测转全面开放的时间表，以及小豆将如何并入豆包 App 的具体方式，报道均未给出，只有官方“逐步上线”的表态；文中“国内最好的 PA”属作者评价，实测中还出现过把同事会议错算到用户头上的 bug，这些均为单一体验记录。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "ByteDance's Xiaodou personal agent reviewed: strong Feishu memory, shallow app access",
+  "zh": "豆包个人智能体「小豆」邀请制公测：飞书打通，生活场景仍受限"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/bytedance-s-xiaodou-personal-agent-reviewed-strong-feishu-memory-b581/",
+  "zh": "/zh/2026/12/01/bytedance-s-xiaodou-personal-agent-reviewed-strong-feishu-memory-b581/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

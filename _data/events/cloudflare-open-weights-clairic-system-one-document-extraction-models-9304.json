@@ -1,0 +1,62 @@
+{
+ "event_id": "cloudflare-open-weights-clairic-system-one-document-extraction-models-9304",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-12-01T03:08:58+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "blog.cloudflare.com",
+   "url": "https://blog.cloudflare.com/open-clairic/"
+  },
+  {
+   "tier": "community",
+   "name": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50710269"
+  }
+ ],
+ "discovered_via": "Hacker News",
+ "facts": {
+  "en": {
+   "verified": [
+    "Cloudflare's own blog post announces that the Clairic System One document extraction models are being released as open-weight."
+   ],
+   "unconfirmed": [
+    "the license and whether the weights are downloadable now, independent accuracy benchmarks, and the per-page pricing, which rests on one commenter's reading of the announcement rather than a published price sheet. Whether Clairic can return a variable-length list of objects is also unresolved — one builder reports it cannot, and the report does not address it."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 Cloudflare 官方博客，Clairic System One 文档抽取模型以开放权重形式发布。"
+   ],
+   "unconfirmed": [
+    "模型的准确率、flash 与 full 等档位的定价、许可条款和权重获取方式，均来自 Cloudflare 自身的公告与基准，尚无第三方测试；评论者按公告换算出的「一张收据约 0.00049 美元」「比 Mistral OCR 4.1 每 1000 页 4 美元便宜约 8 倍」属于个人解读，未经核实。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Cloudflare open-weights Clairic System One document extraction models",
+  "zh": "Cloudflare 将 Clairic System One 文档抽取模型开放权重"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/cloudflare-open-weights-clairic-system-one-document-extraction-models-9304/",
+  "zh": "/zh/2026/12/01/cloudflare-open-weights-clairic-system-one-document-extraction-models-9304/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,57 @@
+{
+ "event_id": "apple-signs-news-licensing-deals-with-ap-bbc-and-cnn-for-siri-ai-answers-8211",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-11-30T15:15:41+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Verge AI",
+   "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Apple's newsroom post announced commercial partnerships with news publishers to expand news content in Siri AI responses, and The Verge reported the named outlets, including the AP, BBC, CNN and The Washington Post."
+   ],
+   "unconfirmed": [
+    "the financial terms, the launch timing and the countries where licensed responses will be available, whether Siri will cite or link the underlying articles, and whether the feature reaches all Siri users or only a limited rollout."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "苹果官方新闻稿宣布与上述出版商达成商业合作，并给出的名单包括美联社、BBC、澳大利亚广播公司、CNN、康泰纳仕、华盛顿邮报等，还提到地方媒体，The Verge 的报道据此写成。"
+   ],
+   "unconfirmed": [
+    "Siri 是否已在任何市场实际用上这些授权内容、将随哪个系统版本或日期推出、授权金额与分成方式，以及回答中是否会显示来源链接或标注；这些细节苹果均未公开。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Apple signs news licensing deals with AP, BBC and CNN for Siri AI answers",
+  "zh": "苹果与多家新闻出版商达成授权合作，扩展 Siri AI 的新闻回答"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/apple-signs-news-licensing-deals-with-ap-bbc-and-cnn-for-siri-ai-answers-8211/",
+  "zh": "/zh/2026/12/01/apple-signs-news-licensing-deals-with-ap-bbc-and-cnn-for-siri-ai-answers-8211/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

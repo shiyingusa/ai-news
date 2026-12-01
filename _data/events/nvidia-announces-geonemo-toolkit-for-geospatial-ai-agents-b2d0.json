@@ -1,0 +1,57 @@
+{
+ "event_id": "nvidia-announces-geonemo-toolkit-for-geospatial-ai-agents-b2d0",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-12-01T10:00:47+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "primary + 0 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "primary",
+   "name": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "NVIDIA's blog states that GeoNeMo includes agent skills and tools, cuGeo and cuRF accelerated libraries, a reference design and model-tuning tools, and that AWS, Esri, Cesium, Leidos, MITRE, NCSA and Planet Labs are exploring or co-engineering related work."
+   ],
+   "unconfirmed": [
+    "Independent benchmarks, license and access terms, a release date, and any production deployment are not established; partner statements describe exploration and potential, not measured results."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "英伟达官方博客宣布了 GeoNeMo，并列出其组成部分（智能体技能与工具、cuGeo、cuRF、参考设计、模型调优工具），以及 AWS、Esri、Cesium、Leidos、MITRE、NCSA、Planet Labs 等合作方和 Loft Orbital、Aethero 使用 Jetson 边缘平台的案例；该消息发布于华盛顿特区 GTC。"
+   ],
+   "unconfirmed": [
+    "GeoNeMo 的下载地址、开源许可、发布日期与价格均未披露；各合作方的表述多为“正在探索”或“共同开发”，尚无量产部署，也没有第三方基准测试证明其提速幅度。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "NVIDIA announces GeoNeMo toolkit for geospatial AI agents",
+  "zh": "英伟达发布 GeoNeMo 开源工具包，加速地理空间智能体开发"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/nvidia-announces-geonemo-toolkit-for-geospatial-ai-agents-b2d0/",
+  "zh": "/zh/2026/12/01/nvidia-announces-geonemo-toolkit-for-geospatial-ai-agents-b2d0/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

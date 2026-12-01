@@ -1,0 +1,57 @@
+{
+ "event_id": "nvidia-claims-groq-3-lpx-speeds-quantum-error-correction-decoding-8a04",
+ "issue": "2026-12-01",
+ "section": "chips-compute",
+ "published_at": "2026-12-01T10:00:02+00:00",
+ "updated": null,
+ "status": "demonstrated",
+ "status_step": 5,
+ "planned": false,
+ "status_label": "Demonstrated",
+ "confidence": {
+  "level": "medium",
+  "reason": "primary + 0 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "primary",
+   "name": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "NVIDIA's own blog post states that its research used Groq 3 LPX inference systems for quantum error-correction decoding and measured up to 5x higher accuracy and nearly 14x faster performance, with the approach cutting the physical qubits needed for applications by more than 20%. The post also confirms LPX is built on NVIDIA's MGX rack architecture and links to quantum controllers through the NVQLink reference architecture, and that Infleqtion will host its Sqale neutral-atom system at NVIDIA's Accelerated Quantum Research Center."
+   ],
+   "unconfirmed": [
+    "every performance figure — the 5x accuracy, 14x speed, 20%-plus qubit reduction, the 13,000x TCBP-JOBS and 15x Relay-BP decoder speedups, and Atom Computing's 15x calibration gain — comes from NVIDIA or its partners with no published baseline, benchmark configuration, error rate, or latency target, and no independent replication. The post gives no price, ship date, or list of customers running LPX-based decoding in production, and NVIDIA's own framing says the results were \"shown\" in its research rather than in a deployed system."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "英伟达在自家官方博客中称，其最初为推理设计的 Groq 3 LPX 系统首次被用于量子纠错解码，在运行关键解码算法时取得最高 5 倍准确率提升和接近 14 倍速度提升，并称可把运行有实际意义的量子应用所需的物理量子比特数量减少 20% 以上；相关配套还包括 CUDA-Q QEC 中的 TCBP-JOBS 解码加速、GPU 加速的 Relay-BP 解码器，以及 Quantum Machines 的 OPX1000 控制器通过 NVQLink 接入 CUDA-Q QEC 解码器。"
+   ],
+   "unconfirmed": [
+    "所有性能数字（5 倍、14 倍、20%）均来自英伟达单方表述，博客没有披露基准测试方法、对照基线、纠错码类型与量子比特规模，也没有第三方独立复现或同行评审；LPX 用于量子纠错的商用时间、价格与可获得的配置未提及；“减少 20% 物理量子比特”与美国政府 Quantum Genesis 2028 目标之间的因果联系仅为英伟达的表述。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "NVIDIA claims Groq 3 LPX speeds quantum error-correction decoding",
+  "zh": "NVIDIA称Groq 3 LPX量子纠错解码提速近14倍"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/nvidia-claims-groq-3-lpx-speeds-quantum-error-correction-decoding-8a04/",
+  "zh": "/zh/2026/12/01/nvidia-claims-groq-3-lpx-speeds-quantum-error-correction-decoding-8a04/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

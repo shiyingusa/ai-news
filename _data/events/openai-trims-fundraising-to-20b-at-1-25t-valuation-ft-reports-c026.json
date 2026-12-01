@@ -1,0 +1,57 @@
+{
+ "event_id": "openai-trims-fundraising-to-20b-at-1-25t-valuation-ft-reports-c026",
+ "issue": "2026-12-01",
+ "section": "ai-news",
+ "published_at": "2026-12-01T05:41:24+00:00",
+ "updated": null,
+ "status": "rumored",
+ "status_step": 1,
+ "planned": false,
+ "status_label": "Rumored",
+ "confidence": {
+  "level": "low",
+  "reason": "rumor"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Financial Times",
+   "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "The Financial Times, in a report summarized by Techmeme, reported that OpenAI lowered its target to $20 billion at a $1.25 trillion valuation after originally seeking $30 billion at more than $1.4 trillion, and extended its deadline for investors."
+   ],
+   "unconfirmed": [
+    "The figures and the reduced target rest on unnamed sources, not on OpenAI or an investor filing; the length of the extension, the identity of backers, whether any portion of the round has closed, and the final terms are all undisclosed."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "《金融时报》报道称，OpenAI 正在推进的这轮融资规模约 200 亿美元、对应估值 1.25 万亿美元，且该公司在完成交易上遇到困难；Techmeme 转述了该报道。"
+   ],
+   "unconfirmed": [
+    "原先 300 亿美元融资目标、1.4 万亿美元以上估值，以及延长投资者截止期限等细节，全部来自未具名消息人士；报道未说明新一轮截止日期、已认购金额、领投方身份，OpenAI 也未予确认。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "OpenAI trims fundraising to $20B at $1.25T valuation, FT reports",
+  "zh": "OpenAI 据报下调融资目标至 200 亿美元、估值 1.25 万亿美元，《金融时报》报道"
+ },
+ "permalinks": {
+  "en": "/2026/12/01/openai-trims-fundraising-to-20b-at-1-25t-valuation-ft-reports-c026/",
+  "zh": "/zh/2026/12/01/openai-trims-fundraising-to-20b-at-1-25t-valuation-ft-reports-c026/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}
