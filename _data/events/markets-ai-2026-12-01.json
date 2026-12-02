@@ -1,0 +1,49 @@
+{
+ "event_id": "markets-ai-2026-12-01",
+ "issue": "2026-12-01",
+ "section": "tech-blog",
+ "published_at": null,
+ "updated": null,
+ "status": "reported",
+ "status_step": 2,
+ "planned": false,
+ "status_label": "Analysis",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": null,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Polymarket",
+   "url": "https://polymarket.com/tech"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [],
+   "unconfirmed": []
+  },
+  "zh": {
+   "verified": [],
+   "unconfirmed": []
+  }
+ },
+ "has_fact_check": false,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "What prediction markets say about AI this week: Google's lead, a Riemann rules fight, pricier GPUs",
+  "zh": "本周预测市场怎么看 AI：谷歌稳居榜首、黎曼证明卡在规则上、GPU 租金还在涨"
+ },
+ "permalinks": {
+  "en": "/prediction-markets/2026-12-01/",
+  "zh": "/zh/prediction-markets/2026-12-01/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}
