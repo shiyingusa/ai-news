@@ -2,6 +2,6 @@
 layout: topic
 lang: zh
 topic: "ai"
-title: "小豆"
+title: "AI 安全"
 permalink: "/zh/topics/ai/"
 ---

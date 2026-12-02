@@ -1,0 +1,57 @@
+{
+ "event_id": "openai-and-aws-expand-partnership-for-enterprise-ai-and-cyber-defense-574d",
+ "issue": "2026-12-02",
+ "section": "ai-news",
+ "published_at": "2026-12-01T16:30:00+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "primary + 0 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "primary",
+   "name": "OpenAI News",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "OpenAI's own announcement says OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+   ],
+   "unconfirmed": [
+    "The announcement provides no product names, pricing, availability date, scope, or customer commitments, and no independent report or AWS statement in the supplied results confirms those terms."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "OpenAI 在自家官网发布的消息中确认，OpenAI 与 AWS 正在扩大双方的合作，目标是帮助企业加强网络防御，并把 AI 投入生产环境（OpenAI 官方公告）。"
+   ],
+   "unconfirmed": [
+    "公告只有一句概述，没有说明具体产品、模型在 AWS 上的可用范围、上线时间、定价或商务条款，也没有第三方独立确认或技术细节；这些内容目前只有 OpenAI 单方面的说法。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "OpenAI and AWS expand partnership for enterprise AI and cyber defense",
+  "zh": "OpenAI 与 AWS 宣布扩大合作，聚焦企业网络安全与 AI 落地"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/openai-and-aws-expand-partnership-for-enterprise-ai-and-cyber-defense-574d/",
+  "zh": "/zh/2026/12/02/openai-and-aws-expand-partnership-for-enterprise-ai-and-cyber-defense-574d/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

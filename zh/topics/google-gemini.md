@@ -2,6 +2,6 @@
 layout: topic
 lang: zh
 topic: "google-gemini"
-title: "Google Gemini"
+title: "OpenAI"
 permalink: "/zh/topics/google-gemini/"
 ---

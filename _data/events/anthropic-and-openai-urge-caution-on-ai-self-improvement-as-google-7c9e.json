@@ -1,0 +1,57 @@
+{
+ "event_id": "anthropic-and-openai-urge-caution-on-ai-self-improvement-as-google-7c9e",
+ "issue": "2026-12-02",
+ "section": "ai-news",
+ "published_at": "2026-12-01T13:28:22+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "GeekPark (极客公园)",
+   "url": "http://www.geekpark.net/news/374752"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Dario Amodei’s Nov. 30 essay, as reported by CNBC and TechCrunch, says Anthropic has pushed pretraining of its next model to January and set a 14-day internal rule barring use of a newly trained, substantially stronger model to improve the next generation; Amodei also floated a 60–90-day waiting period as a basis for legislation."
+   ],
+   "unconfirmed": [
+    "Whether the 14-day rule is binding or independently audited, whether OpenAI’s essay commits to an enforceable cap on superintelligence rather than a principle, and whether Google’s claimed recursive-self-improvement gains are independently measured rather than self-reported."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 TechCrunch 和 CNBC 11 月 30 日报道，Anthropic CEO Dario Amodei 当天发布长文，提出可供 AI 立法参考的原则，并把下一代模型的预训练推迟到明年 1 月。"
+   ],
+   "unconfirmed": [
+    "Anthropic 的“新模型训练后头 14 天不用于研究下一代”是公司自定的试验规则，Amodei 建议的 60 至 90 天等待期仍只是立法主张，二者都未生效；OpenAI 联署文章的具体约束、谷歌称 Gemini 4 提速源于递归自我改进，以及文中代码占比和性能数据，均依赖公司自述或二手转述，尚无独立验证，报道也未给出立法草案或生效时间。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Anthropic and OpenAI urge caution on AI self-improvement as Google credits RSI",
+  "zh": "Anthropic 设 AI 自进化 14 天规则，OpenAI 主张设超级智能上限"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/anthropic-and-openai-urge-caution-on-ai-self-improvement-as-google-7c9e/",
+  "zh": "/zh/2026/12/02/anthropic-and-openai-urge-caution-on-ai-self-improvement-as-google-7c9e/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

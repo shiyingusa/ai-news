@@ -1,0 +1,57 @@
+{
+ "event_id": "bevs-outsell-gas-cars-over-a-full-year-in-the-eu-for-the-first-time-ec2f",
+ "issue": "2026-12-02",
+ "section": "ev-energy",
+ "published_at": "2026-12-02T07:00:00+00:00",
+ "updated": null,
+ "status": "reported",
+ "status_step": 2,
+ "planned": false,
+ "status_label": null,
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Electrek",
+   "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Battery electric cars outsold petrol cars across the EU over a rolling 12-month window for the first time, according to Ember's analysis of registration data cited by The Guardian — BEVs reached 23% of new EU car registrations in the 12 months to October 2026, against 22% for petrol. Separately, ACEA figures for January–August 2026 put BEVs ahead by 6,600 units (1,641,333 versus 1,634,733 in a 7.55 million market), and ACEA's first-nine-month data showed BEVs at 22.7% of registrations."
+   ],
+   "unconfirmed": [
+    "The Electrek report itself supplies no figures or named data source, and the numbers differ by provider and window — Ember's rolling 12 months to October 2026 versus ACEA's January–August and nine-month counts — so the exact margin is not settled. The comparison covers petrol only, excluding diesels, hybrids and plug-in hybrids, so it does not mean electric cars outsold all combustion cars; no calendar-year figure is established."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Electrek 报道称，欧盟纯电动车在截至2026年10月的完整12个月内，新车注册量首次超过汽油车；《卫报》援引能源智库 Ember 的数据称，同期纯电动车占新车注册量的23%，汽油车占22%（tool-1-1）。"
+   ],
+   "unconfirmed": [
+    "现有结果均未提供该12个月窗口的具体注册总量，也没有 ACEA 对同一窗口的确认；ACEA 数据分别覆盖2026年1—8月（纯电1,641,333辆对汽油1,634,733辆，领先6,600辆，tool-1-2）和1—9月（纯电占22.7%，tool-1-3），统计期不同，不能直接当作完整12个月数字。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "BEVs outsell gas cars over a full year in the EU for the first time",
+  "zh": "纯电动车在欧盟全年销量首超汽油车，Electrek 报道"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/bevs-outsell-gas-cars-over-a-full-year-in-the-eu-for-the-first-time-ec2f/",
+  "zh": "/zh/2026/12/02/bevs-outsell-gas-cars-over-a-full-year-in-the-eu-for-the-first-time-ec2f/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

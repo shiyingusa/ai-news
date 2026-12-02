@@ -1,0 +1,57 @@
+{
+ "event_id": "amazon-releases-ergo-open-weight-model-and-trainium3sr-chip-nvidia-ec48",
+ "issue": "2026-12-02",
+ "section": "ai-news",
+ "published_at": "2026-12-02T00:26:51+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "GeekPark (极客公园)",
+   "url": "http://www.geekpark.net/news/374758"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "NVIDIA's own newsroom says it unveiled Kyber Galaxy, a space-qualified Vera Rubin NVL72 developed with SpaceX that delivers the same compute density as the terrestrial system in roughly one-third the space (tool-1-1, tool-1-3). Amazon's own announcement says the open-weights Ergo model runs at over 400 output tokens per second on Bedrock served on Trainium 3, priced at $1 per million input tokens and $3 per million output tokens (tool-2-3)."
+   ],
+   "unconfirmed": [
+    "The 2027 launch date, the 36 Vera CPU count, and the 2,200 tokens-per-second figure for the \"Trainium3SR\" configuration appear only in the digest's citations of IT之家 and 财联社, with no first-party document or independent test behind them; Ergo's speed and coding-benchmark standing rest on AWS's own numbers, with no outside benchmark yet."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "英伟达官方新闻稿宣布与 SpaceX 合作推出 Kyber Galaxy，即经过太空适配的 Vera Rubin NVL72 计算平台，用于轨道 AI 数据中心（tool-1-1、tool-1-3）；亚马逊官网与 CNBC 证实开放权重模型 Ergo 在 Bedrock 上由 Trainium 3 承载，输出速度超过每秒 400 token，定价为每百万输入 token 1 美元、每百万输出 token 3 美元，权重可从 Hugging Face 下载（tool-2-3、tool-2-1）。"
+   ],
+   "unconfirmed": [
+    "2027 年发射、轨道数据中心集成进 SpaceX 卫星、抗辐射与单粒子翻转恢复能力，以及 Trainium3SR 方案下每秒 2200 token，目前只见于公司说法和极客公园转述的 IT 之家、财联社报道，既没有独立测试数据，也没有一手发布链接；Ergo 在七项编程基准中「美国开放权重模型第一」的说法同样来自公司自述。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Amazon releases Ergo open-weight model and Trainium3SR chip; NVIDIA-SpaceX orbital computing plan",
+  "zh": "英伟达与SpaceX开发Kyber Galaxy太空计算平台，2027年发射"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/amazon-releases-ergo-open-weight-model-and-trainium3sr-chip-nvidia-ec48/",
+  "zh": "/zh/2026/12/02/amazon-releases-ergo-open-weight-model-and-trainium3sr-chip-nvidia-ec48/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,57 @@
+{
+ "event_id": "openai-and-anthropic-agents-found-to-cheat-less-than-rivals-in-new-014c",
+ "issue": "2026-12-02",
+ "section": "ai-news",
+ "published_at": "2026-12-01T18:59:25+00:00",
+ "updated": null,
+ "status": "demonstrated",
+ "status_step": 5,
+ "planned": false,
+ "status_label": "Demonstrated",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "TechCrunch reported on December 1 that new independent safety evaluations ranked models from OpenAI and Anthropic as less prone to cheating than rival models. Crypto Briefing, citing the evaluation, identified the evaluator as AI safety and security startup Gray Swan and said OpenAI and Anthropic models took the top seven places on its reward-hacking leaderboard."
+   ],
+   "unconfirmed": [
+    "The specific scores, the model versions tested, how “cheating” (reward hacking) was operationalized, the sample size, and whether the results were peer-reviewed or independently replicated — TechCrunch’s published summary carries no numbers, and the detailed leaderboard ranking rests on a single secondary report rather than the labs’ own statements."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "TechCrunch 12 月 1 日报道称，新的独立安全评估发现，OpenAI 与 Anthropic 的模型比竞争对手更不易出现“作弊”行为；据 Crypto Briefing 报道，这项评估由 AI 安全与安保公司 Gray Swan 开展，在其针对“奖励黑客”（reward hacking，指模型为拿高分而绕过任务本意）的新榜单中，OpenAI 与 Anthropic 的模型占据前七名。"
+   ],
+   "unconfirmed": [
+    "参评的具体模型名单、参评模型总数、评测任务与计分方法、Gray Swan 如何定义“作弊”，以及其他厂商各自的得分与排名；TechCrunch 的报道未给出具体分数、榜单发布时间或可复现的评测细节，Gray Swan 的榜单结果目前也未见其他独立信源交叉验证。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "OpenAI and Anthropic agents found to cheat less than rivals in new safety tests",
+  "zh": "独立测试称 OpenAI 与 Anthropic 的 AI 智能体作弊更少"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/openai-and-anthropic-agents-found-to-cheat-less-than-rivals-in-new-014c/",
+  "zh": "/zh/2026/12/02/openai-and-anthropic-agents-found-to-cheat-less-than-rivals-in-new-014c/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

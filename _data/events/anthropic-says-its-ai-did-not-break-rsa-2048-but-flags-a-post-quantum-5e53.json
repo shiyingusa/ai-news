@@ -1,0 +1,57 @@
+{
+ "event_id": "anthropic-says-its-ai-did-not-break-rsa-2048-but-flags-a-post-quantum-5e53",
+ "issue": "2026-12-02",
+ "section": "ai-news",
+ "published_at": "2026-12-01T21:07:43+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "The Verge reported that Anthropic released new research stating that 2048-bit RSA, the encryption standard underpinning internet platforms and financial infrastructure, is safe for now — contradicting rumors that an internal Anthropic model had cracked it. Cryptographer Nadim Kobeissi said on November 30 that he had seen an upcoming Anthropic cryptography result and that it does not concern RSA, and a leaked paper title points to lattice-based post-quantum cryptography rather than RSA, which rests on prime factorization."
+   ],
+   "unconfirmed": [
+    "The substance of the post-quantum finding itself — which scheme is affected, how severe the gap is, and whether it implies a practical weakness in standards such as ML-KEM — rests only on Anthropic's account as summarized by The Verge; the article excerpt is truncated and no independent cryptanalysis or peer review is cited. The origin of the RSA rumor has not been traced to any named source, and Elon Musk's remark that he had \"heard\" it provides no evidence of a break."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 The Verge 报道，Anthropic 称其内部 AI 模型并未破解 2048 位 RSA，该加密标准目前仍然安全；真正被发现的是后量子密码学中的一个缺口。密码学家 Nadim Kobeissi 也表示，他看到的 Anthropic 密码学结果与 RSA 无关。"
+   ],
+   "unconfirmed": [
+    "该后量子缺口的严重程度、是否可实际利用、具体涉及哪种方案（有报道称与 ML-KEM 有关）以及论文完整细节，目前仅来自 Anthropic 的说法或未经独立验证的报道，The Verge 的摘录也未给出论文全文或独立测试结果；此前“Anthropic 模型已破解 RSA-2048”的说法只是传闻，Musk 称他只是“听说”，未提供证据。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Anthropic says its AI did not break RSA-2048, but flags a post-quantum gap",
+  "zh": "Anthropic 研究称 2048 位 RSA 仍安全，后量子加密存缺口，《The Verge》报道"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/anthropic-says-its-ai-did-not-break-rsa-2048-but-flags-a-post-quantum-5e53/",
+  "zh": "/zh/2026/12/02/anthropic-says-its-ai-did-not-break-rsa-2048-but-flags-a-post-quantum-5e53/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

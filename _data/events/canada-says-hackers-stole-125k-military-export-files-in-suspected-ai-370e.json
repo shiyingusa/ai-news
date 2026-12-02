@@ -1,0 +1,57 @@
+{
+ "event_id": "canada-says-hackers-stole-125k-military-export-files-in-suspected-ai-370e",
+ "issue": "2026-12-02",
+ "section": "tech-industry",
+ "published_at": "2026-12-02T00:55:01+00:00",
+ "updated": null,
+ "status": "reported",
+ "status_step": 2,
+ "planned": false,
+ "status_label": null,
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "National Post",
+   "url": "https://nationalpost.com/news/canadian-politics/hackers-stole-at-least-125000-files-from-sensitive-government-military-export-system/"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "Foreign Affairs Minister Anita Anand confirmed that a cyberattack affected about 125,000 documents in Global Affairs Canada's export control system, according to CBC; National Post reported that at least 125,000 files were stolen from a system holding sensitive commercial and military data."
+   ],
+   "unconfirmed": [
+    "The \"AI-enabled\" description remains a suspicion in the headline framing, and the supplied reports do not establish who carried out the attack, the exact number of files (National Post says \"at least 125,000,\" while CBC says \"approximately 125,000\"), or the full scope of the data taken."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "加拿大外交部长安妮塔·阿南德（Anita Anand，2025年起出任外长）已确认，加拿大全球事务部（Global Affairs Canada）的出口管制/出口许可系统遭到网络攻击，约12.5万份文件被窃，内容涉及敏感的商务与军事数据；CBC 的直播报道与《国家邮报》的报道均如此陈述。"
+   ],
+   "unconfirmed": [
+    "此次攻击是否确由AI辅助（报道称“AI-enabled/suspected AI-enabled”），目前只有报道层面的说法，官方未公布任何技术证据；攻击者身份、是否存在更多被盗文件、入侵发生与被发现的时间线，以及该系统当前是否仍受影响，报道均未说明。数量表述也不一致：《国家邮报》称“至少12.5万份”，CBC 称“约12.5万份”。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Canada says hackers stole 125K+ military export files in suspected AI-enabled breach, National Post reports",
+  "zh": "加拿大军品出口许可系统据报遭疑似AI辅助攻击，逾12.5万文件失窃"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/canada-says-hackers-stole-125k-military-export-files-in-suspected-ai-370e/",
+  "zh": "/zh/2026/12/02/canada-says-hackers-stole-125k-military-export-files-in-suspected-ai-370e/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

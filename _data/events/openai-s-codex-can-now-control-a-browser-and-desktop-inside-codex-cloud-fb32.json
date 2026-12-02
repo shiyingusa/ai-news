@@ -1,0 +1,57 @@
+{
+ "event_id": "openai-s-codex-can-now-control-a-browser-and-desktop-inside-codex-cloud-fb32",
+ "issue": "2026-12-02",
+ "section": "ai-news",
+ "published_at": "2026-12-01T12:28:12+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "The Decoder reports, citing OpenAI's announcement on X, that Codex can now control a browser and desktop inside Codex Cloud, and that tasks continue running on an OpenAI virtual machine after the user closes their laptop."
+   ],
+   "unconfirmed": [
+    "Independent testing of the browser and desktop control, the exact rollout date, and which Codex plans or users can access it; the demo clips showing Codex build and test a game and reproduce a UI bug are vendor demonstrations."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 The Decoder 报道并在文中注明 OpenAI 在 X 上发布的消息，Codex 现在可以在 Codex Cloud 内操控浏览器和桌面，任务在用户关闭笔记本电脑后仍继续在 OpenAI 的虚拟机上运行；WindowsForum 称，随公告发布的演示片段中，Codex 从零构建了一款 2D 格斗游戏并在手机尺寸的浏览器视口中测试，还依照客户构建与支持工单的复现步骤自主定位并修补了一个 UI 缺陷。"
+   ],
+   "unconfirmed": [
+    "OpenAI 未通过官方博客或文档给出该能力的具体可用范围与开放时间，第三方博客 explainx 提到的 Plus、Pro、Business 订阅层级使用路径、私有 HTTPS 预览和 SSH 进入虚拟机等细节均未获 OpenAI 确认；目前也没有独立测评验证其在真实项目中的成功率、延迟或计费方式。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "OpenAI's Codex can now control a browser and desktop inside Codex Cloud",
+  "zh": "Codex 可在 Codex Cloud 内控制浏览器与桌面"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/openai-s-codex-can-now-control-a-browser-and-desktop-inside-codex-cloud-fb32/",
+  "zh": "/zh/2026/12/02/openai-s-codex-can-now-control-a-browser-and-desktop-inside-codex-cloud-fb32/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

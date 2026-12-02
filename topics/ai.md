@@ -2,6 +2,6 @@
 layout: topic
 lang: en
 topic: "ai"
-title: "小豆"
+title: "AI 安全"
 permalink: "/topics/ai/"
 ---

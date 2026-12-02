@@ -1,0 +1,57 @@
+{
+ "event_id": "frontiercs-2-agents-must-restore-deleted-paper-code-best-passes-28-of-48-e289",
+ "issue": "2026-12-02",
+ "section": "ai-news",
+ "published_at": "2026-12-02T09:00:00+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Available",
+ "confidence": {
+  "level": "medium",
+  "reason": "primary + 0 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "primary",
+   "name": "Berkeley AI Research",
+   "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "BAIR's blog states the benchmark contains 48 tasks built from published papers across 13 domains, that the agent's sandbox is separated from the judge and has no network access beyond the driver, and that a run passes only when its final patch beats the authors' code on every metric and held-out workload; the paper (arXiv 2610.29932), leaderboard, GitHub repository and Hugging Face run data are linked from the announcement."
+   ],
+   "unconfirmed": [
+    "the leaderboard numbers — 28 of 48 for Claude Opus 5.5, 26 for the two Gemini 4 variants, 24 for Claude Sonnet 5.5 — come from the authors' own harness and have not been independently reproduced, and the task selection and pass thresholds were set by the same team that scores the models."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "BAIR 称 FrontierCS 2 含 48 个任务、覆盖 13 个领域，任务由论文官方仓库删除核心贡献代码构造，并已公开代码、排行榜和运行数据；其公布的领先结果为 Claude Opus 5.5 通过 28/48。"
+   ],
+   "unconfirmed": [
+    "上述分数来自基准作者自己的评测，尚无独立复现；博客一处称前三名分差不到一分，但同一段给出的通过数为 28、26、26，二者不一致，排名差距需谨慎看待。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "FrontierCS 2: agents must restore deleted paper code; best passes 28 of 48",
+  "zh": "FrontierCS 2：删掉论文核心代码，让 agent 在隐藏测试上超越作者"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/frontiercs-2-agents-must-restore-deleted-paper-code-best-passes-28-of-48-e289/",
+  "zh": "/zh/2026/12/02/frontiercs-2-agents-must-restore-deleted-paper-code-best-passes-28-of-48-e289/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

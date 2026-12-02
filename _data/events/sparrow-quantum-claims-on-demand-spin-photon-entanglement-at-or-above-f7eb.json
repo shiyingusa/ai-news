@@ -1,0 +1,57 @@
+{
+ "event_id": "sparrow-quantum-claims-on-demand-spin-photon-entanglement-at-or-above-f7eb",
+ "issue": "2026-12-02",
+ "section": "chips-compute",
+ "published_at": "2026-12-02T09:37:42+00:00",
+ "updated": null,
+ "status": "demonstrated",
+ "status_step": 5,
+ "planned": false,
+ "status_label": "Demonstrated",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Quantum Insider",
+   "url": "https://thequantuminsider.com/2026/12/02/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Sparrow Quantum's press release, relayed by The Quantum Insider, states that the company with the Niels Bohr Institute and Ruhr-Universität Bochum built a semiconductor device in which a single electron spin releases entangled photons on demand, and that the device reached 90% or above on all of its key performance metrics; the release also sets out a 2027 target for a universal photonic processor, Sparrow Flock, and 2029 for a fault-tolerant module, Sparrow Keel."
+   ],
+   "unconfirmed": [
+    "No peer-reviewed paper, metric-by-metric figures, or independent measurement is cited, so the 90%-plus results, the claim of a quality \"not previously reached by any solid-state device\" and the first-to-pass-the-gold-standard-test assertion rest on the company's word; the 100–1,000x hardware-savings estimate is the researchers' own modeling, and a separate Quantum Zeitgeist report describes a 12-qubit entanglement-projection result without making clear whether it is the same device or paper."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Sparrow Quantum 在 12 月 2 日的新闻稿中称，其与尼尔斯·玻尔研究所、波鸿鲁尔大学合作，演示了一个基于半导体量子发射器中单电子自旋的自旋—光子接口，可按需产生纠缠光子；公司称该原型在各项关键指标上达到 90% 或以上，并沿用其商用单光子源的平面半导体工艺。"
+   ],
+   "unconfirmed": [
+    "上述 90% 指标的具体定义与测量条件、所谓“首个达到该水平的固态器件”和通过“金标准”量子测试的说法，均仅见于公司新闻稿，尚无独立测量或同行评审论文细节；单器件替代约 100 至 1,000 个传统光子源的估算也是研究人员的说法，且该器件仍是原型，不是可购买的产品。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Sparrow Quantum claims on-demand spin-photon entanglement at or above 90% on key metrics",
+  "zh": "Sparrow Quantum演示按需自旋-光子纠缠原型"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/sparrow-quantum-claims-on-demand-spin-photon-entanglement-at-or-above-f7eb/",
+  "zh": "/zh/2026/12/02/sparrow-quantum-claims-on-demand-spin-photon-entanglement-at-or-above-f7eb/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

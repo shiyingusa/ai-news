@@ -1,0 +1,57 @@
+{
+ "event_id": "mistral-releases-mistral-multimodal-embed-its-first-open-multimodal-747a",
+ "issue": "2026-12-02",
+ "section": "ai-news",
+ "published_at": "2026-12-01T21:12:55+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Mistral's own announcement states it has released Mistral Multimodal Embed, also called Clipstral, an open-weight model that embeds images, video and multilingual text into a single shared embedding space."
+   ],
+   "unconfirmed": [
+    "The claim that it rivals systems roughly six times its size rests on Mistral's published comparisons rather than any independent evaluation, and The Decoder's report adds no benchmark numbers of its own; the model's parameter count, license terms, pricing, and general availability outside the initial release were not specified in the material reviewed."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Mistral 官方公告称，该模型以开放权重（open-weight）形式发布，内部代号 Clipstral，可把图像、视频和多语言文本编码进同一个共享嵌入空间；The Decoder 称这是 Mistral 首个开放的多模态嵌入模型。"
+   ],
+   "unconfirmed": [
+    "“性能可媲美体积为其六倍的系统”这一说法目前仅出自 Mistral 自身的宣传，报道未列出参数量、基准测试数值或任何独立评测；模型的许可证条款、发布时间表与调用价格在现有信息中也未说明。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Mistral releases Mistral Multimodal Embed, its first open multimodal embedding model",
+  "zh": "Mistral 发布首个开源多模态嵌入模型 Mistral Multimodal Embed"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/mistral-releases-mistral-multimodal-embed-its-first-open-multimodal-747a/",
+  "zh": "/zh/2026/12/02/mistral-releases-mistral-multimodal-embed-its-first-open-multimodal-747a/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

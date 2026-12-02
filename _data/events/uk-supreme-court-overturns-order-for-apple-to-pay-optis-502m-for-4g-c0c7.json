@@ -1,0 +1,57 @@
+{
+ "event_id": "uk-supreme-court-overturns-order-for-apple-to-pay-optis-502m-for-4g-c0c7",
+ "issue": "2026-12-02",
+ "section": "tech-industry",
+ "published_at": "2026-12-02T10:45:39+00:00",
+ "updated": null,
+ "status": "reported",
+ "status_step": 2,
+ "planned": false,
+ "status_label": null,
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Reuters",
+   "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "Reuters reported that Apple on Wednesday overturned the order requiring it to pay Optis $502 million plus interest for the 2013–2027 licence."
+   ],
+   "unconfirmed": [
+    "the Supreme Court's reasoning, whether the question of the licence fee returns to a lower court for redetermination, the specific patents involved, and whether Optis will pursue any further appeal."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据路透社报道，英国最高法院于周三推翻了要求苹果向 Optis 支付 5.02 亿美元加利息、覆盖 2013 至 2027 年 4G 专利许可的裁定，苹果上诉成功。"
+   ],
+   "unconfirmed": [
+    "最高法院的判决理由、Optis 是否会寻求进一步救济，以及这段许可期的费率最终由谁、以何种方式确定；这些细节在报道中均未提及，5.02 亿美元这一数字也仅来自被推翻的原裁定。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "UK Supreme Court overturns order for Apple to pay Optis $502M for 4G licence",
+  "zh": "英国最高法院推翻裁定，苹果无需向 Optis 一次性支付 5.02 亿美元 4G 专利许可费"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/uk-supreme-court-overturns-order-for-apple-to-pay-optis-502m-for-4g-c0c7/",
+  "zh": "/zh/2026/12/02/uk-supreme-court-overturns-order-for-apple-to-pay-optis-502m-for-4g-c0c7/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,57 @@
+{
+ "event_id": "eon-raises-250m-at-7b-valuation-double-its-year-ago-mark-7a2f",
+ "issue": "2026-12-02",
+ "section": "ai-news",
+ "published_at": "2026-12-01T19:38:52+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "TechCrunch reported on December 1, 2026 that Eon, an AI data startup, reached a $7 billion valuation, one year after hitting $4 billion, and that the raise totaled $250 million; a TLDR newsletter roundup also listed the same $250M/$7B figures."
+   ],
+   "unconfirmed": [
+    "who led or participated in the round, the terms, what Eon's product actually does, and any revenue or customer numbers — the report gives no details beyond the valuation, and the newsletter mention only repeats the headline figures. The precise date and size of the earlier $4 billion round are also unstated."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "TechCrunch 12 月 1 日的报道（作者 Julie Bort）称，AI 数据初创公司 Eon 完成 2.5 亿美元融资，估值达到 70 亿美元，而一年前其估值为 40 亿美元。"
+   ],
+   "unconfirmed": [
+    "领投方与其他投资人、Eon 的具体产品与技术、营收与客户规模、70 亿美元是投前还是投后估值、以及融资是否已完成交割，报道均未交代；这些数字目前仅见于这一篇报道，尚无其他独立来源核实。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Eon raises $250M at $7B valuation, double its year-ago mark",
+  "zh": "AI 数据初创公司 Eon 以 70 亿美元估值融资 2.5 亿美元"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/eon-raises-250m-at-7b-valuation-double-its-year-ago-mark-7a2f/",
+  "zh": "/zh/2026/12/02/eon-raises-250m-at-7b-valuation-double-its-year-ago-mark-7a2f/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

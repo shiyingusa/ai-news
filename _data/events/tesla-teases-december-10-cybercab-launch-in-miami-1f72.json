@@ -1,0 +1,57 @@
+{
+ "event_id": "tesla-teases-december-10-cybercab-launch-in-miami-1f72",
+ "issue": "2026-12-02",
+ "section": "robotics-autonomy",
+ "published_at": "2026-12-02T06:29:40+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Teslarati",
+   "url": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Tesla's own @robotaxi account posted a \"12/10\" teaser captioned \"Cybercab Miami\" on December 2, 2026, and Miami Fire Rescue said it recently trained firefighters from six agencies (City of Miami, Hialeah, Coral Gables, Miami-Dade, Miami Beach, Broward Sheriff's Office) on autonomous-vehicle emergencies, posting photos of gold Cybercabs. Teslarati also reports that paid Robotaxi rides began in Austin on September 3 and in Dallas on November 19, 2026."
+   ],
+   "unconfirmed": [
+    "Tesla has published no fleet size, service hours, geofence, permit status or statement on whether Miami Cybercab rides will be fully driverless, so the December 10 date is an announced plan rather than a confirmed service launch; the ~700 Austin and ~1,000 Dallas vehicle counts come from board member Kimbal Musk, not from Tesla. The $29,990 personal Cybercab is invitation-only and restricted to Robotaxi service areas, per AI chief Ashok Elluswamy. Third-party reports also disagree on scale — one finance site says Miami's Robotaxi launch this year began with just two vehicles and multi-hour waits, while a TikTok discovery page attributes a Cybercab fleet launch to September 3, 2026, a date the primary source ties to Austin rides instead."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Tesla 官方 Robotaxi 账号发布了写有“Cybercab Miami”和“12/10”的预告；Miami Fire Rescue 称其近期为迈阿密市、Hialeah、Coral Gables、Miami-Dade、Miami Beach 和 Broward 治安官办公室消防局六个机构的消防员做了自动驾驶车辆事故救援培训；Tesla 董事 Kimbal Musk 称奥斯汀约有 700 辆、达拉斯约有 1,000 辆 Robotaxi——以上均是公司或其官方账号的说法。Cybercab 是专为 Robotaxi 服务设计的双座车型，2024 年 10 月 10 日发布（维基百科）。"
+   ],
+   "unconfirmed": [
+    "12 月 10 日当天是否真的开始载客、服务区域是否沿用现有约 59 平方英里的范围、投放车辆数量、是否收费以及许可是否齐备，Tesla 均未说明；另有报道称迈阿密 7 月上线无监督 Robotaxi 时仅有两辆车、等待时间超过五小时，本轮规模无从判断。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Tesla teases December 10 Cybercab launch in Miami",
+  "zh": "特斯拉Cybercab定档12月10日登陆迈阿密，为首个德州外城市"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/tesla-teases-december-10-cybercab-launch-in-miami-1f72/",
+  "zh": "/zh/2026/12/02/tesla-teases-december-10-cybercab-launch-in-miami-1f72/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

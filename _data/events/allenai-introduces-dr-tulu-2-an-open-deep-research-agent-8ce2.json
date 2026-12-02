@@ -1,0 +1,57 @@
+{
+ "event_id": "allenai-introduces-dr-tulu-2-an-open-deep-research-agent-8ce2",
+ "issue": "2026-12-02",
+ "section": "ai-news",
+ "published_at": "2026-12-01T15:56:55+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "primary + 0 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "primary",
+   "name": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "AllenAI (the Allen Institute for AI) published a Hugging Face blog post titled \"Introducing DR Tulu 2,\" which presents an open deep research agent trained in diverse simulated environments."
+   ],
+   "unconfirmed": [
+    "every performance claim, including benchmark results; the model's size, architecture, and training data; the license and whether weights are downloadable; and any release date or pricing. The available announcement carries no article text beyond its title and a one-line description."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Hugging Face 博客于 2026 年 12 月 1 日发布了 AllenAI 的 DR Tulu 2 介绍文章，文中把该系统描述为开放的深度研究智能体，并称其训练覆盖多种模拟环境。"
+   ],
+   "unconfirmed": [
+    "模型参数规模、权重与许可证是否公开、任何基准测试或评测成绩、具体上线时间与获取方式，均未出现在可见信息中，也没有第三方独立测评。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "AllenAI introduces DR Tulu 2, an open deep research agent",
+  "zh": "AllenAI 发布 DR Tulu 2：在多样模拟环境中训练的开放深度研究智能体"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/allenai-introduces-dr-tulu-2-an-open-deep-research-agent-8ce2/",
+  "zh": "/zh/2026/12/02/allenai-introduces-dr-tulu-2-an-open-deep-research-agent-8ce2/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

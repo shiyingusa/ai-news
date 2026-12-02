@@ -1,0 +1,57 @@
+{
+ "event_id": "volvo-subsidiary-designwerk-cuts-127-of-180-jobs-ends-development-1f57",
+ "issue": "2026-12-02",
+ "section": "ev-energy",
+ "published_at": "2026-12-01T11:30:00+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Electrive",
+   "url": "https://www.electrive.com/2026/12/01/volvo-subsidiary-designwerk-cuts-two-thirds-of-its-workforce/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "electrive reported that Designwerk Technologies is cutting 127 of 180 jobs and discontinuing development, citing the Swiss subsidiary's statement that Volvo Group is concentrating electric-truck development on a single platform."
+   ],
+   "unconfirmed": [
+    "Volvo Group's own confirmation of the consolidation and its timing; the report gives no date for when the cuts take effect, no breakdown of affected roles or sites, and no direct Volvo statement."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Designwerk Technologies 将裁减 180 个岗位中的 127 个，并停止开发工作；该公司自己给出的理由是母公司沃尔沃集团要把电动卡车的开发集中到单一平台上（electrive 报道，Designwerk 方面确认）。Designwerk 官网目前仍把自己描述为提供电动卡车合同开发与制造、电池系统和充电技术的公司，这意味着受影响的业务范围不止整车开发。"
+   ],
+   "unconfirmed": [
+    "沃尔沃“单一平台”的具体形态、启用时间，以及哪些产品线会因此调整，目前只有笼统说法；Designwerk 的电池与充电业务是否保留、裁员时间表与补偿方案、瑞士厂区后续安排等细节均未见披露。没有第三方核实裁员人数的独立来源。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Volvo subsidiary Designwerk cuts 127 of 180 jobs, ends development",
+  "zh": "沃尔沃旗下Designwerk裁员三分之二并停止研发"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/volvo-subsidiary-designwerk-cuts-127-of-180-jobs-ends-development-1f57/",
+  "zh": "/zh/2026/12/02/volvo-subsidiary-designwerk-cuts-127-of-180-jobs-ends-development-1f57/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

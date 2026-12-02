@@ -2,6 +2,6 @@
 layout: topic
 lang: en
 topic: "google-gemini"
-title: "Google Gemini"
+title: "OpenAI"
 permalink: "/topics/google-gemini/"
 ---

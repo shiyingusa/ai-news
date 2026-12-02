@@ -1,0 +1,57 @@
+{
+ "event_id": "ev-and-energy-storage-battery-prices-rise-for-the-first-time-in-years-80e5",
+ "issue": "2026-12-02",
+ "section": "ev-energy",
+ "published_at": "2026-12-01T23:02:18+00:00",
+ "updated": null,
+ "status": "reported",
+ "status_step": 2,
+ "planned": false,
+ "status_label": null,
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "InsideEVs",
+   "url": "https://insideevs.com/news/817428/ev-battery-prices-increase-bnef-report/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "InsideEVs reports that, according to analysts cited in a BloombergNEF-based assessment, EV and energy-storage battery prices have risen for the first time in more than a decade, after years of steady declines — a reversal the outlet frames as evidence of a healthier market (InsideEVs)."
+   ],
+   "unconfirmed": [
+    "The report gives no figure for the size of the increase, no per-kilowatt-hour price, and no date or region for the turn, so the magnitude of the reversal cannot be checked from the article itself. Published BNEF figures cited elsewhere point the other way: a BloombergNEF analysis headlined lithium-ion pack prices falling to $108/kWh despite rising metal prices, and a Wikipedia summary of BNEF's February 2026 data describing record-low battery storage costs (tool-2-1, tool-2-2). Whether the InsideEVs report reflects a later quarter, a different segment, or a misreading of the BNEF release is not explained in either source, and that discrepancy should be treated as unresolved rather than settled in favor of one number."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "InsideEVs 报道称，电动车与储能电池价格多年来首次上涨，并将这一反转归因于分析师（报道以 BNEF 数据为分析框架）认为市场因此更健康的判断；报道同时确认，此前电池成本已连续十多年下降。"
+   ],
+   "unconfirmed": [
+    "报道没有给出涨幅、统计口径（电芯还是电池包）、覆盖地区或时间区间，也没有提供 BNEF 原始数据。BNEF 公开发布的材料显示锂离子电池包价格降至 108 美元/千瓦时，并包含其对 2026 年及以后的价格展望（tool-2-2）；另有记录称 BNEF 2026 年 2 月的数据显示电池储能成本创下新低（tool-2-1）。这些信息与“价格首次上涨”方向相反，目前无法判断二者是统计时段不同、口径不同，还是报道本身有误。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "EV and energy-storage battery prices rise for the first time in years, BNEF analysis says",
+  "zh": "电动车与储能电池价格多年来首次上涨，分析师称市场更健康"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/ev-and-energy-storage-battery-prices-rise-for-the-first-time-in-years-80e5/",
+  "zh": "/zh/2026/12/02/ev-and-energy-storage-battery-prices-rise-for-the-first-time-in-years-80e5/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

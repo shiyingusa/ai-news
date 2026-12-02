@@ -1,0 +1,57 @@
+{
+ "event_id": "chaos-industries-reportedly-raising-750m-at-8-25b-valuation-dc78",
+ "issue": "2026-12-02",
+ "section": "robotics-autonomy",
+ "published_at": "2026-12-02T11:05:04+00:00",
+ "updated": null,
+ "status": "rumored",
+ "status_step": 1,
+ "planned": false,
+ "status_label": "Rumored",
+ "confidence": {
+  "level": "low",
+  "reason": "rumor"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Information",
+   "url": "https://www.theinformation.com/articles/drone-startup-chaos-industries-talks-8-25-billion-valuation"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "The Information reported, citing unnamed sources, that Los Angeles-based Chaos Industries is raising $750M at an $8.25B post-money valuation; Chaos's own site describes it as building defense technology including radar and communications systems for time-critical operations (tool-2-3)."
+   ],
+   "unconfirmed": [
+    "The round size, the $8.25B valuation, the identity of investors and whether the raise has closed all rest on The Information's sourcing alone — Chaos has not confirmed the round, and no filing or public terms were cited. For scale, Forbes reported in April 2025 that Accel led a $275M round valuing Chaos at $2B (tool-2-1), but nothing in the record explains the jump to $8.25B."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Techmeme 转引的《The Information》报道称，这家总部位于洛杉矶的公司正在以 82.5 亿美元投后估值筹集 7.5 亿美元；该公司官网自述其业务是面向高风险、时间紧迫环境的防务技术，产品包含雷达系统与无人机（tool-2-3）。此前 Forbes 在 2025 年 4 月报道 Accel 领投其 2.75 亿美元融资、投后估值 20 亿美元（tool-2-1）；Crunchbase News 报道其由 8VC 领投完成 7000 万美元 A 轮（tool-2-2）。"
+   ],
+   "unconfirmed": [
+    "Chaos Industries 未公开确认本轮融资，投资方名单、融资结构、交易是否已交割均无官方说法；7.5 亿美元金额与 82.5 亿美元投后估值仅出自《The Information》引述的未具名消息人士，未见第二家独立媒体核实。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Chaos Industries reportedly raising $750M at $8.25B valuation",
+  "zh": "反无人机公司Chaos洽谈7.5亿美元融资，估值82.5亿美元，《The Information》报道"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/chaos-industries-reportedly-raising-750m-at-8-25b-valuation-dc78/",
+  "zh": "/zh/2026/12/02/chaos-industries-reportedly-raising-750m-at-8-25b-valuation-dc78/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

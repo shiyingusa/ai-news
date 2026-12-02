@@ -1,0 +1,62 @@
+{
+ "event_id": "simon-willison-code-driven-illustrations-beat-image-models-for-editable-8b6b",
+ "issue": "2026-12-02",
+ "section": "ai-news",
+ "published_at": "2026-12-02T01:56:11+00:00",
+ "updated": null,
+ "status": "reported",
+ "status_step": 2,
+ "planned": false,
+ "status_label": null,
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "simonwillison.net",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+  },
+  {
+   "tier": "community",
+   "name": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50724017"
+  }
+ ],
+ "discovered_via": "Hacker News",
+ "facts": {
+  "en": {
+   "verified": [
+    "Willison published the post arguing that code-generating LLMs yield more useful, editable illustrations, and wrote in the discussion thread that Anthropic offers no text-to-image model while OpenAI's ChatGPT Images and Gemini's Nano Banana exist — both are his own statements."
+   ],
+   "unconfirmed": [
+    "that code-driven results are better looking as well as more editable; a commenter who builds a UI design tool on image models argues editability does not make the output good, and another says the illustrations look like typical LLM output. No independent quality comparison or benchmark is offered."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Simon Willison 在其博客文章中提出「代码驱动的 AI 插图比图像模型产物更有用」，理由是代码产物可以被继续编辑和调整；他在评论区进一步说明，自己的核心论点是 Anthropic 未提供文生图模型却未因此受损。"
+   ],
+   "unconfirmed": [
+    "这些插图的成品质量是否达到可商用水准——目前只有作者本人的判断和评论者的主观评价，没有独立评测、量化对比或客户案例；Anthropic 不做文生图模型的具体内部考量也没有公开说明。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Simon Willison: code-driven illustrations beat image models for editable design",
+  "zh": "Simon Willison：代码生成的 AI 插图比图像模型更实用"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/simon-willison-code-driven-illustrations-beat-image-models-for-editable-8b6b/",
+  "zh": "/zh/2026/12/02/simon-willison-code-driven-illustrations-beat-image-models-for-editable-8b6b/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

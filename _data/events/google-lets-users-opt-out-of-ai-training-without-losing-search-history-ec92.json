@@ -1,0 +1,57 @@
+{
+ "event_id": "google-lets-users-opt-out-of-ai-training-without-losing-search-history-ec92",
+ "issue": "2026-12-02",
+ "section": "ai-news",
+ "published_at": "2026-12-01T22:15:33+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Verge AI",
+   "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Google announced a new setting that lets people keep Search Services History on while opting out of having their activity used to train its AI models, according to Google's own blog post cited by The Verge; TechCrunch reported the change first. Google's earlier policy, which The Verge covered this year, required turning off Search Services History to block AI training across Search, Maps, Shopping, Flights, News, Hotels and Translate."
+   ],
+   "unconfirmed": [
+    "which countries and accounts have the setting now, whether the default is opt-in or opt-out, exactly which products the new control covers, and whether opting out affects only future activity or also data already collected. Google's statement, as quoted, is truncated mid-sentence, and no independent test of the control has been reported."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 Google 官方博客（《The Verge》引述，TechCrunch 于 11 月 30 日率先报道），Google 正在推出一项新设置，允许用户在保留“搜索服务历史记录”开启的同时，拒绝其活动被用于 AI 训练；这推翻了今年早些时候的政策，当时用户必须关闭“搜索服务历史记录”，才能阻止 Search、Maps、Shopping、Flights、News、Hotels、Translate 等服务的 AI 训练。"
+   ],
+   "unconfirmed": [
+    "Google 的说明只提到可选择退出“未来”活动，未说明已收集的历史数据是否同样适用；该设置的完整推送时间表、覆盖国家/地区，以及是否适用于上述所有服务，目前仅有 Google 单方面表述，尚无独立测试或截图验证其实际行为。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Google lets users opt out of AI training without losing search history",
+  "zh": "Google 允许用户不关搜索历史也退出 AI 训练"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/google-lets-users-opt-out-of-ai-training-without-losing-search-history-ec92/",
+  "zh": "/zh/2026/12/02/google-lets-users-opt-out-of-ai-training-without-losing-search-history-ec92/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

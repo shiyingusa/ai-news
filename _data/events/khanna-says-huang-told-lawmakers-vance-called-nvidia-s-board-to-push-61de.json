@@ -1,0 +1,67 @@
+{
+ "event_id": "khanna-says-huang-told-lawmakers-vance-called-nvidia-s-board-to-push-61de",
+ "issue": "2026-12-02",
+ "section": "tech-industry",
+ "published_at": "2026-12-02T03:20:01+00:00",
+ "updated": null,
+ "status": "reported",
+ "status_step": 2,
+ "planned": false,
+ "status_label": null,
+ "confidence": {
+  "level": "high",
+  "reason": "3 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Axios",
+   "url": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna"
+  },
+  {
+   "tier": "independent",
+   "name": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/"
+  },
+  {
+   "tier": "independent",
+   "name": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "Rep. Ro Khanna (D-Calif.), the top Democrat on the House select committee on China who attended Tuesday's closed-door transcribed interview, said Huang told lawmakers that Vice President JD Vance called Nvidia's board urging them to reinstate him, according to Axios; Khanna told CNN that Vance was willing, in his account of Huang's words, to attest to the board that Huang was not under investigation and posed no security threat (CNN, CBS News). Huang's prepared opening statement, released to news organizations, said he never provided sensitive or confidential Nvidia information to Alice Huang and did not believe she was a spy."
+   ],
+   "unconfirmed": [
+    "Whether Vance or his office actually made such a call, what the board did in response, and Nvidia's own account — all of this rests on one lawmaker's secondhand description of testimony given behind closed doors, with no confirmation from the Vice President's office or the company reported. The reports also leave out when any board action took place and why the question of reinstatement arose."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Nvidia CEO 黄仁勋于周二在众议院外交事务委员会与美中战略竞争特别委员会的闭门笔录访谈中作证，该访谈仅由两委员会的主席与首席民主党议员参加（众议院新闻稿及 Ars Technica、CBS 报道）。他预先向媒体提供的开场陈述称，自己从未向 Alice Huang 提供 Nvidia 或其他方面的敏感、机密信息，也不认为她是中国情报人员或间谍。出席访谈的特别委员会首席民主党议员 Ro Khanna 对 Axios 和 CNN 表示，黄仁勋亲口告诉他，副总统 JD Vance 曾致电 Nvidia 董事会，敦促让黄仁勋复职；据 Khanna 转述，Vance 表示愿意向董事会担保黄仁勋不会处于调查之中、不构成安全威胁。"
+   ],
+   "unconfirmed": [
+    "Vance 办公室与 Nvidia 董事会均未公开确认这通电话；是否确有致电、通话的具体内容与时间、以及“复职”所指的董事会人事变动究竟是什么，目前唯一来源是 Khanna 转述黄仁勋的说法，属于单一渠道的二手陈述。Axios 标题所称“12 小时”作证时长也未见于其他报道印证。同日彭博报道中，众议员 Greg Meeks 称黄仁勋在宣誓下承认部分 Nvidia AI 芯片“被转运至中国”，同样是议员的单方转述，Nvidia 未予确认。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Khanna says Huang told lawmakers Vance called Nvidia's board to push reinstatement, Axios reports",
+  "zh": "卡纳称万斯致电英伟达董事会要求黄仁勋复职，Axios报道"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/khanna-says-huang-told-lawmakers-vance-called-nvidia-s-board-to-push-61de/",
+  "zh": "/zh/2026/12/02/khanna-says-huang-told-lawmakers-vance-called-nvidia-s-board-to-push-61de/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

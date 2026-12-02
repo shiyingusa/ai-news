@@ -1,0 +1,57 @@
+{
+ "event_id": "china-s-tianwan-unit-7-enters-commercial-operation-after-full-power-test-be86",
+ "issue": "2026-12-02",
+ "section": "ev-energy",
+ "published_at": "2026-12-01T14:46:52+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Available",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "World Nuclear News",
+   "url": "https://www.world-nuclear-news.org/articles/seventh-unit-at-tianwan-site-commissioned"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "China National Nuclear Corporation announced that Tianwan Unit 7 in Jiangsu entered commercial operation after a 100-hour full-power test, as reported by World Nuclear News."
+   ],
+   "unconfirmed": [
+    "The reactor's capacity, cost, construction timeline, and expected output are not given, and the test results rest on CNNC's announcement without independent verification."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "中核集团表示，田湾7号机组已完成100小时满功率试运行，并进入商业运行；《世界核新闻》就此作了报道。"
+   ],
+   "unconfirmed": [
+    "满功率试验的具体起止时间、机组装机容量、建设成本与工期，以及商业运行的具体日期，均未出现在现有报道中，也无法通过独立测试核实。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "China's Tianwan Unit 7 enters commercial operation after full-power test",
+  "zh": "田湾核电站7号机组完成满功率试验并投入商运"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/china-s-tianwan-unit-7-enters-commercial-operation-after-full-power-test-be86/",
+  "zh": "/zh/2026/12/02/china-s-tianwan-unit-7-enters-commercial-operation-after-full-power-test-be86/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}
