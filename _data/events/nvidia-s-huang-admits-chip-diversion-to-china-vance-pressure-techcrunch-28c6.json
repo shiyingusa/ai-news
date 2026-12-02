@@ -1,0 +1,57 @@
+{
+ "event_id": "nvidia-s-huang-admits-chip-diversion-to-china-vance-pressure-techcrunch-28c6",
+ "issue": "2026-12-02",
+ "section": "ai-news",
+ "published_at": "2026-12-02T16:55:23+00:00",
+ "updated": null,
+ "status": "reported",
+ "status_step": 2,
+ "planned": false,
+ "status_label": null,
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Jensen Huang appeared for closed-door testimony before the House Foreign Affairs Committee and the House Select Committee on China on Dec. 1, 2026, and lawmakers said he acknowledged that Nvidia chips had reached China (CNBC, TechTimes)."
+   ],
+   "unconfirmed": [
+    "Whether Huang conceded knowing diversion of chips to China, as opposed to chips reaching China through other channels — CBS described the session as evasive, and the committees have not published a transcript. The claim that JD Vance pressured Nvidia's board to reinstate Huang rests on a single account with no corroboration in the reporting reviewed here, and the length and full content of the testimony remain unverified."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 CNBC、CBS 与 TechTimes 报道，英伟达 CEO 黄仁勋于 12 月 1 日在国会山出席众议院外交事务委员会与“中国问题特别委员会”的闭门问询，议员方面称他承认英伟达 AI 芯片经转口流入中国；TechCrunch 报道此次作证持续 12 小时。"
+   ],
+   "unconfirmed": [
+    "黄仁勋作证称 JD·万斯曾施压英伟达董事会让他复职，这一说法目前仅见于 TechCrunch 的报道，其他报道未提及，也无细节说明施压的时间与方式；此外，转口芯片的规模与数量、英伟达公司本身是否被认定负有责任、作证是否宣誓进行，报道均未交代。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Nvidia's Huang admits chip diversion to China, Vance pressure, TechCrunch reports",
+  "zh": "黄仁勋闭门作证被曝承认芯片转运中国，TechCrunch报道"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/nvidia-s-huang-admits-chip-diversion-to-china-vance-pressure-techcrunch-28c6/",
+  "zh": "/zh/2026/12/02/nvidia-s-huang-admits-chip-diversion-to-china-vance-pressure-techcrunch-28c6/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

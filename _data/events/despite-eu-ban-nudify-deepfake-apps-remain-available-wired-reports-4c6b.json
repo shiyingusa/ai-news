@@ -1,0 +1,57 @@
+{
+ "event_id": "despite-eu-ban-nudify-deepfake-apps-remain-available-wired-reports-4c6b",
+ "issue": "2026-12-02",
+ "section": "ai-news",
+ "published_at": "2026-12-02T16:53:30+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Available",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Wired AI",
+   "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "The European Commission states that from 2 December 2026, the EU AI Act's ban on 'nudification' apps applies, covering AI systems that generate or manipulate realistic images, video or audio showing an identifiable person's intimate parts or sexual activity without consent, and also covering child sexual abuse material (European Commission). Wired reported that, despite this prohibition, apps that strip people's clothing using AI remain readily available from within the EU."
+   ],
+   "unconfirmed": [
+    "How many such apps remain accessible, which ones Wired tested, from which app stores or websites, and whether any enforcement action or penalty has yet been taken against an operator — the report's excerpt and the Commission notices do not set out these details, and no independent measurement of availability is provided."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "欧盟委员会表示，依据《人工智能法案》，针对生成非自愿性私密影像的“脱衣”（nudification）AI 系统的禁令自 2026 年 12 月 2 日起适用；Wired 报道称，这类应用在欧盟境内仍可轻易获取。"
+   ],
+   "unconfirmed": [
+    "Wired 的简短摘录未说明它测试了哪些应用、在哪些成员国、以何种方式访问，也未说明欧盟监管机构是否已启动执法或处罚；这些应用的具体运营者身份及独立复核结果均未提供。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Despite EU Ban, 'Nudify' Deepfake Apps Remain Available, Wired Reports",
+  "zh": "欧盟禁令下，AI“脱衣”深度伪造应用仍可获取，《连线》报道"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/despite-eu-ban-nudify-deepfake-apps-remain-available-wired-reports-4c6b/",
+  "zh": "/zh/2026/12/02/despite-eu-ban-nudify-deepfake-apps-remain-available-wired-reports-4c6b/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

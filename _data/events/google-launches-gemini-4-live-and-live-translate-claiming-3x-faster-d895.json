@@ -1,0 +1,72 @@
+{
+ "event_id": "google-launches-gemini-4-live-and-live-translate-claiming-3x-faster-d895",
+ "issue": "2026-12-02",
+ "section": "ai-news",
+ "published_at": "2026-12-02T17:25:01+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "high",
+  "reason": "primary + 3 independent"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "primary",
+   "name": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+  },
+  {
+   "tier": "independent",
+   "name": "The Verge AI",
+   "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+  },
+  {
+   "tier": "independent",
+   "name": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+  },
+  {
+   "tier": "independent",
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "Google announced Gemini 4 Live and Gemini 4 Live Translate, with Gemini 4 Live rolling out in the Gemini app and Antigravity and replacing Gemini 3.8 Live in Google's ecosystem (Google, via Ars Technica and The Verge). Artificial Analysis independently timed Gemini 4 Live's first audio at 0.39 seconds, ranking it #4 on its Speech-to-Speech Index at 83.4 and scoring 79.6% on τ-Voice 2.0 agentic customer-service calls at the High thinking level."
+   ],
+   "unconfirmed": [
+    "Google's \"3x+ faster\" framing rests on its own predecessor baseline, and the \"nearly in half\" cut in initial translation latency for Gemini 4 Live Translate has no independent measurement yet. Proactive video is described as rolling out to developers, with Aira only testing it, and pricing is not stated by Google — one review puts High thinking at roughly five times the old default cost per audio hour."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Google 发布了实时音频模型 Gemini 4 Live 与 Gemini 4 Live Translate，用来取代 Gemini 3.8 Live 和 Gemini 3.5 Live Translate；据 Ars Technica 报道，Gemini 4 Live 正在 Gemini 应用和 Antigravity 中推送，并会进入即将上市的智能眼镜。Artificial Analysis 独立测得首段音频响应时间为 0.39 秒，该模型在语音到语音指数上以 83.4 分排名第四；在“高思考”档位下，它于 τ-Voice 2.0 客服场景得分 79.6%，高于前代的 65.1%，但落后于 Phonic 1.1 的 87.1%。"
+   ],
+   "unconfirmed": [
+    "翻译延迟“近乎减半”没有给出基线数值，也没有独立测量；“快 3 倍以上”出自 Google 自述（其中 0.39 秒有第三方计时支持）。实时视频功能（proactive video）向开发者开放的范围、全面上线时间与定价都未明确，来源仅称 Aira 正在测试。有第三方评测称“高思考”档位的每音频小时成本约为旧默认购的五倍，Google 未予确认。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Google launches Gemini 4 Live and Live Translate, claiming 3x faster responses",
+  "zh": "谷歌发布 Gemini 4 Live：首响 0.39 秒，翻译延迟缩短近半"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/google-launches-gemini-4-live-and-live-translate-claiming-3x-faster-d895/",
+  "zh": "/zh/2026/12/02/google-launches-gemini-4-live-and-live-translate-claiming-3x-faster-d895/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

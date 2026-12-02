@@ -1,0 +1,57 @@
+{
+ "event_id": "nsa-cisa-and-oncd-ai-disclosed-cryptography-findings-pose-no-immediate-497c",
+ "issue": "2026-12-02",
+ "section": "ai-news",
+ "published_at": "2026-12-02T19:00:42+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "techmeme.com",
+   "url": "https://www.techmeme.com/261202/p33#a261202p33"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "NSA, CISA and ONCD publicly stated that AI companies had disclosed discoveries affecting some cryptography in use, and that these do not constitute an immediate and widespread threat, according to The Record."
+   ],
+   "unconfirmed": [
+    "which AI companies reported the findings, which algorithms or products are affected, what the technical mechanism is, and whether any exploitation has occurred — the public account gives none of these details, and the agencies' risk characterization has not been independently tested."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 The Record 报道，NSA、CISA 与 ONCD 周三公开表示，美国 AI 公司披露的发现影响部分在用密码学，且不构成“立即且广泛的威胁”。"
+   ],
+   "unconfirmed": [
+    "受影响的公司、算法或系统清单，发现的技术细节，以及是否有独立验证；报道未提供这些信息，也未说明是否会发布迁移指引。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "NSA, CISA and ONCD: AI-disclosed cryptography findings pose no immediate widespread threat",
+  "zh": "NSA、CISA 与 ONCD：AI 公司披露的密码学发现不构成立即广泛威胁"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/nsa-cisa-and-oncd-ai-disclosed-cryptography-findings-pose-no-immediate-497c/",
+  "zh": "/zh/2026/12/02/nsa-cisa-and-oncd-ai-disclosed-cryptography-findings-pose-no-immediate-497c/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

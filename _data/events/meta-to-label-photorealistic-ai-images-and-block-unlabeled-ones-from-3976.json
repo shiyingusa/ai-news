@@ -1,0 +1,57 @@
+{
+ "event_id": "meta-to-label-photorealistic-ai-images-and-block-unlabeled-ones-from-3976",
+ "issue": "2026-12-02",
+ "section": "ai-news",
+ "published_at": "2026-12-02T16:25:01+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Verge",
+   "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IldlaWhzdjZUS1IiLCJwIjoiL3RlY2gvMTA0ODY5OS9pbnN0YWdyYW0tdW5sYWJlbGVkLWFpLWNvbnRlbnQtcmVjb21tZW5kYXRpb25zLWJsb2NrZWQiLCJleHAiOjE3OTY2NTk5OTEsImlhdCI6MTc5NjIyNzk5Mn0.KAWsPmwD9EM4_rzM52PANdZ47IsPn2E6ylLh-pd_s9g&amp;utm_medium=gift-link"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "The Verge reported both elements of the policy: expanded labeling for AI-generated photorealistic images and exclusion of unlabeled realistic AI content from recommendations."
+   ],
+   "unconfirmed": [
+    "The report gives no effective date, detection method, or platform-by-platform scope, and leaves open whether Meta can reliably identify unlabeled AI fakery."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "《The Verge》报道称，Meta 扩大了 AI 标注要求，把 AI 生成的写实图像纳入其中，并禁止未标注的写实 AI 内容进入推荐。"
+   ],
+   "unconfirmed": [
+    "该政策的生效时间、适用的具体平台与内容类型、判断“写实 AI 内容”的标准，以及 Meta 的检测准确率和实际处置方式（降权还是移除）；这些细节均未公布，也尚无独立测试验证其执行效果。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Meta to label photorealistic AI images and block unlabeled ones from recommendations",
+  "zh": "Meta 扩大 AI 标注范围：未标注的写实 AI 内容将被挡在推荐之外，《The Verge》报道"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/meta-to-label-photorealistic-ai-images-and-block-unlabeled-ones-from-3976/",
+  "zh": "/zh/2026/12/02/meta-to-label-photorealistic-ai-images-and-block-unlabeled-ones-from-3976/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,67 @@
+{
+ "event_id": "nsa-advisory-sets-2027-and-2030-post-quantum-migration-markers-265a",
+ "issue": "2026-12-02",
+ "section": "tech-industry",
+ "published_at": "2026-12-02T19:24:41+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Available",
+ "confidence": {
+  "level": "high",
+  "reason": "2 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "words.filippo.io",
+   "url": "https://words.filippo.io/nsa-advisory/"
+  },
+  {
+   "tier": "independent",
+   "name": "FCW",
+   "url": "https://www.nextgov.com/cybersecurity/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption-national-security-systems/417516/"
+  },
+  {
+   "tier": "community",
+   "name": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50734452"
+  }
+ ],
+ "discovered_via": "Hacker News",
+ "facts": {
+  "en": {
+   "verified": [
+    "The NSA's own press releases state that it is urging operators of national security systems (NSS) to move faster on post-quantum cryptography, warning that adversaries are already collecting encrypted data to decrypt later; the releases tie the timetable to Committee on National Security Systems Policy 15, under which all new commercial NSS must be capable of supporting quantum-resistant algorithms starting in 2027, with legacy systems that cannot support them phased out by 2030."
+   ],
+   "unconfirmed": [
+    "The scope is limited to national security systems, not general commercial or consumer infrastructure; the specific algorithm rules readers are debating (RSA permitted only at 3072-bit and above, 384-bit elliptic curves as the baseline, a 2027 ban on non-quantum-resistant burned-in roots of trust) come from the advisory as read by commenters rather than from an independent check; and the end date is inconsistent across sources, with a vendor summary citing full transition by December 31, 2033 against the 2030 legacy phase-out, so the two should not be treated as the same deadline. Commenters' speculation that undisclosed quantum-computing results prompted the advisory is unsupported."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "美国国家安全局（NSA）公开发布指导意见，敦促国家安全系统（NSS）的联邦机构与供应商加快迁移到抗量子密码，理由是对手已在收集加密数据以备日后解密（Nextgov/FCW 报道，NSA 新闻稿佐证）。NSA 自己的公告称，依据 CNSSP 15 政策，2027 年起所有新的商用 NSS 必须能够支持抗量子算法，无法支持的传统系统须在 2030 年前淘汰；NSA 另在近期公告中要求优先处理固件签名与硬件信任根，因为这类组件采购后难以或无法更新。"
+   ],
+   "unconfirmed": [
+    "NSA 未公开说明此次“加快”背后是否出现了新的量子攻击进展——评论中有人猜测存在未公开的研究结果，但这只是个人推测。各来源对最终时限的说法并不一致：NSA 新闻稿与评论引用的政策原文指向“2030 年底前所有在用设备全面支持抗量子算法”，而行业解读称 CNSA 2.0 的分类别截止时间一直排到 2033 年 12 月 31 日完成全面迁移，两个日期孰为整体过渡终点，公开材料未给出统一答案。此外，该指导只约束国家安全系统，对普通商用系统不具强制力；反对“这不过是重申 2016 年以来建议”的观点也仅来自评论区，未获独立评估。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "NSA advisory sets 2027 and 2030 post-quantum migration markers",
+  "zh": "NSA 敦促加速后量子密码迁移，Filippo 解读现实约束"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/nsa-advisory-sets-2027-and-2030-post-quantum-migration-markers-265a/",
+  "zh": "/zh/2026/12/02/nsa-advisory-sets-2027-and-2030-post-quantum-migration-markers-265a/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

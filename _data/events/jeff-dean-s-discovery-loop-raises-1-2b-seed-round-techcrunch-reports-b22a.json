@@ -1,0 +1,57 @@
+{
+ "event_id": "jeff-dean-s-discovery-loop-raises-1-2b-seed-round-techcrunch-reports-b22a",
+ "issue": "2026-12-02",
+ "section": "ai-news",
+ "published_at": "2026-12-02T21:42:03+00:00",
+ "updated": null,
+ "status": "rumored",
+ "status_step": 1,
+ "planned": false,
+ "status_label": "Rumored",
+ "confidence": {
+  "level": "low",
+  "reason": "rumor"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Discovery Loop said in its own blog post that it closed an oversubscribed $1.2 billion seed round; the company was founded by Jeff Dean, Sanjay Ghemawat, Oriol Vinyals and Quoc Le, and the round was co-led by Radical Ventures and Khosla Ventures, according to securities.io's account of the December 2, 2026 announcement."
+   ],
+   "unconfirmed": [
+    "What products Discovery Loop intends to sell — Dean declined to disclose them — and the assertion that the team built all of its own infrastructure from scratch using agents, which rests on Dean's description alone, with no technical detail or independent verification; the full investor list, valuation and deal terms have also not been disclosed."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Discovery Loop 在公司博客中宣布完成 12 亿美元种子轮，并称本轮获得超额认购；securities.io 报道称，本轮由 Radical Ventures 和 Khosla Ventures 联合领投，officechai 则称联合创始人包括 Jeff Dean、Sanjay Ghemawat、Oriol Vinyals 和 Quoc Le。"
+   ],
+   "unconfirmed": [
+    "TechCrunch 指出，公司未披露具体将销售什么产品；“团队完全用 agent 从零搭建全部基础设施”目前只是创始人的说法，缺少技术细节和独立验证，融资估值与完整投资方名单也未公布。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Jeff Dean's Discovery Loop raises $1.2B seed round, TechCrunch reports",
+  "zh": "Jeff Dean 新创公司 Discovery Loop 据报完成 12 亿美元种子轮"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/jeff-dean-s-discovery-loop-raises-1-2b-seed-round-techcrunch-reports-b22a/",
+  "zh": "/zh/2026/12/02/jeff-dean-s-discovery-loop-raises-1-2b-seed-round-techcrunch-reports-b22a/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

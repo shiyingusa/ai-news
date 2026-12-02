@@ -1,0 +1,62 @@
+{
+ "event_id": "flock-safety-reportedly-plans-28-staff-layoffs-folds-drone-team-into-be55",
+ "issue": "2026-12-02",
+ "section": "tech-industry",
+ "published_at": "2026-12-02T17:50:20+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": true,
+ "status_label": "Planned",
+ "confidence": {
+  "level": "high",
+  "reason": "2 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Axios",
+   "url": "https://www.axios.com/2026/12/02/flock-safety-layoffs"
+  },
+  {
+   "tier": "independent",
+   "name": "Wired",
+   "url": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "Axios's Dan Primack reported that Flock Safety informed employees on Wednesday of a plan to cut about 28% of staff and to consolidate its drone team into its broader tech products team, based on an email the outlet reviewed."
+   ],
+   "unconfirmed": [
+    "The \"350+ employees\" figure is derived from the 28% figure rather than a stated headcount, and the sources do not give a timeline, the roles affected, or any severance terms. Flock has not publicly confirmed the layoffs, and it is unclear whether the drone-team change involves additional cuts."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Axios 报道称，Flock Safety 周三通过内部邮件告知员工，计划裁员约28%、可能影响350多人，并将无人机团队并入更广泛的技术产品团队；这些数字和安排均来自该报道。"
+   ],
+   "unconfirmed": [
+    "截至报道时，公司尚未公开确认裁员总数、具体岗位、时间表和遣散方案，也未说明无人机团队整合后是收缩还是扩张；目前细节仅来自 Axios 的报道。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Flock Safety reportedly plans ~28% staff layoffs, folds drone team into products",
+  "zh": "Flock Safety 拟裁员约28%并整合无人机团队"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/flock-safety-reportedly-plans-28-staff-layoffs-folds-drone-team-into-be55/",
+  "zh": "/zh/2026/12/02/flock-safety-reportedly-plans-28-staff-layoffs-folds-drone-team-into-be55/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

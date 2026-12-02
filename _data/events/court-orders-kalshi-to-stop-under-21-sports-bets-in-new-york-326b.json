@@ -1,0 +1,57 @@
+{
+ "event_id": "court-orders-kalshi-to-stop-under-21-sports-bets-in-new-york-326b",
+ "issue": "2026-12-02",
+ "section": "tech-industry",
+ "published_at": "2026-12-02T20:35:19+00:00",
+ "updated": null,
+ "status": "reported",
+ "status_step": 2,
+ "planned": false,
+ "status_label": null,
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "A New York County judge issued an order (court filing) temporarily enjoining Kalshi from offering sports-related event contracts to users under 21 in New York, in a case brought by the state attorney general; the attorney general's petition alleges Kalshi violated state gambling law by accepting wagers from 18-to-20-year-olds."
+   ],
+   "unconfirmed": [
+    "How Kalshi will enforce the age restriction (for example, whether it will verify ages or block sports contracts for all New York users), how long the temporary order remains in force, what happens to existing positions held by affected users, and the outcome of the state's underlying suit — the article does not say how the court will ultimately rule or whether Kalshi will appeal."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "纽约县法官Melissa Crane签发命令，禁止Kalshi向21岁以下用户提供“体育相关事件合约”；这一禁令源于纽约州总检察长提交的诉状，该诉状指控Kalshi允许18至20岁居民下注、违反州博彩法。以上均有法院文书与州检察长办公室的诉状为据。"
+   ],
+   "unconfirmed": [
+    "Kalshi对裁定内容的回应及是否上诉、平台当前如何执行年龄验证、该临时禁令的持续时长，以及州检察长寻求全面禁止Kalshi在纽约提供体育博彩的诉求最终能否成立，均无独立信息或对方确认。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Court orders Kalshi to stop under-21 sports bets in New York",
+  "zh": "纽约法院临时禁止Kalshi向21岁以下用户提供体育博彩"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/court-orders-kalshi-to-stop-under-21-sports-bets-in-new-york-326b/",
+  "zh": "/zh/2026/12/02/court-orders-kalshi-to-stop-under-21-sports-bets-in-new-york-326b/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

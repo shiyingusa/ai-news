@@ -1,0 +1,57 @@
+{
+ "event_id": "meta-nears-crux-ai-tpu-lease-google-cloud-deals-worth-tens-of-billions-ff5d",
+ "issue": "2026-12-02",
+ "section": "chips-compute",
+ "published_at": "2026-12-02T19:40:01+00:00",
+ "updated": null,
+ "status": "rumored",
+ "status_step": 1,
+ "planned": false,
+ "status_label": "Rumored",
+ "confidence": {
+  "level": "low",
+  "reason": "rumor"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjIzODg0NywiZXhwIjoxNzk2ODQzNjQ3LCJhcnRpY2xlSWQiOiJUUEY5T01LSzNOWTgwMCIsImJjb25uZWN0SWQiOiJEQ0FGMjNFM0YyMkE0Qzk5OTM0RUMyRDEwNkM0ODc0NyJ9.3AhxERVYqP0-QEuZUykWJ5j8SFooDcVzIPKk6kljsUs"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "Bloomberg reported on Dec. 2, citing people familiar with the matter, that Meta is nearing a roughly 375MW TPU lease through Crux AI and a separate Google Cloud capacity deal, each potentially worth tens of billions of dollars."
+   ],
+   "unconfirmed": [
+    "That either agreement will be signed, or its final value, term, chip generation, delivery schedule and price; the account relies on unnamed sources and includes no official confirmation from Meta, Google or Blackstone."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "彭博报道称，Meta 正接近达成两项交易，即向 Blackstone 支持的 Crux AI 租用约 375MW 的谷歌 TPU，并购买谷歌云容量。"
+   ],
+   "unconfirmed": [
+    "交易金额（“各自可能达数百亿美元”）、租期与交付时间表均来自未具名消息人士；交易是否最终签署、Crux AI 的具体架构与持股份额，以及 Meta、谷歌、Blackstone 任何一方的官方确认，目前都没有。报道也未说明所涉 TPU 的具体型号与每兆瓦对应的芯片数量。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Meta nears Crux AI TPU lease, Google Cloud deals worth tens of billions, Bloomberg reports",
+  "zh": "Meta据报接近达成交易，拟从谷歌-Blackstone合资公司Crux AI租用约375MW TPU"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/meta-nears-crux-ai-tpu-lease-google-cloud-deals-worth-tens-of-billions-ff5d/",
+  "zh": "/zh/2026/12/02/meta-nears-crux-ai-tpu-lease-google-cloud-deals-worth-tens-of-billions-ff5d/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

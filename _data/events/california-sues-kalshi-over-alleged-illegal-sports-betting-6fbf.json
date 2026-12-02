@@ -1,0 +1,57 @@
+{
+ "event_id": "california-sues-kalshi-over-alleged-illegal-sports-betting-6fbf",
+ "issue": "2026-12-02",
+ "section": "tech-industry",
+ "published_at": "2026-12-02T21:30:01+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Reuters",
+   "url": "https://www.reuters.com/legal/government/california-sues-kalshi-over-alleged-sports-gambling-2026-12-02/"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "California filed suit on Wednesday alleging that Kalshi violates state penal law by engaging in illegal sports betting and bookmaking, Reuters reported; the Los Angeles Times characterized the filing as alleging an \"illegal sports gambling platform.\" Reuters reported California is the latest and largest US state to sue the prediction-markets platform, following a similar suit by Baltimore against Kalshi, Polymarket and other trading platforms over alleged illegal sports betting."
+   ],
+   "unconfirmed": [
+    "The roughly 3 million California users is Kalshi's own estimate, not an independently verified figure, and no Kalshi response or denial appears in the reporting. The filing's specific court, case number, statutes cited and remedies sought are not detailed in the available coverage, and no ruling on the merits exists — the allegations remain untested."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据路透社报道，加利福尼亚州于周三对 Kalshi 提起诉讼，指控其违反州刑法从事非法体育博彩并做庄（bookmaking），加州因此成为迄今起诉该预测市场平台的最大州份；Kalshi 自行估计其在加州约有 300 万用户。《洛杉矶时报》同日也报道了这起诉讼，称加州指控 Kalshi 运营“非法体育博彩平台”。"
+   ],
+   "unconfirmed": [
+    "该诉讼的实体主张能否成立尚无任何法院裁决，目前仅处于起诉阶段；路透社的报道未包含 Kalshi 的回应或抗辩理由（例如是否主张联邦监管优先），也未说明受理法院、具体求偿金额以及是否申请禁令；Kalshi 作为“受监管交易所和预测市场”的定位，来自其官网的自我描述。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "California sues Kalshi over alleged illegal sports betting",
+  "zh": "加州起诉 Kalshi，指控其非法经营体育博彩"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/california-sues-kalshi-over-alleged-illegal-sports-betting-6fbf/",
+  "zh": "/zh/2026/12/02/california-sues-kalshi-over-alleged-illegal-sports-betting-6fbf/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

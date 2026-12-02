@@ -1,0 +1,62 @@
+{
+ "event_id": "honda-launches-alpha-a-20-000-electric-suv-for-india-and-export-markets-7aa3",
+ "issue": "2026-12-02",
+ "section": "ev-energy",
+ "published_at": "2026-12-02T17:15:35+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "high",
+  "reason": "2 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Electrek",
+   "url": "https://electrek.co/2026/12/02/hondas-new-alpha-suv-20000-ev/"
+  },
+  {
+   "tier": "independent",
+   "name": "InsideEVs",
+   "url": "https://insideevs.com/news/817563/honda-india-alpha-launch-ev/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Honda announced the Alpha as its first fully electric SUV produced in India, priced at roughly $20,000, to be exported and sold globally but not in the US, per the report."
+   ],
+   "unconfirmed": [
+    "The $12,000 figure depends on an unspecified battery-rental subscription whose monthly cost is not given; range, battery capacity, charging speed, production volume, the list of export markets and launch timing all remain unstated, and no independent test or sales data exists yet."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 Electrek 报道，本田已在印度发布 Alpha，并称这是该公司首款在印度生产的纯电动 SUV；该车计划出口至全球市场，但不会在美国销售。"
+   ],
+   "unconfirmed": [
+    "约 2 万美元的起售价、选择电池租赁后低至约 1.2 万美元的价格，以及出口市场的具体名单，均仅来自 Electrek 单篇报道；该报道未披露续航、电池容量等规格，也未说明开售日期与产量计划。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Honda launches Alpha, a ~$20,000 electric SUV for India and export markets — not the US",
+  "zh": "本田在印度投产纯电SUV Alpha，约2万美元起售，不进入美国市场"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/honda-launches-alpha-a-20-000-electric-suv-for-india-and-export-markets-7aa3/",
+  "zh": "/zh/2026/12/02/honda-launches-alpha-a-20-000-electric-suv-for-india-and-export-markets-7aa3/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

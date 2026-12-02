@@ -1,0 +1,57 @@
+{
+ "event_id": "google-plans-17b-georgia-data-center-campus-with-450-jobs-reuters-c5c0",
+ "issue": "2026-12-02",
+ "section": "chips-compute",
+ "published_at": "2026-12-02T21:00:13+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Reuters",
+   "url": "https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "Google stated on Wednesday that it plans to invest $17 billion in a data center campus in Columbia County, Georgia, with about 450 long-term jobs, and that a $17 billion Wyoming project was announced about a month earlier, per Reuters."
+   ],
+   "unconfirmed": [
+    "The construction timeline, the site's power capacity and sourcing, the number of construction jobs, and whether the $17 billion covers the full build-out — all of these rest on Google's announcement alone, with no independent confirmation or regulatory filing cited."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "路透社报道，谷歌周三表示计划投资170亿美元在佐治亚州哥伦比亚县建设数据中心园区，并称将创造约450个长期岗位。"
+   ],
+   "unconfirmed": [
+    "园区何时开工、何时上线、算力规模、供电与冷却安排，以及地方审批是否完成，报道均未说明；170亿美元是计划投资额，不是已发生支出。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Google plans $17B Georgia data center campus with ~450 jobs, Reuters reports",
+  "zh": "谷歌拟在佐治亚州投资170亿美元建数据中心园区"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/google-plans-17b-georgia-data-center-campus-with-450-jobs-reuters-c5c0/",
+  "zh": "/zh/2026/12/02/google-plans-17b-georgia-data-center-campus-with-450-jobs-reuters-c5c0/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

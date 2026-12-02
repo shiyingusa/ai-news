@@ -1,0 +1,57 @@
+{
+ "event_id": "databricks-in-talks-to-raise-2b-3b-at-232b-valuation-bloomberg-reports-654c",
+ "issue": "2026-12-02",
+ "section": "ai-news",
+ "published_at": "2026-12-02T22:45:01+00:00",
+ "updated": null,
+ "status": "rumored",
+ "status_step": 1,
+ "planned": false,
+ "status_label": "Rumored",
+ "confidence": {
+  "level": "low",
+  "reason": "rumor"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/databricks-in-talks-for-232-billion-value-with-new-funding"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "Bloomberg reported on December 2 that Databricks is in talks for a round at a $232B pre-money valuation, and that its prior valuation was $190B in August."
+   ],
+   "unconfirmed": [
+    "the $2B–$3B raise size, TPG leading the round, whether the talks will produce a signed deal, and any final terms — all trace to unnamed sources, with no statement from Databricks or TPG."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "彭博社 12 月 2 日报道称，Databricks 正在洽谈由 TPG 领投的 20 亿至 30 亿美元融资，投前估值 2320 亿美元，并称 8 月的估值为 1900 亿美元。"
+   ],
+   "unconfirmed": [
+    "交易是否达成、最终金额与估值、TPG 之外的其他参投方、融资用途与时间表，均只见于匿名消息源的单一报道，Databricks 与 TPG 未作公开回应或确认。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Databricks in talks to raise $2B–$3B at $232B valuation, Bloomberg reports",
+  "zh": "Databricks 洽谈 20–30 亿美元融资，投前估值 2320 亿美元，彭博社报道"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/databricks-in-talks-to-raise-2b-3b-at-232b-valuation-bloomberg-reports-654c/",
+  "zh": "/zh/2026/12/02/databricks-in-talks-to-raise-2b-3b-at-232b-valuation-bloomberg-reports-654c/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

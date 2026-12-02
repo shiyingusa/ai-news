@@ -1,0 +1,57 @@
+{
+ "event_id": "tesla-expands-austin-robotaxi-zone-56-to-689-square-miles-568a",
+ "issue": "2026-12-02",
+ "section": "robotics-autonomy",
+ "published_at": "2026-12-02T21:51:00+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Not a Tesla App",
+   "url": "https://www.notateslaapp.com/news/5120/tesla-expands-austin-robotaxi-service-area-by-more-than-50"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Not a Tesla App reported, citing the tracking service Robotaxi Tracker, that Tesla's Austin robotaxi geofence grew about 56% in a single update, now including Round Rock and reaching toward Leander and the edge of Georgetown."
+   ],
+   "unconfirmed": [
+    "The exact figures differ between reports — 689 square miles (Not a Tesla App), 690 (Basenor) and 690.1 (Drive Tesla Canada) — as does the area added, 247 or 248 square miles, against a prior total of 442. The reports give no fleet size, trip volume, safety data or regulatory approval for the expanded zone, and do not say whether Tesla itself announced the change or when it took effect."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 Not a Tesla App 报道，第三方追踪工具 Robotaxi Tracker 发现，特斯拉在奥斯汀的 Robotaxi 服务区域此次扩大约 56%，新增约 247 平方英里，总面积达到 689 平方英里；北部新增区域覆盖 Round Rock，并向 Leander 和 Georgetown 边缘延伸。"
+   ],
+   "unconfirmed": [
+    "几家报道给出的数字略有差异：其中两家写总面积 690 和 690.1 平方英里、新增 248 平方英里，而 Not a Tesla App 写的是 689 和 247，原始起点则被一家媒体记为 442 平方英里。特斯拉没有就此次扩张发布自己的公告，车队规模、运营时段、安全数据和是否涉及新的监管批准也都没有披露。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Tesla Expands Austin Robotaxi Zone 56% to 689 Square Miles",
+  "zh": "特斯拉奥斯汀 Robotaxi 服务区扩大 56%，新增 Round Rock 覆盖"
+ },
+ "permalinks": {
+  "en": "/2026/12/02/tesla-expands-austin-robotaxi-zone-56-to-689-square-miles-568a/",
+  "zh": "/zh/2026/12/02/tesla-expands-austin-robotaxi-zone-56-to-689-square-miles-568a/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}
