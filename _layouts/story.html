@@ -39,7 +39,7 @@ layout: default
     {%- endif %}
     <div class="story-grid">
       <div class="story-body prose">
-        {%- unless page.kind == "explainer" %}
+        {%- unless page.kind %}
         <aside class="source-box source-top">
           <h2>{{ T.original_report }}</h2>
           <p><strong>{{ page.source_name | escape }}</strong>{% if src_host and src_host != "" and src_host != page.source_name %} · {{ src_host }}{% endif %}</p>
