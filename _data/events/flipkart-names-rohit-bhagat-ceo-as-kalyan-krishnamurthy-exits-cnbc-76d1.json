@@ -1,0 +1,57 @@
+{
+ "event_id": "flipkart-names-rohit-bhagat-ceo-as-kalyan-krishnamurthy-exits-cnbc-76d1",
+ "issue": "2026-12-03",
+ "section": "tech-industry",
+ "published_at": "2026-12-03T20:55:07+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/walmart-blackrock-india-ecommerce-flipkart.html"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "CNBC reported that Flipkart named Rohit Bhagat, BlackRock's former Asia-Pacific chairman, as its new CEO on Thursday, and CNBC-TV18 reported that he will also serve as executive chairman while Kalyan Krishnamurthy leaves the company. CNBC-TV18 reported that Bhagat is expected to take charge in late February 2027, with chief product and technology officer Balaji Thiagarajan overseeing until then."
+   ],
+   "unconfirmed": [
+    "The reported rift with Walmart over IPO plans and financial priorities rests on unnamed-source reporting, including by the Times of India, rather than a public company explanation; the outlets also differ slightly on Bhagat's start date, with CNBC-TV18 saying late February 2027 and the Financial Express saying February 2027, and Flipkart has not confirmed an IPO timetable."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 CNBC 与 CNBC-TV18 报道，沃尔玛旗下 Flipkart 于 12 月 3 日（周四）任命前贝莱德亚太区主席 Rohit Bhagat 为集团首席执行官兼执行董事长，接替任职超过 11 年的 Kalyan Krishnamurthy；Bhagat 预计于 2027 年 2 月底正式到任，过渡期由现任首席产品与技术官 Balaji Thiagarajan 负责管理。"
+   ],
+   "unconfirmed": [
+    "Krishnamurthy 离职源于与母公司沃尔玛在上市计划与财务优先事项上的分歧，这一说法目前仅见于《印度时报》等报道，沃尔玛与 Flipkart 均未公开确认分歧内容；Flipkart 的 IPO 时间表、估值是否因此调整，以及 Bhagat 到任后的具体战略，报道均未给出。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Flipkart names Rohit Bhagat CEO as Kalyan Krishnamurthy exits, CNBC reports",
+  "zh": "沃尔玛旗下 Flipkart 换帅：前贝莱德亚太主席 Rohit Bhagat 出任 CEO"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/flipkart-names-rohit-bhagat-ceo-as-kalyan-krishnamurthy-exits-cnbc-76d1/",
+  "zh": "/zh/2026/12/03/flipkart-names-rohit-bhagat-ceo-as-kalyan-krishnamurthy-exits-cnbc-76d1/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

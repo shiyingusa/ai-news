@@ -1,0 +1,57 @@
+{
+ "event_id": "tillis-hold-derails-fast-track-for-fcc-nominee-danielle-thumann-bfdb",
+ "issue": "2026-12-03",
+ "section": "tech-industry",
+ "published_at": "2026-12-03T19:17:46+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": true,
+ "status_label": "Planned",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Ars Technica reported that Tillis placed a hold on Thumann's nomination, that Thune is preparing an en bloc package of over 100 nominees, and that the Commerce Committee approved Thumann 15-0 on November 18 with Democrats boycotting."
+   ],
+   "unconfirmed": [
+    "whether the hold will survive until the Senate adjourns, whether Thune will schedule a standalone vote on Thumann, and whether any other Republican will back the Democratic demand to pair her with a Democratic nominee; the report gives no comment from the White House or from Thumann."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Ars Technica报道，蒂利斯对图曼的提名施加了搁置；参议院商务委员会11月18日以15比0通过该提名，民主党人抵制；图恩正在准备一项涵盖100多名特朗普提名人的en bloc打包确认方案。"
+   ],
+   "unconfirmed": [
+    "搁置是否最终阻止图曼获得确认、她能否在会期结束前获得单独表决，以及共和党能否在1月前扩大FCC多数；这些取决于参议院的日程安排，报道未给出具体表决日期。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Tillis hold derails fast-track for FCC nominee Danielle Thumann",
+  "zh": "共和党参议员搁置FCC提名人，打乱快速确认"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/tillis-hold-derails-fast-track-for-fcc-nominee-danielle-thumann-bfdb/",
+  "zh": "/zh/2026/12/03/tillis-hold-derails-fast-track-for-fcc-nominee-danielle-thumann-bfdb/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

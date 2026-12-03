@@ -1,0 +1,67 @@
+{
+ "event_id": "google-releases-medgemma-2-an-open-health-ai-model-in-26b-and-e4b-30b1",
+ "issue": "2026-12-03",
+ "section": "ai-news",
+ "published_at": "2026-12-03T18:45:01+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "high",
+  "reason": "primary + 2 independent"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "primary",
+   "name": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+  },
+  {
+   "tier": "independent",
+   "name": "Google Research",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+  },
+  {
+   "tier": "independent",
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "Google released MedGemma 2, built on Gemma 4 with native medical tool calling and grounding, in 26B MoE and E4B sizes, and says developers can use it to build clinical tools for querying patient histories."
+   ],
+   "unconfirmed": [
+    "The Decoder's claims that E4B runs entirely offline on phones and that the 26B model activates 4B parameters per query are single-outlet reports; its statement that neither model matches Claude Opus 5 or GPT-5.6 Sol is not supported in the available reporting by published benchmark numbers. Licensing, download availability, hardware requirements, and clinical validation are not specified."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Google 官方博客宣布发布 MedGemma 2，基于 Gemma 4，具备原生医疗工具调用与接地能力，提供 26B MoE 和 E4B 两种规格，面向开发者构建临床查询类工具。"
+   ],
+   "unconfirmed": [
+    "The Decoder 称两款模型在基准测试上落后于 Claude Opus 5 和 GPT-5.6 Sol，但未给出具体基准名称与分数；模型权重下载地址、许可证条款、是否收费及向公众开放的时间表，现有报道均未说明；E4B 在手机上完全离线运行的效果也尚无独立测试。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Google releases MedGemma 2, an open health AI model in 26B and E4B",
+  "zh": "Google 发布 MedGemma 2 开源医疗模型，含 26B MoE 与 E4B 两种规格"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/google-releases-medgemma-2-an-open-health-ai-model-in-26b-and-e4b-30b1/",
+  "zh": "/zh/2026/12/03/google-releases-medgemma-2-an-open-health-ai-model-in-26b-and-e4b-30b1/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

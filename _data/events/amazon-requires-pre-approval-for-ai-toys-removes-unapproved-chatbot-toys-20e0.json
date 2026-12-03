@@ -1,0 +1,62 @@
+{
+ "event_id": "amazon-requires-pre-approval-for-ai-toys-removes-unapproved-chatbot-toys-20e0",
+ "issue": "2026-12-03",
+ "section": "ai-news",
+ "published_at": "2026-12-03T16:24:27+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Available",
+ "confidence": {
+  "level": "high",
+  "reason": "2 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Verge AI",
+   "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+  },
+  {
+   "tier": "independent",
+   "name": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Amazon's Seller Central guidance states the pre-approval requirement and the specific conditions sellers must document, as cited by Ars Technica; US PIRG Education Fund reports the removal of unapproved children's chatbot toys is well underway."
+   ],
+   "unconfirmed": [
+    "Amazon has not publicly said how many listings it has removed or approved, or when the review process will finish; the findings behind the crackdown come from outside researchers' tests rather than an Amazon audit, and the source does not name the affected toys or sellers."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "亚马逊卖家中心“儿童玩具”帮助页面已载明上述预审批要求及其具体条件，包括隐私合规，以及内容过滤、家长控制和数据删除功能；The Verge与Ars Technica均引用了该页面原文。US PIRG教育基金公开表示，亚马逊正在移除未获批准的儿童聊天玩具。"
+   ],
+   "unconfirmed": [
+    "下架的实际范围与数量。“大部分”“接近完成”仅为US PIRG的单方说法，亚马逊未公布被移除产品的清单或数量，也未公开审批所需的具体测试标准与审核时长；至于玩具输出不当内容的具体案例，细节仍来自研究机构的测试报告。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Amazon requires pre-approval for AI toys, removes unapproved chatbot toys",
+  "zh": "亚马逊要求AI儿童玩具上架前预审批，并下架未获批聊天玩具"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/amazon-requires-pre-approval-for-ai-toys-removes-unapproved-chatbot-toys-20e0/",
+  "zh": "/zh/2026/12/03/amazon-requires-pre-approval-for-ai-toys-removes-unapproved-chatbot-toys-20e0/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

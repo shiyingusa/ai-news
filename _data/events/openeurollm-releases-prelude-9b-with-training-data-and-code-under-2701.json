@@ -1,0 +1,62 @@
+{
+ "event_id": "openeurollm-releases-prelude-9b-with-training-data-and-code-under-2701",
+ "issue": "2026-12-03",
+ "section": "ai-news",
+ "published_at": "2026-12-03T17:32:51+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "openeurollm.eu",
+   "url": "https://openeurollm.eu/blog/prelude-announcement"
+  },
+  {
+   "tier": "community",
+   "name": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50749376"
+  }
+ ],
+ "discovered_via": "Hacker News",
+ "facts": {
+  "en": {
+   "verified": [
+    "OpenEuroLLM's announcement states that the Prelude 9B base model, its pre-anneal, post-anneal and intermediate checkpoints, training data, training code and configuration, W&B logs and evaluation results are released under Apache 2.0."
+   ],
+   "unconfirmed": [
+    "independent benchmark performance, the release date for the instruct model, and whether the 32B model mentioned by commenters will follow the same open terms; no third-party licence or data-provenance audit is cited."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 OpenEuroLLM 的发布说明，Prelude 9B 以 Apache 2.0 许可发布，包含基础模型、退火前后与中间检查点、训练数据与配置、训练代码、W&B 训练日志及评测结果。"
+   ],
+   "unconfirmed": [
+    "模型的基准表现尚无独立第三方评测，评论者亦称尚未上手测试；指令微调版本仍在制作中；32B 模型目前只有公开的训练进度页面，没有公布发布时间或规格。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "OpenEuroLLM releases Prelude 9B with training data and code under Apache 2.0",
+  "zh": "OpenEuroLLM 发布 Prelude 9B：训练数据、代码与检查点全部开源"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/openeurollm-releases-prelude-9b-with-training-data-and-code-under-2701/",
+  "zh": "/zh/2026/12/03/openeurollm-releases-prelude-9b-with-training-data-and-code-under-2701/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

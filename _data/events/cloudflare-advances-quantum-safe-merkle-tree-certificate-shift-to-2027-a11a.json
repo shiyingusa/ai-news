@@ -1,0 +1,57 @@
+{
+ "event_id": "cloudflare-advances-quantum-safe-merkle-tree-certificate-shift-to-2027-a11a",
+ "issue": "2026-12-03",
+ "section": "tech-industry",
+ "published_at": "2026-12-03T19:19:11+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": true,
+ "status_label": "Planned",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Cloudflare's own blog post announces \"Project Quantum Leap\" with the stated goal of being fully post-quantum in 2027, including standardizing Merkle Tree Certificates (MTCs); Tom's Hardware reports the company pulled its certificate-exchange migration forward from roughly 2029, citing AI-accelerated security developments and NSA guidance, and that 73% of human-initiated browser connections already use post-quantum key exchange for data transmission (a Cloudflare figure)."
+   ],
+   "unconfirmed": [
+    "Cloudflare's claim that MTC handshakes will be \"as fast as, or faster than\" existing protocols rests on the company's word with no published independent benchmark; the report gives no specific 2027 date, no pricing or customer-availability details, and no plan for the remaining 27% of clients or for origin servers (only 18% of which support PQC, per a third-party statistic the article cites). Google's separate Chrome testing of Merkle Tree Certificates is reported by The Hacker News, not by Cloudflare, and the two companies' timelines should not be conflated."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Cloudflare 官方博客将“Project Quantum Leap”的目标定为 2027 年实现完全后量子化，并称 Merkle Tree Certificates（MTC）是该转型的关键标准之一；Tom's Hardware 报道称，Cloudflare 已把证书交换环节的 PQC 迁移从原定约 2029 年提前到 2027 年，此前数据传输已默认启用 PQC，且 73% 由人类发起的浏览器连接已使用 PQC。"
+   ],
+   "unconfirmed": [
+    "MTC 能让完整 PQC 连接“与现有协议一样快甚至更快”，这一说法仅出自 Cloudflare 自己的测试，尚无独立复测结果；2027 年这一时间点的具体月份、覆盖哪些客户与地区以及回退（fallback）方案均未公布；文中“仅 18% 源站支持 PQC”来自第三方统计站点 technologychecker.io，未获独立核实；“AI 加速破解”这一背景所指的 Anthropic 论文，最终并未攻破 RSA；The Hacker News 报道 Google 也在 Chrome 中测试 MTC，说明该标准仍处于多方试验阶段，互操作性尚未验证。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Cloudflare advances quantum-safe Merkle Tree Certificate shift to 2027",
+  "zh": "Cloudflare 后量子 TLS 证书迁移提前至 2027 年"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/cloudflare-advances-quantum-safe-merkle-tree-certificate-shift-to-2027-a11a/",
+  "zh": "/zh/2026/12/03/cloudflare-advances-quantum-safe-merkle-tree-certificate-shift-to-2027-a11a/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

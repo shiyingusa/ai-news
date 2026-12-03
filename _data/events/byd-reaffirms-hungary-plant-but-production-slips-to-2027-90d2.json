@@ -1,0 +1,57 @@
+{
+ "event_id": "byd-reaffirms-hungary-plant-but-production-slips-to-2027-90d2",
+ "issue": "2026-12-03",
+ "section": "ev-energy",
+ "published_at": "2026-12-03T18:31:39+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": true,
+ "status_label": "Planned",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Electrek",
+   "url": "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Hungarian Prime Minister Péter Magyar said after meeting BYD chairman Wang Chuanfu in Budapest on Wednesday that BYD's Szeged plant will begin production in 2027, with planned annual capacity of 300,000 vehicles; Electrek and CnEVPost both reported the 2027 date and BYD's reaffirmed commitment to the site."
+   ],
+   "unconfirmed": [
+    "that BYD itself has put 2027 on record — the timeline came from Magyar's account of the meeting, not a BYD statement or filing — nor any specific month in 2027, the plant's actual production ramp, or the earlier end-2025 and fourth-quarter 2026 targets, which rest on Electrek's reporting."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "匈牙利总理欧尔班·马扎尔（Péter Magyar）在布达佩斯与比亚迪董事长王传福会面后表示，位于塞格德的比亚迪工厂将于 2027 年开始生产，规划年产能 30 万辆；比亚迪方面重申对该工厂的承诺。上述会面与 2027 年时间表由 Electrek 与 CnEVPost 分别报道，两家均将时间表归于马扎尔本人在会后的说法。"
+   ],
+   "unconfirmed": [
+    "比亚迪自己尚未发布正式公告确认“2027 年”这一具体时间点，也未说明 2027 年内何时投产、初期产能爬坡节奏如何；此前“2025 年底”以及今年 10 月仍在提的“2026 年第四季度”目标是否已被公司正式放弃，同样没有比亚迪的书面说明。另有一家媒体（CarNewsChina）在标题中称该厂“即将投产”却未给出日期，与 2027 年的说法存在表述差异。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "BYD reaffirms Hungary plant but production slips to 2027",
+  "zh": "比亚迪重申匈牙利塞格德工厂，投产推迟至2027年"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/byd-reaffirms-hungary-plant-but-production-slips-to-2027-90d2/",
+  "zh": "/zh/2026/12/03/byd-reaffirms-hungary-plant-but-production-slips-to-2027-90d2/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

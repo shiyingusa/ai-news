@@ -1,0 +1,62 @@
+{
+ "event_id": "cognition-raises-3b-at-78b-valuation-as-run-rate-hits-1-4b-a022",
+ "issue": "2026-12-03",
+ "section": "ai-news",
+ "published_at": "2026-12-03T19:00:49+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "high",
+  "reason": "2 independent"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round"
+  },
+  {
+   "tier": "independent",
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "Bloomberg reported the raise of more than $3 billion at a $78 billion valuation, and the earlier marks of $26 billion in May and $48 billion in September."
+   ],
+   "unconfirmed": [
+    "the $1.4 billion run rate and the $900 million September figure are Cognition's own reported numbers, not audited or independently measured results, and the report does not disclose the round's investors, its structure, or how much of the revenue comes from which customers."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "彭博社报道 Cognition 完成了超过 30 亿美元融资，估值 780 亿美元，并援引公司说法称估值此前在 5 月和 9 月分别为 260 亿和 480 亿美元。"
+   ],
+   "unconfirmed": [
+    "14 亿美元以上的年化收入运行率完全出自公司自述，未经审计或独立核实；本轮投资方、融资条款、收入的具体构成（订阅、用量或项目制）以及客户留存情况，报道均未提供。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Cognition raises $3B+ at $78B valuation as run rate hits $1.4B",
+  "zh": "Cognition 以 780 亿美元估值融资超 30 亿美元，年化收入超 14 亿美元"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/cognition-raises-3b-at-78b-valuation-as-run-rate-hits-1-4b-a022/",
+  "zh": "/zh/2026/12/03/cognition-raises-3b-at-78b-valuation-as-run-rate-hits-1-4b-a022/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

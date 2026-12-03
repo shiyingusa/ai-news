@@ -1,0 +1,57 @@
+{
+ "event_id": "banks-sent-applicants-social-security-numbers-to-reddit-and-x-abda",
+ "issue": "2026-12-03",
+ "section": "tech-industry",
+ "published_at": "2026-12-03T22:10:01+00:00",
+ "updated": null,
+ "status": "demonstrated",
+ "status_step": 5,
+ "planned": false,
+ "status_label": "Demonstrated",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "TechCrunch reported that researchers found bank account applicants' Social Security numbers and other personal information were being transmitted to tech and advertising companies including Reddit and X, and that at least one bank removed the data-collecting code after the findings were raised. The SSA describes the Social Security number as a nine-digit identifier routinely used to open bank accounts, which is what makes its exposure in ad-tech pipelines sensitive."
+   ],
+   "unconfirmed": [
+    "Which banks beyond the one that removed the code were involved, how many applicants' data was affected, which other advertising companies received it, and whether Reddit, X or the banks retained or used the data — the account rests on researchers' findings as reported by TechCrunch, with no on-record bank or platform statement, regulatory filing, or independent confirmation in the record."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 TechCrunch 报道，研究人员发现，银行开户申请人的社会安全号码（SSN，美国用于税务、就业和开户等的九位个人识别号）及个人信息被数据采集代码传输给包括 Reddit 和 X 在内的科技与广告公司；至少一家银行在得知后移除了这段代码。"
+   ],
+   "unconfirmed": [
+    "报道未点名是哪家银行、涉及多少申请人、是否有其他银行存在同样的代码，也没有说明 Reddit 和 X 是否知情接收这些数据；事件发生时间、监管机构是否介入，以及银行和广告平台方面的回应，均未获独立信源证实。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Banks Sent Applicants' Social Security Numbers to Reddit and X, TechCrunch Reports",
+  "zh": "美国银行被指将社保号共享给 Reddit 和 X 等广告平台"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/banks-sent-applicants-social-security-numbers-to-reddit-and-x-abda/",
+  "zh": "/zh/2026/12/03/banks-sent-applicants-social-security-numbers-to-reddit-and-x-abda/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

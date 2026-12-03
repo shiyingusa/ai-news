@@ -1,0 +1,57 @@
+{
+ "event_id": "google-s-pillowfort-builds-2d-and-3d-games-with-gemini-4-fedd",
+ "issue": "2026-12-03",
+ "section": "ai-news",
+ "published_at": "2026-12-03T18:00:00+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Verge",
+   "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Google announced Pillowfort, an experimental Google Labs game-creation tool powered by the Gemini 4 model family, for building, iterating on, and publishing 2D and 3D games; Google Labs says users sign in with a personal Google Account and can brainstorm, build, visually edit, play, and share games using everyday language and drawing tools, and Google says Ustwo and Plai have used it."
+   ],
+   "unconfirmed": [
+    "the report does not specify pricing, regional limits, the exact Gemini 4 variant, or whether publishing is open to everyone, and it provides no independent test of output quality; Google's model page separately says Gemini 4 Argon is available to AI Pro and Ultra subscribers, but that does not establish Pillowfort's model variant or access terms."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Google 通过官方博客和 Google Labs 页面宣布了实验性游戏创作工具 Pillowfort，称其由 Gemini 4 模型系列驱动；用户用个人 Google 账号登录 labs.google.com/pillowfort，即可用日常语言和简单绘图工具构思、搭建、可视化编辑、试玩并分享 2D 和 3D 游戏（Google Labs 官方页面及介绍视频）。"
+   ],
+   "unconfirmed": [
+    "Google 只表示 Ustwo、Plai 等工作室“已经用 Pillowfort 做过游戏”，但没有给出这些游戏的名称、上线状态或试玩入口；报道摘录在此处被截断，因此完整功能清单、是否免费、是否对所有地区开放，以及所生成游戏的实际质量，均无独立测试佐证；底层 Gemini 4 的订阅门槛与 Pillowfort 的开放范围之间是什么关系，官方也没有说明。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Google's Pillowfort builds 2D and 3D games with Gemini 4",
+  "zh": "谷歌推出实验性 AI 游戏创作工具 Pillowfort"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/google-s-pillowfort-builds-2d-and-3d-games-with-gemini-4-fedd/",
+  "zh": "/zh/2026/12/03/google-s-pillowfort-builds-2d-and-3d-games-with-gemini-4-fedd/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}
