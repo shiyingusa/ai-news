@@ -1,0 +1,57 @@
+{
+ "event_id": "allenai-introduces-molmoweb-2-an-open-visual-web-agent-built-with-622a",
+ "issue": "2026-12-03",
+ "section": "ai-news",
+ "published_at": "2026-12-02T15:59:23+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "primary + 0 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "primary",
+   "name": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Ai2's own blog post confirms MolmoWeb 2 is a family of open visual web agents trained with reinforcement learning, released with model weights, training data and code; secondary coverage reports three model sizes under an Apache 2.0 license, with the 4B model's bf16 weights taking 9.1 GB and running on a single 16–24 GB GPU."
+   ],
+   "unconfirmed": [
+    "All benchmark figures — 89.1% task success on WebVoyager for the 4B model (0.2 points behind Fara1.5-27B at 89.3%) and 66.8% on Online-Mind2Web for the 9B — come from Ai2's own comparison table and have not been independently reproduced; the report also leaves the 12B-class model's scores, release terms for hosted access, and real-world reliability outside benchmarks unaddressed."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Ai2 于 2026 年 12 月 2 日发布了 MolmoWeb 2，这是一组用强化学习训练的开放式视觉网页智能体，并公开了模型权重、训练数据和代码（allenai.org 博客、Hugging Face 博客）。据 4B 模型卡，MolmoWeb2-4B 的 bf16 权重为 9.1 GB，可在单张 16–24 GB 显存的 GPU 上运行；其许可证为 Apache 2.0（Openlux、TheHype 的报道）。"
+   ],
+   "unconfirmed": [
+    "所有跑分都是 Ai2 自行公布的表格数据，尚无第三方独立复测——WebVoyager 上 4B 为 89.1%，落后于 27B 参数的 Fara1.5-27B 的 89.3%；9B 模型在 Online-Mind2Web 上为 66.8%，但两个数字分属不同基准，不能直接比较。另外两款模型的完整基准、公开发布时间表，以及这些成绩能否在真实网站任务中复现，现有信源都未给出说明。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "AllenAI introduces MolmoWeb 2, an open visual web agent built with reinforcement learning",
+  "zh": "AllenAI 发布 MolmoWeb 2：以强化学习推进开放视觉网页智能体"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/allenai-introduces-molmoweb-2-an-open-visual-web-agent-built-with-622a/",
+  "zh": "/zh/2026/12/03/allenai-introduces-molmoweb-2-an-open-visual-web-agent-built-with-622a/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

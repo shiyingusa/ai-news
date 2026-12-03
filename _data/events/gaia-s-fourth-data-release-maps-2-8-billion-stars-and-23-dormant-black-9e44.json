@@ -1,0 +1,57 @@
+{
+ "event_id": "gaia-s-fourth-data-release-maps-2-8-billion-stars-and-23-dormant-black-9e44",
+ "issue": "2026-12-03",
+ "section": "space",
+ "published_at": "2026-12-02T16:14:31+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Available",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Space.com",
+   "url": "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "ESA's own announcement, quoted by Space.com, confirms the 2.8-billion-star catalog, the 66-month observation window from July 25, 2014 to Jan. 20, 2020, the 1.5 trillion observations and 400 terabytes of data, and the spacecraft's retirement on March 27, 2025."
+   ],
+   "unconfirmed": [
+    "the hundreds of exoplanets described as \"practically confirmed\" are not yet fully confirmed, and the 23 dormant black holes are inferred from the wobble of companion stars, so their masses and distances still depend on follow-up measurements; the report gives no date or scope for the release containing the remaining five years of Gaia data."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "ESA及其盖亚项目团队确认，DR4包含约28亿颗恒星、1.5万亿次观测、约400TB数据，观测期为2014年7月25日至2020年1月20日共66个月；盖亚于2025年3月27日退役，尚余约五年观测数据未发布。"
+   ],
+   "unconfirmed": [
+    "报道中“数千颗系外行星候选体、其中数百颗基本确认”的说法，仍依赖后续独立观测确认；DR4新发现的23个休眠黑洞，以及“迄今距地球最近的黑洞”“首个黑洞—白矮星双星”这类归类，均出自ESA团队的测量与判定，尚待其他观测手段交叉验证。报道也未说明数据公开下载的具体条件与下一版数据发布的时间表。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Gaia's fourth data release maps 2.8 billion stars and 23 dormant black holes",
+  "zh": "ESA盖亚DR4发布：28亿颗恒星、1.5万亿次观测的银河系地图"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/gaia-s-fourth-data-release-maps-2-8-billion-stars-and-23-dormant-black-9e44/",
+  "zh": "/zh/2026/12/03/gaia-s-fourth-data-release-maps-2-8-billion-stars-and-23-dormant-black-9e44/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

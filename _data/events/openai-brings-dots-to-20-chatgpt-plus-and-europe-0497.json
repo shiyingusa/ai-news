@@ -1,0 +1,62 @@
+{
+ "event_id": "openai-brings-dots-to-20-chatgpt-plus-and-europe-0497",
+ "issue": "2026-12-03",
+ "section": "ai-news",
+ "published_at": "2026-12-02T14:30:00+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Available",
+ "confidence": {
+  "level": "high",
+  "reason": "2 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "The Verge AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+  },
+  {
+   "tier": "independent",
+   "name": "The Decoder",
+   "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "OpenAI’s announcement, as reported by The Verge, says Dots are available on ChatGPT Plus at $20 a month from today; it also covers expansion to the European Economic Area, the UK, and Switzerland, plus a ChatGPT mobile redesign, and Dots previously launched in September on Pro ($100+) and Business Premium and Enterprise."
+   ],
+   "unconfirmed": [
+    "Independent tests of Dots on Plus, whether the Plus version matches Pro capabilities, and full feature parity in the new European markets; The Decoder reports ChatGPT Wallet remains US-only, while The Verge’s report does not detail feature differences."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 OpenAI 官方公告（经 The Verge 报道），Dots 自报道当天起向 ChatGPT Plus 用户开放，Plus 定价为每月 20 美元；Dots 同时进入欧洲经济区、英国和瑞士，ChatGPT 移动应用推出新的界面以方便访问 Dots。"
+   ],
+   "unconfirmed": [
+    "Dots 在 Plus 档位上的实际任务完成质量与稳定性没有独立评测；公告未说明各地区的具体上线节奏是否一致，也未说明现有 Pro 与 Business 用户的权益是否变化；ChatGPT Wallet 仅限美国的说法来自 The Decoder 单篇报道。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "OpenAI brings Dots to $20 ChatGPT Plus and Europe",
+  "zh": "OpenAI 将 Dots 智能体下放至每月 20 美元的 ChatGPT Plus"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/openai-brings-dots-to-20-chatgpt-plus-and-europe-0497/",
+  "zh": "/zh/2026/12/03/openai-brings-dots-to-20-chatgpt-plus-and-europe-0497/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

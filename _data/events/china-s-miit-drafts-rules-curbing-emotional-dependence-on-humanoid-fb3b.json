@@ -1,0 +1,57 @@
+{
+ "event_id": "china-s-miit-drafts-rules-curbing-emotional-dependence-on-humanoid-fb3b",
+ "issue": "2026-12-03",
+ "section": "robotics-autonomy",
+ "published_at": "2026-12-03T11:05:59+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Financial Times",
+   "url": "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "The Financial Times reported that China's Ministry of Industry and Information Technology (MIIT) has released draft rules aimed at limiting \"excessive emotional companionship\" with humanoid robots and requiring consent for \"intimate\" physical interaction; Techmeme's summary restates that same FT report."
+   ],
+   "unconfirmed": [
+    "The draft's precise wording, scope, penalties, comment period and timeline rest on the FT account alone — the MIIT document itself was not reviewed, and no effective date or enforcement mechanism has been independently confirmed."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "《金融时报》报道称，中国工业和信息化部发布了针对人形机器人的规则草案，拟限制“过度情感陪伴”，并要求“亲密”身体互动须获得同意。"
+   ],
+   "unconfirmed": [
+    "草案的具体条文、对“过度情感陪伴”和“亲密”互动的定义、同意机制、处罚措施、生效时间及公众征求意见安排均未披露；目前仅见《金融时报》的报道，尚无工信部原文或独立信源予以确认。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "China's MIIT drafts rules curbing emotional dependence on humanoid robots, FT reports",
+  "zh": "中国工信部发布人形机器人规则草案，拟限制“过度情感陪伴”"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/china-s-miit-drafts-rules-curbing-emotional-dependence-on-humanoid-fb3b/",
+  "zh": "/zh/2026/12/03/china-s-miit-drafts-rules-curbing-emotional-dependence-on-humanoid-fb3b/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

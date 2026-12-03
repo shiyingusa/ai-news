@@ -1,0 +1,62 @@
+{
+ "event_id": "airwars-maps-how-ai-kill-chains-fail-and-harm-civilians-e095",
+ "issue": "2026-12-03",
+ "section": "ai-news",
+ "published_at": "2026-12-03T08:18:38+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "ai-killchain.airwars.org",
+   "url": "https://ai-killchain.airwars.org/"
+  },
+  {
+   "tier": "community",
+   "name": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50742477"
+  }
+ ],
+ "discovered_via": "Hacker News",
+ "facts": {
+  "en": {
+   "verified": [
+    "Airwars has published an investigation titled \"Anatomy of an AI Kill Chain\" at ai-killchain.airwars.org, described as an examination of how AI-enabled kill chains can fail and cause civilian harm."
+   ],
+   "unconfirmed": [
+    "which conflicts, militaries or specific incidents the investigation covers, whether its scenarios are documented cases or constructed illustrations, any casualty figures, and the methodology behind its conclusions — none of these details were available in the material reviewed, so readers should check the site directly."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Airwars 网站上存在《Anatomy of an AI Kill Chain》专题页面，Hacker News 上有围绕该页面的讨论。"
+   ],
+   "unconfirmed": [
+    "该页面具体分析了哪些案例、地点、伤亡数字和涉事系统，以及其结论是否经过独立核实，目前均无法确认。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Airwars maps how AI kill chains fail and harm civilians",
+  "zh": "Airwars 剖析 AI 打击链的失败与平民伤害"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/airwars-maps-how-ai-kill-chains-fail-and-harm-civilians-e095/",
+  "zh": "/zh/2026/12/03/airwars-maps-how-ai-kill-chains-fail-and-harm-civilians-e095/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,57 @@
+{
+ "event_id": "pentagon-confirms-chinese-space-based-weapon-test-in-low-earth-orbit-17c9",
+ "issue": "2026-12-03",
+ "section": "space",
+ "published_at": "2026-12-03T00:54:35+00:00",
+ "updated": null,
+ "status": "demonstrated",
+ "status_step": 5,
+ "planned": false,
+ "status_label": "Demonstrated",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Ars Technica",
+   "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "A Pentagon official told reporters the US military is aware of the test, calling space a \"warfighting domain\" and saying China is developing capabilities that threaten US national security interests, as reported by Ars Technica; Reuters reported the test took place in late October in low-Earth orbit."
+   ],
+   "unconfirmed": [
+    "That the device is a kinetic weapon, what it targeted, and whether it struck anything — these details rest on four unnamed people cited by Reuters, and the Pentagon declined to confirm or describe them. No independent measurement, imagery, or Chinese government statement appears in the reporting."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "一名美国国防部官员公开表示美军“知悉”此次试验，并称其表明太空被当作作战域、中国正在发展威胁美国安全利益的武器能力——这是美方官员的说法，五角大楼未提供任何技术细节。"
+   ],
+   "unconfirmed": [
+    "试验为动能武器、发生于 10 月下旬、位于低地球轨道等关键情节，仅来自路透社援引的四名匿名知情人士；试验是否命中目标、武器是否已具备实战能力、有无产生轨道碎片，以及中方是否回应，报道均未交代。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Pentagon confirms Chinese space-based weapon test in low-Earth orbit",
+  "zh": "五角大楼证实中国在低地球轨道测试天基武器"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/pentagon-confirms-chinese-space-based-weapon-test-in-low-earth-orbit-17c9/",
+  "zh": "/zh/2026/12/03/pentagon-confirms-chinese-space-based-weapon-test-in-low-earth-orbit-17c9/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

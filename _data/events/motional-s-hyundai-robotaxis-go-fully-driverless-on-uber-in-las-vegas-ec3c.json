@@ -1,0 +1,67 @@
+{
+ "event_id": "motional-s-hyundai-robotaxis-go-fully-driverless-on-uber-in-las-vegas-ec3c",
+ "issue": "2026-12-03",
+ "section": "ev-energy",
+ "published_at": "2026-12-02T13:00:00+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "high",
+  "reason": "3 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "InsideEVs",
+   "url": "https://insideevs.com/news/817492/hyundai-motional-driverless-taxi-las-vegas-rides/"
+  },
+  {
+   "tier": "independent",
+   "name": "Ars Technica",
+   "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/"
+  },
+  {
+   "tier": "independent",
+   "name": "Electrek",
+   "url": "https://electrek.co/2026/12/02/motional-driverless-robotaxi-uber-las-vegas/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Motional and Uber say Motional's Hyundai Ioniq 5 robotaxis are now operating without a safety driver on Uber's Las Vegas platform, starting December 2, 2026; riders requesting UberX, Comfort, Uber Electric or Comfort Electric may be matched with one at no extra charge and can decline the robotaxi in favor of a human-driven car, Electrek and TechCrunch reported. Motional had been running a pilot with Uber in Las Vegas earlier in 2026, according to a March 15 Chosun report."
+   ],
+   "unconfirmed": [
+    "the size of the driverless fleet, its operating hours and geographic limits, the specific Nevada regulatory approvals involved, and any safety or incident record — none of which the reports detail, and none of which has been independently tested by a third party."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 Electrek 和 TechCrunch 12 月 2 日报道，Motional 已在拉斯维加斯的 Uber 平台上移除现代 Ioniq 5 机器人出租车内的安全员，乘客呼叫 UberX、Comfort、Uber Electric 或 Comfort Electric 时可能被匹配到无人驾驶车辆，且无需额外付费，也可选择改乘有人驾驶车辆；Uber 首席运营官 Andrew Macdonald 称其为“完全无人驾驶”服务。"
+   ],
+   "unconfirmed": [
+    "上述报道未披露车队规模、运营时段和具体地理覆盖范围，也未说明内华达州监管机构是否已正式批准无安全员商业运营，亦无安全记录或独立测试数据。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Motional's Hyundai robotaxis go fully driverless on Uber in Las Vegas",
+  "zh": "现代旗下 Motional 经 Uber 在拉斯维加斯上线全无人驾驶 robotaxi"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/motional-s-hyundai-robotaxis-go-fully-driverless-on-uber-in-las-vegas-ec3c/",
+  "zh": "/zh/2026/12/03/motional-s-hyundai-robotaxis-go-fully-driverless-on-uber-in-las-vegas-ec3c/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

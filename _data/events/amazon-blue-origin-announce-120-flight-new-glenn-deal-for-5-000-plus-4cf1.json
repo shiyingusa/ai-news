@@ -1,0 +1,57 @@
+{
+ "event_id": "amazon-blue-origin-announce-120-flight-new-glenn-deal-for-5-000-plus-4cf1",
+ "issue": "2026-12-03",
+ "section": "space",
+ "published_at": "2026-12-03T10:31:08+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Ars Technica",
+   "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Amazon and Blue Origin announced a 120-flight New Glenn deal for more than 5,000 second-generation Amazon Leo satellites starting in 2029, with 50 flights on the current 7x2 and 70 on the larger 9x4, Ars Technica reported; Ars also reported that federal regulators approved the second-generation constellation earlier this year."
+   ],
+   "unconfirmed": [
+    "The report disclosed no contract value or per-flight price, leaving its \"largest launch contract in history\" framing without published figures, and the 70 flights on New Glenn 9x4 depend on a variant that has not yet flown."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 Ars Technica 报道，亚马逊与蓝色起源周四宣布一项 120 次 New Glenn 发射协议，用于部署 5000 多颗第二代 Amazon Leo 宽带卫星，计划 2029 年开始执行；其中 50 次使用现役 New Glenn 7x2，70 次使用尚未首飞的 New Glenn 9x4（九台一级发动机、四台二级发动机、更大整流罩容积）。此前亚马逊为初代 3200 多颗卫星向联合发射联盟、Arianespace、蓝色起源等多家提供商预订的发射总数略超 100 次。Ars Technica 此前的报道称，监管机构今年已批准第二代星座，到 2030 年代星座规模将超过 7000 颗。"
+   ],
+   "unconfirmed": [
+    "合同金额与单次发射价格均未披露，“史上最大发射合同”是 Ars Technica 的表述，而非可核实的数字；9x4 型号从未飞行，2029 年的时间表取决于其首飞与认证进度，而 Engadget 报道称 New Glenn 发射台曾在 5 月热试车中发生爆炸并推迟了相关任务；第二代卫星的实际部署节奏也无独立验证。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Amazon, Blue Origin announce 120-flight New Glenn deal for 5,000-plus Leo satellites",
+  "zh": "亚马逊再破纪录：120次新格伦发射，运送逾5000颗二代Leo卫星"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/amazon-blue-origin-announce-120-flight-new-glenn-deal-for-5-000-plus-4cf1/",
+  "zh": "/zh/2026/12/03/amazon-blue-origin-announce-120-flight-new-glenn-deal-for-5-000-plus-4cf1/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

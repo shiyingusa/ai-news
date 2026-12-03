@@ -1,0 +1,57 @@
+{
+ "event_id": "aikido-security-raises-370m-at-4b-valuation-ft-reports-2ab3",
+ "issue": "2026-12-03",
+ "section": "tech-industry",
+ "published_at": "2026-12-03T06:20:51+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Financial Times",
+   "url": "https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8"
+  }
+ ],
+ "discovered_via": "Techmeme",
+ "facts": {
+  "en": {
+   "verified": [
+    "The Financial Times reported that Ghent-based Aikido Security raised $370M in a round led by PSG, that the deal values the company at $4B — four times its prior valuation — and that this makes it Europe's most valuable private cybersecurity company."
+   ],
+   "unconfirmed": [
+    "the identity of the other participating investors, Aikido's revenue, customer numbers or total raised to date, the structure of PSG's investment, and how the $4B valuation was set; the \"AI-powered\" description of Aikido's defences comes from the company's positioning rather than any independent test, and the report does not state the previous valuation figure that the quadrupling implies."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "《金融时报》报道称，Aikido Security 总部位于比利时根特，本轮融资 3.7 亿美元、由 PSG 领投，估值 40 亿美元，为上一轮的四倍，并称其是欧洲估值最高的未上市网络安全公司。"
+   ],
+   "unconfirmed": [
+    "除 PSG 外的参投方、本轮融资的股权与优先权条款、公司营收与客户规模、资金具体用途，以及“欧洲估值最高未上市网络安全公司”这一排名是否经第三方数据核实，均只有该报道的单一信源。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Aikido Security raises $370M at $4B valuation, FT reports",
+  "zh": "Aikido Security 获 3.7 亿美元融资，估值升至 40 亿美元"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/aikido-security-raises-370m-at-4b-valuation-ft-reports-2ab3/",
+  "zh": "/zh/2026/12/03/aikido-security-raises-370m-at-4b-valuation-ft-reports-2ab3/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,57 @@
+{
+ "event_id": "hyundai-s-2b-ulsan-ev-plant-starts-building-genesis-gv90-3424",
+ "issue": "2026-12-03",
+ "section": "ev-energy",
+ "published_at": "2026-12-03T09:40:28+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 8.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "InsideEVs",
+   "url": "https://insideevs.com/news/817632/hyundai-motor-new-ev-factory-ulsan-korea-output/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "InsideEVs reports that Hyundai's new Ulsan plant cost $2 billion, has 200,000-unit annual capacity, is the company's first new South Korean factory in 30 years, and has begun producing the Genesis GV90."
+   ],
+   "unconfirmed": [
+    "GV90 specifications, range, price and launch markets; how quickly the plant will reach full capacity and which other models it will build; whether customer deliveries have started. These details rest on a single outlet's report and were not independently verified."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 InsideEVs 报道，现代汽车位于蔚山的这座工厂投资约 20 亿美元、规划年产能 20 万辆，已有首批 Genesis GV90 下线；这也是现代汽车 30 年来在韩国新建的第一座工厂。"
+   ],
+   "unconfirmed": [
+    "上述信息仅来自 InsideEVs 的单一报道；现代汽车没有在已有内容中说明工厂的具体投产日期、产能爬坡时间表，以及 GV90 的售价和交付安排，投资额与产能数字有待官方或独立渠道核实。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Hyundai's $2B Ulsan EV plant starts building Genesis GV90",
+  "zh": "现代汽车 20 亿美元蔚山电动车工厂投产，年产能 20 万辆"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/hyundai-s-2b-ulsan-ev-plant-starts-building-genesis-gv90-3424/",
+  "zh": "/zh/2026/12/03/hyundai-s-2b-ulsan-ev-plant-starts-building-genesis-gv90-3424/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,62 @@
+{
+ "event_id": "dwarkesh-patel-argues-anthropic-and-openai-should-release-internal-de23",
+ "issue": "2026-12-03",
+ "section": "ai-news",
+ "published_at": "2026-12-02T20:28:54+00:00",
+ "updated": null,
+ "status": "reported",
+ "status_step": 2,
+ "planned": false,
+ "status_label": null,
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "dwarkesh.com",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+  },
+  {
+   "tier": "community",
+   "name": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50735572"
+  }
+ ],
+ "discovered_via": "Hacker News",
+ "facts": {
+  "en": {
+   "verified": [
+    "This is an opinion essay by Dwarkesh Patel arguing that Anthropic and OpenAI should release their internal models to close the gap between what they use internally and what the public gets; the argument is the author's, not a company announcement. Separately, Reuters reported on November 30, 2026 that Anthropic CEO Dario Amodei said the company had delayed pretraining its next model and would wait 14 days before using any new frontier model to help build its successors."
+   ],
+   "unconfirmed": [
+    "Neither Anthropic nor OpenAI has responded to or committed to the proposal, and the essay's core premise — the size and consequences of an internal-versus-external capability gap — rests on the author's argument rather than published benchmarks or independent measurement; no release scope, timeline or conditions are specified. The full text was not available for review, so the specific claims and figures it cites could not be checked."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Dwarkesh Patel 于 2026 年 12 月 2 日在其 Substack 发表文章，主张 Anthropic、OpenAI 等前沿实验室应通过公开发布来缩小内部模型与对外模型之间的差距，Hacker News 上围绕此文展开了讨论。作为相关背景，路透社 11 月 30 日报道，Anthropic CEO Dario Amodei 在《We Must Pace the Frontier》第二部分中宣布推迟下一代模型的预训练，并对用于改进后续模型的新模型实行 14 天等待期——这正是评论中“等待期”所指的既有政策。"
+   ],
+   "unconfirmed": [
+    "Anthropic 与 OpenAI 均未回应此文主张，也未承诺发布内部模型；文中“模型须先公开部署才能用于研究”这一具体机制目前只见于读者转述，未见原文确认；评论中提到的 Anthropic API 毛利率高达 80%–90% 的说法没有给出来源，属未经证实的第三方说法。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Dwarkesh Patel argues Anthropic and OpenAI should release internal models",
+  "zh": "Dwarkesh Patel 主张 Anthropic 与 OpenAI 公开内部模型"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/dwarkesh-patel-argues-anthropic-and-openai-should-release-internal-de23/",
+  "zh": "/zh/2026/12/03/dwarkesh-patel-argues-anthropic-and-openai-should-release-internal-de23/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,57 @@
+{
+ "event_id": "aws-adds-anthropic-s-claude-to-on-premises-ai-factories-b8d9",
+ "issue": "2026-12-03",
+ "section": "ai-news",
+ "published_at": "2026-12-02T14:00:00+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "TechCrunch reported that Claude is becoming an option within AWS's fully managed AI Factories infrastructure, which the report describes as Claude's first availability on customer premises."
+   ],
+   "unconfirmed": [
+    "AWS and Anthropic have not been quoted on pricing, a delivery date, the specific Claude models included, or the hardware and capacity requirements; the report also does not say whether the option is generally available or in preview."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "TechCrunch 报道称，AWS 将 Claude 作为其全托管 AI Factories 基础设施中的一个选项提供，从而使 Claude 首次进入客户自己的数据中心部署。"
+   ],
+   "unconfirmed": [
+    "报道未提供定价、上线日期、具体模型版本或可用区域，也未引用 AWS 或 Anthropic 就这些条件作出的直接声明；因此“本地部署”何时真正可订购、以何种合约形式交付，仍待两家公司确认。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "AWS adds Anthropic's Claude to on-premises AI Factories",
+  "zh": "AWS 将 Claude 纳入 AI Factories，首次支持本地部署"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/aws-adds-anthropic-s-claude-to-on-premises-ai-factories-b8d9/",
+  "zh": "/zh/2026/12/03/aws-adds-anthropic-s-claude-to-on-premises-ai-factories-b8d9/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

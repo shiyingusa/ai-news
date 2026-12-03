@@ -1,0 +1,57 @@
+{
+ "event_id": "toyota-s-electric-highlander-targets-315-miles-with-us-made-batteries-1396",
+ "issue": "2026-12-03",
+ "section": "ev-energy",
+ "published_at": "2026-12-02T15:25:24+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Electrek",
+   "url": "https://electrek.co/2026/12/02/toyota-highlander-ev-315-miles-range-us-made-batteries/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Electrek reports that Toyota's 2028 Highlander EV is scheduled to go on sale next year with an estimated range of up to 315 miles and will be the first Toyota using US-produced EV batteries."
+   ],
+   "unconfirmed": [
+    "The 315-mile figure is Toyota's own estimate, not an EPA-certified rating or an independent test result; pricing, battery capacity and chemistry, cell supplier, charging performance, trim lineup and production volumes are all undisclosed."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "Electrek 报道称，2028 款纯电 Highlander 将于明年上市，最高预估续航 315 英里，且是丰田首款采用美国产 EV 电池的车型。"
+   ],
+   "unconfirmed": [
+    "315 英里能否达到、最终 EPA 认证值、定价、电池容量、产量和具体上市日期；这些均未由丰田在报道中公布。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Toyota's electric Highlander targets 315 miles with US-made batteries",
+  "zh": "丰田纯电 Highlander 明年上市，首用美国产电池"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/toyota-s-electric-highlander-targets-315-miles-with-us-made-batteries-1396/",
+  "zh": "/zh/2026/12/03/toyota-s-electric-highlander-targets-315-miles-with-us-made-batteries-1396/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,57 @@
+{
+ "event_id": "deepseek-open-sources-production-inference-code-for-huawei-ascend-5a57",
+ "issue": "2026-12-03",
+ "section": "ai-news",
+ "published_at": "2026-12-03T00:49:32+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "GeekPark (极客公园)",
+   "url": "http://www.geekpark.net/news/374816"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "DeepSeek announced it has open-sourced DeepInfer's production-grade inference code for Huawei Ascend, covering operator optimization, communication and memory management, and task scheduling, and said the stack already carries DeepSeek V4.1 Flash traffic; GeekPark credits TechWeb, and Tencent News carried the same announcement."
+   ],
+   "unconfirmed": [
+    "the headline numbers — 277 ms median first-token latency and about 138 tokens/s per stream at roughly 98,400-token average input on a specified Ascend model — are DeepSeek's own production figures with no independent benchmark, and the \"large-scale live traffic\" claim rests on the company alone; sources differ on timing (GeekPark dates the release to December 2, Tencent News to December 1, and a Zhihu post dates the DeepInfer open-sourcing itself to October 16), while deployment specifics such as an 8-card prefill plus 64-card decode layout and CANN 9.3 requirements come from secondary write-ups, and the limits noted (a framework rather than a turnkey service, with narrow model and hardware support) are not spelled out by DeepSeek itself."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "极客公园援引 TechWeb 报道，DeepSeek 开源了 DeepInfer 在华为升腾平台上的生产级推理代码，覆盖算子优化、通信与内存管理、任务调度；公司称该方案已在生产环境承接 DeepSeek V4.1 Flash 的大规模用户流量。腾讯云开发者社区的文章补充了部署细节：支持 DeepSeek-V4.1-Flash，采用 8 卡 Prefill 加 64 卡 Decode 的方案，需要 CANN 9.3 与 aarch64 主机。"
+   ],
+   "unconfirmed": [
+    "277 毫秒首字响应中位数与约 138 Token/秒单路输出，均为 DeepSeek 自报且限定在「指定升腾机型、平均输入约 9.84 万 Token」条件下，暂无第三方复测。腾讯云开发者社区的文章还称，KV cache、EPD 拆分、DP 负载均衡三个组件并未一并开源，这与「生产级」的完整可用度有关。宣布日期存在分歧：极客公园写 12 月 2 日，凤凰网科技报道为 12 月 1 日。另有 10 月 20 日的技术文章称，DeepInfer 框架本身已于 2026 年 10 月 16 日以 Apache 2.0 许可开源，因此本次更可能是升腾生产代码的新增开源，而非框架首次发布。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "DeepSeek open-sources production inference code for Huawei Ascend",
+  "zh": "DeepSeek 开源升腾生产级推理代码，已承接 V4.1 Flash 线上流量"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/deepseek-open-sources-production-inference-code-for-huawei-ascend-5a57/",
+  "zh": "/zh/2026/12/03/deepseek-open-sources-production-inference-code-for-huawei-ascend-5a57/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

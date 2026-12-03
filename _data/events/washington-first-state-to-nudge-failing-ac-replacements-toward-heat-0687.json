@@ -1,0 +1,57 @@
+{
+ "event_id": "washington-first-state-to-nudge-failing-ac-replacements-toward-heat-0687",
+ "issue": "2026-12-03",
+ "section": "ev-energy",
+ "published_at": "2026-12-03T09:00:00+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": false,
+ "status_label": "Announced",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Canary Media",
+   "url": "https://www.canarymedia.com/articles/heat-pumps/washington-will-push-homeowners-to-install-heat-pumps-when-acs-break"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "Canary Media reported that Washington's state building council approved the heat-pump provision on Monday as part of the state's building energy standards, and described it as the first state to do so."
+   ],
+   "unconfirmed": [
+    "the provision's effective date, its precise wording and enforcement mechanism, whether financial incentives or contractor requirements come with it, and the cost impact on homeowners — the report characterizes the measure as encouraging heat-pump replacement rather than mandating it."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据Canary Media报道，华盛顿州建筑委员会周一批准了最新建筑能效标准中的一项条款，鼓励业主在中央空调故障时改换热泵；该媒体称华盛顿州是首个这样做的州。"
+   ],
+   "unconfirmed": [
+    "条款的具体执行方式（是否强制、是否附带补贴）、生效日期、适用范围和成本影响，报道均未说明；“首个州”的说法也仅来自该报道，未见独立确认。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "Washington first state to nudge failing AC replacements toward heat pumps",
+  "zh": "华盛顿州首例：空调故障时鼓励换热泵"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/washington-first-state-to-nudge-failing-ac-replacements-toward-heat-0687/",
+  "zh": "/zh/2026/12/03/washington-first-state-to-nudge-failing-ac-replacements-toward-heat-0687/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

@@ -1,0 +1,62 @@
+{
+ "event_id": "wireguard-maintainer-discusses-post-quantum-direction-and-a-wireguard-v2-902b",
+ "issue": "2026-12-03",
+ "section": "tech-industry",
+ "published_at": "2026-12-02T21:26:00+00:00",
+ "updated": null,
+ "status": "announced",
+ "status_step": 3,
+ "planned": true,
+ "status_label": "Planned",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "lists.zx2c4.com",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+  },
+  {
+   "tier": "community",
+   "name": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50736464"
+  }
+ ],
+ "discovered_via": "Hacker News",
+ "facts": {
+  "en": {
+   "verified": [
+    "Jason Donenfeld posted to the WireGuard mailing list on December 2 saying the project is charting a path toward a WireGuard v2 protocol with post-quantum cryptography in view, and pointing users to WireGuard's existing 256-bit pre-shared key option as the practical measure available today — as reported by AppDeveloper Magazine, StartupHub.ai and lavx.hu from that list post."
+   ],
+   "unconfirmed": [
+    "No specification, algorithm choice, timeline, release date or backwards-compatibility detail has been published, and no code or independent cryptographic review exists; the framing that AI-assisted cryptanalysis is the direct trigger for v2 comes from the outlets' reading of the post rather than from any stated technical result, and the original mailing-list text was not available to check."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据 App Developer Magazine、StartupHub.ai 等多家媒体转述，WireGuard 维护者 Jason A. Donenfeld 于 12 月 2 日在 WireGuard 邮件列表中发帖，确认正在推进 v2 协议的相关工作，并建议用户当下先启用 256 位预共享密钥（PSK）选项作为现实防护手段。"
+   ],
+   "unconfirmed": [
+    "各家报道对 v2 处于何种阶段说法不一——有的称\"已开始开发\"，有的称\"仍在调研\"；至于 v2 将采用哪种后量子算法、何时发布、是否已有可运行代码，以及此事与\"AI 辅助密码分析进展\"之间究竟有多大因果关联，目前都只有媒体转述或推测，缺少原始邮件文本与任何技术规范佐证。评论区提到的 X25519MLKEM768 迁移只是个人做法，不构成项目方立场。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "WireGuard maintainer discusses post-quantum direction and a WireGuard v2",
+  "zh": "WireGuard 维护者讨论抗量子加密与 v2 规划"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/wireguard-maintainer-discusses-post-quantum-direction-and-a-wireguard-v2-902b/",
+  "zh": "/zh/2026/12/03/wireguard-maintainer-discusses-post-quantum-direction-and-a-wireguard-v2-902b/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}

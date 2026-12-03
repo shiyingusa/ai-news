@@ -1,0 +1,57 @@
+{
+ "event_id": "usaid-files-released-after-hiring-of-doge-linked-conspiracy-theorist-55d7",
+ "issue": "2026-12-03",
+ "section": "tech-industry",
+ "published_at": "2026-12-03T10:30:00+00:00",
+ "updated": null,
+ "status": "released",
+ "status_step": 4,
+ "planned": false,
+ "status_label": "Released",
+ "confidence": {
+  "level": "medium",
+  "reason": "1 independent"
+ },
+ "radar_score": 7.0,
+ "sources": [
+  {
+   "tier": "independent",
+   "name": "Wired",
+   "url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank/"
+  }
+ ],
+ "discovered_via": null,
+ "facts": {
+  "en": {
+   "verified": [
+    "The Trump administration published a cache of USAID documents — described by Clarín as a roughly 2,000-document dump — and hired Mike Benz, an attorney and former first-term State Department deputy assistant secretary, ahead of the release, which he promoted on X as \"The USAID Files\" (Clarín, Newsweek). The administration said the files showed USAID had been \"weaponized\" by previous administrations to advance a political agenda (Newsweek), and OCCRP reported the release was criticized as \"reckless.\""
+   ],
+   "unconfirmed": [
+    "Wired's core claim that the released files have put people at risk around the world rests on the magazine's reporting; the supplied accounts do not identify which documents, which individuals or how many people were endangered, nor establish that Benz personally directed the release rather than promoting it. The sources also differ in framing — Wired calls Benz a conspiracy theorist, Clarín emphasizes his government title — and none gives an independent audit of the files' contents."
+   ]
+  },
+  "zh": {
+   "verified": [
+    "据Newsweek报道，特朗普政府于11月下旬公开了一批USAID（美国国际开发署）文件，并称该机构曾被前任政府“武器化”；Clarín报道，政府在文件公开前聘用了曾长期抨击USAID参与网络审查的Mike Benz，他在X上以“The USAID Files”为名推广这批文件；OCCRP称Benz参与了此次发布，并批评发布方式“鲁莽”。"
+   ],
+   "unconfirmed": [
+    "文件公开是否直接导致世界各地具体人员面临危险，以及受影响者的身份与规模，目前仅见于Wired的报道，尚无独立核实；文件数量说法不一，Clarín称约2000份，其他媒体只称“大批文件”；Benz受聘与文件发布之间的因果链条也没有官方文件佐证。"
+   ]
+  }
+ },
+ "has_fact_check": true,
+ "languages": [
+  "en",
+  "zh"
+ ],
+ "titles": {
+  "en": "USAID files released after hiring of DOGE-linked conspiracy theorist, Wired reports",
+  "zh": "阴谋论者迈克·本茨进入政府，USAID 文件外泄危及全球相关人员，《连线》报道"
+ },
+ "permalinks": {
+  "en": "/2026/12/03/usaid-files-released-after-hiring-of-doge-linked-conspiracy-theorist-55d7/",
+  "zh": "/zh/2026/12/03/usaid-files-released-after-hiring-of-doge-linked-conspiracy-theorist-55d7/"
+ },
+ "merged_urls": [],
+ "corrected": false
+}
